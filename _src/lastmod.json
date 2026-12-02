@@ -1,242 +1,258 @@
 {
   "/": {
-    "hash": "c2fde0e473b4c756",
-    "date": "2026-10-31"
+    "hash": "953711021456029b",
+    "date": "2026-12-02"
   },
   "/en/": {
-    "hash": "ac1cc5ec46610517",
-    "date": "2026-10-31"
+    "hash": "6826cdc210c19987",
+    "date": "2026-12-02"
   },
   "/zh/": {
-    "hash": "dff450e36b4e72c6",
-    "date": "2026-10-31"
+    "hash": "376788871c67d62d",
+    "date": "2026-12-02"
   },
   "/fa/": {
-    "hash": "82937afd63bdc58c",
-    "date": "2026-10-31"
+    "hash": "97ac8243998cfe0e",
+    "date": "2026-12-02"
   },
   "/iran-iraq-customs-clearance/": {
-    "hash": "43490f34c55b4324",
-    "date": "2026-10-31"
+    "hash": "8013b98903fd1fc3",
+    "date": "2026-12-02"
   },
   "/en/iran-iraq-customs-clearance/": {
-    "hash": "c8b0ea62ff75ff81",
-    "date": "2026-10-31"
+    "hash": "d4aa44a8d39d6d16",
+    "date": "2026-12-02"
   },
   "/zh/iran-iraq-customs-clearance/": {
-    "hash": "d4d43c42f5d32d52",
-    "date": "2026-10-31"
+    "hash": "b6952da55335af9d",
+    "date": "2026-12-02"
   },
   "/fa/iran-iraq-customs-clearance/": {
-    "hash": "7ee0b27f41c93edb",
-    "date": "2026-10-31"
+    "hash": "3dcc6e875ca00c9a",
+    "date": "2026-12-02"
   },
   "/border-crossings/": {
-    "hash": "592fff34fadb833e",
-    "date": "2026-10-31"
+    "hash": "29c7106d8f6edd59",
+    "date": "2026-12-02"
   },
   "/en/border-crossings/": {
-    "hash": "db570f1469cc338c",
-    "date": "2026-10-31"
+    "hash": "4c1b65c8bc65e357",
+    "date": "2026-12-02"
   },
   "/zh/border-crossings/": {
-    "hash": "f1459984a1e10162",
-    "date": "2026-10-31"
+    "hash": "9c657912ee02eddf",
+    "date": "2026-12-02"
   },
   "/fa/border-crossings/": {
-    "hash": "f73530e44e5659fc",
-    "date": "2026-10-31"
+    "hash": "7750d61513f6fc44",
+    "date": "2026-12-02"
   },
   "/border-crossings/zurbatiyah-mehran/": {
-    "hash": "9c74c0a6d3b9cf86",
-    "date": "2026-10-31"
+    "hash": "19a788a3c28b42ab",
+    "date": "2026-12-02"
   },
   "/en/border-crossings/zurbatiyah-mehran/": {
-    "hash": "6e1dba1933cbadb6",
-    "date": "2026-10-31"
+    "hash": "5d915c8a4fd7f8ec",
+    "date": "2026-12-02"
   },
   "/zh/border-crossings/zurbatiyah-mehran/": {
-    "hash": "2b1adc471694cbac",
-    "date": "2026-10-31"
+    "hash": "25313a3e6e764806",
+    "date": "2026-12-02"
   },
   "/fa/border-crossings/zurbatiyah-mehran/": {
-    "hash": "ad10c94e5824bbca",
-    "date": "2026-10-31"
+    "hash": "1db985efb772f07b",
+    "date": "2026-12-02"
   },
   "/border-crossings/al-sheeb-chazabeh/": {
-    "hash": "727edd7e9bdca956",
-    "date": "2026-10-31"
+    "hash": "1f69bf77a971d133",
+    "date": "2026-12-02"
   },
   "/en/border-crossings/al-sheeb-chazabeh/": {
-    "hash": "373f0384f5d3a8b3",
-    "date": "2026-10-31"
+    "hash": "c3212bf97a2da463",
+    "date": "2026-12-02"
   },
   "/zh/border-crossings/al-sheeb-chazabeh/": {
-    "hash": "162b1698919b9746",
-    "date": "2026-10-31"
+    "hash": "e88875ae5c209fb9",
+    "date": "2026-12-02"
   },
   "/fa/border-crossings/al-sheeb-chazabeh/": {
-    "hash": "b33274a380f132c2",
-    "date": "2026-10-31"
+    "hash": "5722f122ece1cc48",
+    "date": "2026-12-02"
   },
   "/border-crossings/shalamcheh/": {
-    "hash": "b85ab8978543610c",
-    "date": "2026-10-31"
+    "hash": "f8eb4820f51a45af",
+    "date": "2026-12-02"
   },
   "/en/border-crossings/shalamcheh/": {
-    "hash": "b020340566ae44ef",
-    "date": "2026-10-31"
+    "hash": "0ce0c8afe6a63397",
+    "date": "2026-12-02"
   },
   "/zh/border-crossings/shalamcheh/": {
-    "hash": "8467d0785f652dc1",
-    "date": "2026-10-31"
+    "hash": "4a76b28eea6a4098",
+    "date": "2026-12-02"
   },
   "/fa/border-crossings/shalamcheh/": {
-    "hash": "0f3f79b000517fe1",
-    "date": "2026-10-31"
+    "hash": "081dae371e51d19c",
+    "date": "2026-12-02"
   },
   "/border-crossings/al-mundhiriya-khosravi/": {
-    "hash": "c9f59d2adfcb4673",
-    "date": "2026-10-31"
+    "hash": "3bd80a0b688b37cd",
+    "date": "2026-12-02"
   },
   "/en/border-crossings/al-mundhiriya-khosravi/": {
-    "hash": "a6eed4c458da1ec4",
-    "date": "2026-10-31"
+    "hash": "b75aeabb0357880d",
+    "date": "2026-12-02"
   },
   "/zh/border-crossings/al-mundhiriya-khosravi/": {
-    "hash": "27841068fd2c992d",
-    "date": "2026-10-31"
+    "hash": "75974c6a6645b839",
+    "date": "2026-12-02"
   },
   "/fa/border-crossings/al-mundhiriya-khosravi/": {
-    "hash": "459d195b6272887f",
-    "date": "2026-10-31"
+    "hash": "d67b4f6ee0aa8796",
+    "date": "2026-12-02"
   },
   "/border-crossings/haj-omran-tamarchin/": {
-    "hash": "30271247ffa13a5e",
-    "date": "2026-10-31"
+    "hash": "c08548a6bb6dfdaa",
+    "date": "2026-12-02"
   },
   "/en/border-crossings/haj-omran-tamarchin/": {
-    "hash": "2121e5e18d0dabff",
-    "date": "2026-10-31"
+    "hash": "a7cd634a8397d305",
+    "date": "2026-12-02"
   },
   "/zh/border-crossings/haj-omran-tamarchin/": {
-    "hash": "4d31d86bd5002a2a",
-    "date": "2026-10-31"
+    "hash": "07ceb787512fe273",
+    "date": "2026-12-02"
   },
   "/fa/border-crossings/haj-omran-tamarchin/": {
-    "hash": "15253db1ff052a90",
-    "date": "2026-10-31"
+    "hash": "aaa6f13795d2e1f9",
+    "date": "2026-12-02"
   },
   "/border-crossings/bashmakh-bashmaq/": {
-    "hash": "831eaca01f221024",
-    "date": "2026-10-31"
+    "hash": "fcfa2b91878a6a71",
+    "date": "2026-12-02"
   },
   "/en/border-crossings/bashmakh-bashmaq/": {
-    "hash": "feb02607701820f9",
-    "date": "2026-10-31"
+    "hash": "bdc3e0ff64e23d77",
+    "date": "2026-12-02"
   },
   "/zh/border-crossings/bashmakh-bashmaq/": {
-    "hash": "2a0939d48cde8df7",
-    "date": "2026-10-31"
+    "hash": "10c6eb8dd6934e48",
+    "date": "2026-12-02"
   },
   "/fa/border-crossings/bashmakh-bashmaq/": {
-    "hash": "65302e88fd7ea3d4",
-    "date": "2026-10-31"
+    "hash": "abbd715b08a0ab55",
+    "date": "2026-12-02"
   },
   "/border-crossings/parwezkhan-parviz-khan/": {
-    "hash": "f6cbef454fa820f3",
-    "date": "2026-10-31"
+    "hash": "40c92d6f3fb62988",
+    "date": "2026-12-02"
   },
   "/en/border-crossings/parwezkhan-parviz-khan/": {
-    "hash": "c8d3089d6f88793d",
-    "date": "2026-10-31"
+    "hash": "2875b5d5a9e77c37",
+    "date": "2026-12-02"
   },
   "/zh/border-crossings/parwezkhan-parviz-khan/": {
-    "hash": "c9f20b018e00d366",
-    "date": "2026-10-31"
+    "hash": "f83043804ba80d35",
+    "date": "2026-12-02"
   },
   "/fa/border-crossings/parwezkhan-parviz-khan/": {
-    "hash": "b23a75a97bdc89ac",
-    "date": "2026-10-31"
+    "hash": "18a5996444ea3f5d",
+    "date": "2026-12-02"
   },
   "/china-to-iraq-via-iran/": {
-    "hash": "e4d77bb2943fe447",
-    "date": "2026-10-31"
+    "hash": "2bf5c1cf50a496d4",
+    "date": "2026-12-02"
   },
   "/en/china-to-iraq-via-iran/": {
-    "hash": "7bca918863dda06d",
-    "date": "2026-10-31"
+    "hash": "af19db9ecd69d888",
+    "date": "2026-12-02"
   },
   "/zh/china-to-iraq-via-iran/": {
-    "hash": "9ab4b582e860e391",
-    "date": "2026-10-31"
+    "hash": "4cce6144c146ffde",
+    "date": "2026-12-02"
   },
   "/fa/china-to-iraq-via-iran/": {
-    "hash": "6549fed74127d8d2",
-    "date": "2026-10-31"
+    "hash": "c2a1db02a4914cb3",
+    "date": "2026-12-02"
   },
   "/customs-glossary/": {
-    "hash": "ea0e4b0bfd45a027",
-    "date": "2026-10-31"
+    "hash": "7d3e3f22517bfc6b",
+    "date": "2026-12-02"
   },
   "/en/customs-glossary/": {
-    "hash": "c4089a7314880170",
-    "date": "2026-10-31"
+    "hash": "8aa9d87a235008bd",
+    "date": "2026-12-02"
   },
   "/zh/customs-glossary/": {
-    "hash": "88dd76715945b416",
-    "date": "2026-10-31"
+    "hash": "abbfb294126466f6",
+    "date": "2026-12-02"
   },
   "/fa/customs-glossary/": {
-    "hash": "7d13363fd0201aa4",
-    "date": "2026-10-31"
+    "hash": "2a9d6f92b78bf967",
+    "date": "2026-12-02"
   },
   "/about/": {
-    "hash": "8a441d016f5f80d1",
-    "date": "2026-10-31"
+    "hash": "232e23aee8a4e6b3",
+    "date": "2026-12-02"
   },
   "/en/about/": {
-    "hash": "f4331a34555b8cfd",
-    "date": "2026-10-31"
+    "hash": "fde572500d603c5c",
+    "date": "2026-12-02"
   },
   "/zh/about/": {
-    "hash": "efda5010cba0b848",
-    "date": "2026-10-31"
+    "hash": "e347b0d836a48636",
+    "date": "2026-12-02"
   },
   "/fa/about/": {
-    "hash": "9de34bf4ee3d0710",
-    "date": "2026-10-31"
+    "hash": "ab2e8240b15ec452",
+    "date": "2026-12-02"
+  },
+  "/contact/": {
+    "hash": "02df093ecba6d402",
+    "date": "2026-12-02"
+  },
+  "/en/contact/": {
+    "hash": "caaf6d4616fac8ef",
+    "date": "2026-12-02"
+  },
+  "/zh/contact/": {
+    "hash": "e6e5fad3e0e0a36a",
+    "date": "2026-12-02"
+  },
+  "/fa/contact/": {
+    "hash": "3baf9176e4ca3986",
+    "date": "2026-12-02"
   },
   "/how-to-choose-a-customs-broker-iran-iraq/": {
-    "hash": "42dca090e1270e8d",
-    "date": "2026-10-31"
+    "hash": "b3a8040e314b65ad",
+    "date": "2026-12-02"
   },
   "/en/how-to-choose-a-customs-broker-iran-iraq/": {
-    "hash": "e46e4f9a33e001d0",
-    "date": "2026-10-31"
+    "hash": "e66a46161e2800fe",
+    "date": "2026-12-02"
   },
   "/zh/how-to-choose-a-customs-broker-iran-iraq/": {
-    "hash": "cc759ccd341e64b7",
-    "date": "2026-10-31"
+    "hash": "aafff0bf3294f9b4",
+    "date": "2026-12-02"
   },
   "/fa/how-to-choose-a-customs-broker-iran-iraq/": {
-    "hash": "dacf7a95a524c197",
-    "date": "2026-10-31"
+    "hash": "ceeab8ad2e4e5c21",
+    "date": "2026-12-02"
   },
   "/import-from-iran-to-iraq/": {
-    "hash": "f90fb7df31b18ef5",
-    "date": "2026-10-31"
+    "hash": "077e959856ed46ed",
+    "date": "2026-12-02"
   },
   "/en/import-from-iran-to-iraq/": {
-    "hash": "b4d319569e9c1111",
-    "date": "2026-10-31"
+    "hash": "185da748822e93bc",
+    "date": "2026-12-02"
   },
   "/zh/import-from-iran-to-iraq/": {
-    "hash": "6681105ad89e229d",
-    "date": "2026-10-31"
+    "hash": "38087ed070f6f448",
+    "date": "2026-12-02"
   },
   "/fa/import-from-iran-to-iraq/": {
-    "hash": "8b06e23e7d475c34",
-    "date": "2026-10-31"
+    "hash": "bfc2a830d85c53c8",
+    "date": "2026-12-02"
   }
 }
