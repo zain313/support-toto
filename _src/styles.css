@@ -773,6 +773,9 @@ a[href^="tel:"]{ white-space: nowrap; }
 .guide-body .tldr h2{ font-size:18px; margin:0 0 8px; }
 .guide-body .tldr p{ color: var(--ink); margin:0 0 16px; }
 .tldr .wa-btn{ display:inline-flex; }
+.guide-body .phone-big{ margin:0 0 16px; }
+.phone-big a{ display:inline-block; font-family:'Inter',sans-serif; font-weight:800; font-size: clamp(26px, 5vw, 40px); letter-spacing:.5px; color: var(--navy); background:#fff; border:2px solid var(--gold); border-radius: var(--radius); padding: 10px 22px; text-decoration:none; }
+.phone-big a:hover{ background: var(--gold-soft); }
 .table-wrap{ overflow-x:auto; border:1px solid var(--line); border-radius: var(--radius); background:#fff; }
 .table-wrap table{ width:100%; border-collapse:collapse; min-width: 620px; font-size:15px; }
 .table-wrap th, .table-wrap td{ padding: 13px 16px; text-align:start; border-bottom:1px solid var(--line); vertical-align:top; }
