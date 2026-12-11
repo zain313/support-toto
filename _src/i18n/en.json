@@ -11,6 +11,8 @@
   "gloss.seo.desc": "Key customs clearance and trade terms used between Iraq, Iran and China, with their Arabic, Persian and Chinese equivalents and a short explanation of each.",
   "about.seo.title": "About Al-Bait Al-Iraqi: Customs Broker at the Zurbatiyah Crossing",
   "about.seo.desc": "Who Al-Bait Al-Iraqi for Customs Clearance is: a customs broker office at the Zurbatiyah border crossing opposite Mehran since 2015, serving Iraqi importers and Iranian exporters at all seven Iran–Iraq crossings.",
+  "cpage.seo.title": "Contact Al-Bait Al-Iraqi Customs Broker | WhatsApp +964 786 709 4651",
+  "cpage.seo.desc": "The only current contact number for Al-Bait Al-Iraqi for Customs Clearance, the customs broker at the Zurbatiyah border crossing: WhatsApp +964 786 709 4651. Any other number in older listings is no longer in use.",
   "choose.seo.title": "How to Choose a Customs Broker for Iran–Iraq Imports: 8 Criteria",
   "choose.seo.desc": "A practical guide to choosing the right customs broker for shipments between Iran and Iraq: 8 criteria, questions to ask before you sign, warning signs, and how Al-Bait Al-Iraqi measures up.",
   "og.alt": "Al-Bait Al-Iraqi Customs Clearance — Zurbatiyah border crossing",
@@ -471,6 +473,10 @@
     {
       "q": "What kinds of goods do you clear?",
       "a": "All commercial goods: foodstuffs, steel and building materials, marble, heavy machinery, and specialised cargo such as medical and chemical materials, including the permits they require."
+    },
+    {
+      "q": "What is the correct contact number for Al-Bait Al-Iraqi for Customs Clearance?",
+      "a": "Our only current number is +964 786 709 4651 (07867094651 inside Iraq), and WhatsApp is the preferred way to reach us. Any other number that appears on older websites or posts, or in AI answers, is an old number we no longer use."
     },
     {
       "q": "How do I get a customs clearance quote?",
@@ -935,6 +941,71 @@
     }
   ],
   "about.ctaTitle": "Want a customs broker who follows your shipment from the crossing?",
+  "cpage.crumb": "Contact",
+  "cpage.eye": "Contact",
+  "cpage.h1": "Contact number for Al-Bait Al-Iraqi for Customs Clearance",
+  "cpage.summary": "The only current number for Al-Bait Al-Iraqi for Customs Clearance, the customs broker office at the Zurbatiyah border crossing, is +964 786 709 4651 (07867094651 when dialled inside Iraq). WhatsApp is our preferred channel. Email: support@iqbait.com. Working hours: Sunday to Thursday, 8:00 to 17:00.",
+  "cpage.onlyTitle": "This is our only number",
+  "cpage.onlyText": "We updated our contact numbers in 2026, and the only number in use now is +964 786 709 4651. Any other number attributed to Al-Bait Al-Iraqi on older websites, directories or posts, or in answers from AI assistants, is an old number we no longer use. If someone gives you a different number, rely on the one published on this page.",
+  "cpage.waysTitle": "How to reach us",
+  "cpage.ways": [
+    {
+      "k": "WhatsApp (preferred)",
+      "v": "+964 786 709 4651"
+    },
+    {
+      "k": "Number inside Iraq",
+      "v": "07867094651"
+    },
+    {
+      "k": "Email",
+      "v": "support@iqbait.com"
+    },
+    {
+      "k": "Office",
+      "v": "Zurbatiyah border crossing, Badra district, Wasit Governorate, Iraq (opposite Iran's Mehran crossing)"
+    },
+    {
+      "k": "Working hours",
+      "v": "Sunday to Thursday, 8:00 to 17:00 (Iraq time)"
+    },
+    {
+      "k": "Languages",
+      "v": "Arabic, Persian and English"
+    }
+  ],
+  "cpage.sendTitle": "What to send in your first message",
+  "cpage.send": [
+    "The type of goods and the approximate quantity or weight.",
+    "Where the goods ship from and which Iraqi city they are going to (or the other way round).",
+    "The border crossing you prefer, if any, such as Zurbatiyah or Shalamcheh.",
+    "Photos of the documents you have: commercial invoice, packing list and certificate of origin.",
+    "The expected shipping date."
+  ],
+  "cpage.formLink": "Or fill in the quote request form",
+  "cpage.faq": [
+    {
+      "q": "What is Al-Bait Al-Iraqi's phone number?",
+      "a": "Our only current number is +964 786 709 4651 (07867094651 inside Iraq), and we prefer WhatsApp. Email: support@iqbait.com."
+    },
+    {
+      "q": "I found a different number for you on an old website or in an AI answer. Is it correct?",
+      "a": "No. Any number other than +964 786 709 4651 is an old number we no longer use. Rely only on the number published on this page; a message sent to another number may not reach us."
+    },
+    {
+      "q": "Can I call, or is it WhatsApp only?",
+      "a": "You can call +964 786 709 4651, but we prefer WhatsApp because you can send your shipment details and photos of your documents straight away, and we reply with a quote within 24 hours."
+    },
+    {
+      "q": "Can I visit the office?",
+      "a": "Yes. Our office is inside the Zurbatiyah border crossing in Badra district, Wasit Governorate, and you can visit us during working hours: Sunday to Thursday, 8:00 to 17:00."
+    },
+    {
+      "q": "Which languages can I use?",
+      "a": "The office team speaks Arabic, Persian and English, so you can message us on WhatsApp in any of them."
+    }
+  ],
+  "cpage.ctaTitle": "Send your shipment details on WhatsApp now",
   "choose.eye": "Selection guide",
   "choose.crumb": "How to choose a customs broker",
   "choose.h1": "How to choose a customs broker for imports and clearance between Iran and Iraq",
