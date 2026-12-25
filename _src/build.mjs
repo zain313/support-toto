@@ -23,7 +23,7 @@ const SITE = {
   fbVerification: 'sutxxrsdtg8j2zsn03ri442dxwtb39',
   // Visitor counter: { url, key, showFrom } of its Supabase project (database: visits.sql). null = no counter on the site.
   // key is the publishable key; showFrom is the number of real visits from which visitors see the counter.
-  visits: null,
+  visits: { url: 'https://hovougjwotqamgfzapyw.supabase.co', key: 'sb_publishable_UQYlB-Q-5aNh1rdSv3bolg_bTcgtt4W', showFrom: 1 },
 };
 
 // Object order = order of the language switcher.
