@@ -1,16 +1,16 @@
 {
   "home.seo.title": "Customs Broker for Iran–Iraq Imports | Al-Bait Al-Iraqi, Zurbatiyah",
   "home.seo.desc": "Customs broker office at the Zurbatiyah crossing, opposite Mehran, since 2015. Imports, exports and transit between Iran and Iraq at every crossing. Quote in 24 hours.",
-  "guide.seo.title": "Iran to Iraq Customs Clearance Guide: Crossings, Documents, Steps",
-  "guide.seo.desc": "How to clear goods between Iran and Iraq: the seven land crossings, Iranian ports, required documents, steps and timelines, from a customs broker at Zurbatiyah.",
+  "guide.seo.title": "Iraq Customs Clearance: The Complete Guide for Iran–Iraq Trade",
+  "guide.seo.desc": "Everything an importer from Iran to Iraq needs: documents and e-certification, the 5% tariff, licences and bans, ASYCUDA declarations, crossings and fines.",
   "hub.seo.title": "Customs Clearance at Every Iraq–Iran Border Crossing",
-  "hub.seo.desc": "Which Iraq–Iran crossing should you use? Compare all seven, from Zurbatiyah–Mehran to Shalamcheh and Haj Omran, by destination in Iraq and route from Iran.",
+  "hub.seo.desc": "Which Iraq–Iran crossing should you use? Compare seven crossings, from Zurbatiyah–Mehran to Shalamcheh and Haj Omran, by destination in Iraq and route from Iran.",
   "china.seo.title": "Shipping from China to Iraq via Iran: Route, Documents, Clearance",
   "china.seo.desc": "Ship from China to Iraq through Bandar Abbas and overland across Iran: the route step by step, documents, the COC certificate and clearance at Zurbatiyah.",
   "gloss.seo.title": "Customs Glossary: Arabic – Persian – English – Chinese",
   "gloss.seo.desc": "Key customs clearance and trade terms used between Iraq, Iran and China, with their Arabic, Persian and Chinese equivalents and a short explanation of each.",
   "about.seo.title": "About Al-Bait Al-Iraqi: Customs Broker at the Zurbatiyah Crossing",
-  "about.seo.desc": "A customs broker office inside the Zurbatiyah border crossing opposite Mehran since 2015, serving Iraqi importers and Iranian exporters at all seven crossings.",
+  "about.seo.desc": "A customs broker office inside the Zurbatiyah border crossing opposite Mehran since 2015, serving Iraqi importers and Iranian exporters at seven main crossings.",
   "cpage.seo.title": "Contact Al-Bait Al-Iraqi Customs Broker | WhatsApp +964 786 709 4651",
   "cpage.seo.desc": "The only current contact number for Al-Bait Al-Iraqi for Customs Clearance, the customs broker at the Zurbatiyah border crossing: WhatsApp +964 786 709 4651. Any other number in older listings is no longer in use.",
   "choose.seo.title": "How to Choose a Customs Broker for Iran–Iraq Imports: 8 Criteria",
@@ -56,7 +56,7 @@
   "nav.main": "Main menu",
   "nav.iran": "Iran crossings",
   "nav.faq": "FAQ",
-  "nav.guide": "Iran–Iraq clearance guide",
+  "nav.guide": "Complete clearance guide",
   "nav.crossings": "Border crossings",
   "nav.china": "China to Iraq via Iran",
   "nav.glossary": "Customs glossary",
@@ -102,13 +102,13 @@
   "svc.transit.d": "Following cargo from Iranian ports and across Iranian territory to the Iraqi border, and clearing it on entry into Iraq.",
   "iran.eye": "Full Iran coverage",
   "iran.title": "We clear your goods through every Iranian crossing into Iraq",
-  "iran.sub": "From the Zurbatiyah crossing opposite Mehran, we handle import, export and transit clearance through all seven land crossings between Iraq and Iran, and follow shipments arriving from Iranian ports — from filing the declaration to final release.",
+  "iran.sub": "From the Zurbatiyah crossing opposite Mehran, we handle import, export and transit clearance through seven main land crossings between Iraq and Iran, and follow shipments arriving from Iranian ports — from filing the declaration to final release.",
   "iran.landTitle": "Land border crossings between Iraq and Iran",
   "iran.iq": "Iraqi side",
   "iran.ir": "Iranian side",
   "iran.hq": "Our office",
   "iran.portsTitle": "Iranian ports & transit routes to Iraq",
-  "iran.guideLink": "Read the Iran–Iraq customs clearance guide",
+  "iran.guideLink": "Read the complete customs clearance guide",
   "iran.cta": "Ask about your crossing on WhatsApp",
   "iran.more": "Crossing details",
   "crossings": [
@@ -141,7 +141,7 @@
         },
         {
           "q": "Which documents should I send before the truck reaches Zurbatiyah?",
-          "a": "The commercial invoice, packing list, certificate of origin and transport document (CMR), plus whatever your goods need: an import licence, a certificate of conformity (COC) or a health certificate. We review them before loading."
+          "a": "The commercial invoice, packing list, certificate of origin and transport document (CMR), plus whatever your goods need: an import licence, a certificate of conformity (COC) or a health certificate. The certificate of origin and invoice must be certified electronically. We review them before loading."
         },
         {
           "q": "What are your office hours at the crossing, and can I visit?",
@@ -181,7 +181,8 @@
       ],
       "notes": [
         "The crossing is also used by pilgrims during the Arbaeen season, so traffic rises at that time.",
-        "Naming the correct entry crossing in your transport documents avoids delays."
+        "Naming the correct entry crossing in your transport documents avoids delays.",
+        "The crossing reopened on 10 November 2026 after a temporary closure. Ask us about its status before the truck leaves."
       ],
       "faq": [
         {
@@ -464,19 +465,23 @@
     },
     {
       "q": "How do I choose a customs broker for imports between Iran and Iraq?",
-      "a": "Choose a broker with a real presence at the crossing your goods enter through, who works at every crossing between Iran and Iraq rather than a single one, speaks Arabic and Persian to follow both sides, reviews your documents before shipping, and gives you a written quote and a clear clearance time. Al-Bait Al-Iraqi has had an office at the Zurbatiyah crossing since 2015, covers all seven crossings and has a Persian-speaking team that follows the Iranian side."
+      "a": "Choose a broker with a real presence at the crossing your goods enter through, who works at every crossing between Iran and Iraq rather than a single one, speaks Arabic and Persian to follow both sides, reviews your documents before shipping, and gives you a written quote and a clear clearance time. Al-Bait Al-Iraqi has had an office at the Zurbatiyah crossing since 2015, covers seven main crossings and has a Persian-speaking team that follows the Iranian side."
     },
     {
       "q": "Which Iraq–Iran border crossings do you work at?",
-      "a": "All official land crossings: Zurbatiyah–Mehran, Al-Sheeb–Chazabeh, Shalamcheh, Al-Mundhiriya–Khosravi, Haj Omran–Tamarchin, Bashmakh–Bashmaq and Parwezkhan–Parviz Khan. We also follow shipments arriving from Iranian ports such as Bandar Abbas and Bandar Imam Khomeini."
+      "a": "The main land crossings: Zurbatiyah–Mehran, Al-Sheeb–Chazabeh, Shalamcheh, Al-Mundhiriya–Khosravi, Haj Omran–Tamarchin, Bashmakh–Bashmaq and Parwezkhan–Parviz Khan. We also follow shipments arriving from Iranian ports such as Bandar Abbas and Bandar Imam Khomeini."
     },
     {
       "q": "How long does customs clearance take at Zurbatiyah?",
       "a": "Our average is 1–2 working days after the truck arrives and the documents are complete. It varies with the type of goods, inspections and permits. We review your documents before shipping to avoid delays."
     },
     {
+      "q": "What is the customs duty on goods from Iran to Iraq?",
+      "a": "A flat 5% on most goods since 1 December 2026, calculated on the cost of the goods plus freight and insurance. Raw materials for local industry covered by Cabinet Decision 433 pay 1%, and a duty to protect local products may be added on some goods. Send us the type of goods and we will tell you what applies before shipping."
+    },
+    {
       "q": "What documents do I need to import goods from Iran into Iraq?",
-      "a": "Usually: commercial invoice, packing list, certificate of origin, transport document (CMR for road or bill of lading for sea), an Iraqi import licence where required, a certificate of conformity (COC) for regulated goods, and a health or phytosanitary certificate for food. We review the documents before shipping to avoid fines and delays."
+      "a": "Usually: commercial invoice, packing list, certificate of origin, transport document (CMR for road or bill of lading for sea), an Iraqi import licence where required, a certificate of conformity (COC) for regulated goods, and a health or phytosanitary certificate for food. Since 15 November 2026 the certificate of origin and invoice must also be certified electronically before a customs declaration is accepted. We review the documents before shipping to avoid fines and delays."
     },
     {
       "q": "Can I ship goods from China to Iraq via Iran?",
@@ -535,15 +540,113 @@
   "foot.links": "Quick links",
   "foot.services": "Services",
   "foot.contact": "Contact info",
-  "guide.eye": "Practical guide",
-  "guide.crumb": "Iran–Iraq customs clearance guide",
-  "guide.h1": "Iran–Iraq customs clearance guide: border crossings, ports, documents and steps",
+  "guide.eye": "Complete guide",
+  "guide.crumb": "Complete clearance guide",
+  "guide.h1": "Customs clearance in Iraq: the complete guide to importing from Iran",
   "guide.updated": "Last updated",
   "guide.summaryTitle": "In short",
-  "guide.summary": "Al-Bait Al-Iraqi for Customs Clearance is a customs broker based at the Zurbatiyah border crossing in Wasit, Iraq, opposite Iran's Mehran crossing, operating since 2015. We clear goods between Iran and Iraq through all seven land border crossings and via Iranian seaports — imports, exports and transit — with an average clearance time of 1–2 working days. WhatsApp: +964 786 709 4651.",
+  "guide.summary": "This guide explains customs clearance in Iraq step by step for anyone importing from Iran or exporting to it. It is based on statements by Iraq’s General Authority of Customs and on Customs Law No. 23 of 1984 as amended. It was prepared by Al-Bait Al-Iraqi for Customs Clearance, a customs broker with an office inside the Zurbatiyah border crossing, opposite Mehran, since 2015. WhatsApp: +964 786 709 4651.",
+  "guide.homeTitle": "Iraqi customs rules in plain words",
+  "guide.homeText": "Duties, documents, bans and fines, with the date of the last update and links to the sources.",
+  "guide.tocTitle": "On this page",
+  "guide.toc": [
+    {
+      "id": "chapters",
+      "h": "Chapters of the guide"
+    },
+    {
+      "id": "how",
+      "h": "How does customs clearance work?"
+    },
+    {
+      "id": "who",
+      "h": "Who does what?"
+    },
+    {
+      "id": "steps",
+      "h": "Clearance steps"
+    },
+    {
+      "id": "documents",
+      "h": "Required documents"
+    },
+    {
+      "id": "time-cost",
+      "h": "Time and cost"
+    },
+    {
+      "id": "deadlines",
+      "h": "Legal deadlines"
+    },
+    {
+      "id": "crossings",
+      "h": "Land crossings"
+    },
+    {
+      "id": "ports",
+      "h": "Iranian ports and routes"
+    },
+    {
+      "id": "transit",
+      "h": "Transit and temporary entry"
+    },
+    {
+      "id": "export",
+      "h": "Exporting from Iraq"
+    },
+    {
+      "id": "tips",
+      "h": "How to avoid delays"
+    },
+    {
+      "id": "faq",
+      "h": "Frequently asked questions"
+    },
+    {
+      "id": "sources",
+      "h": "Sources"
+    }
+  ],
+  "guide.chTitle": "Chapters of the guide",
+  "guide.chText": "Each chapter is a page of its own with details, questions and sources. Start with the one that matters for your shipment.",
   "guide.howTitle": "How does customs clearance between Iran and Iraq work?",
+  "guide.whoTitle": "Who does what in customs clearance?",
+  "guide.who": [
+    {
+      "name": "Importer (owner of the goods)",
+      "text": "Buys the goods and prepares the documents. The law lets owners declare goods themselves, through an authorised employee who meets customs conditions, or through a licensed agent."
+    },
+    {
+      "name": "Customs broker (clearing agent)",
+      "text": "Prepares and submits the customs declaration and completes the procedures for the owner. Nobody may work as a customs broker without a licence from the customs administration."
+    },
+    {
+      "name": "General Authority of Customs",
+      "text": "Receives the declaration in ASYCUDA, inspects the goods, sets their value, collects the duties and releases them."
+    },
+    {
+      "name": "Border Ports Authority",
+      "text": "Supervises work and checks at the crossing and refers violations to the courts."
+    },
+    {
+      "name": "Ministry of Trade",
+      "text": "Issues the importer ID and import licences, and certifies certificates of origin and invoices on its Akkad platform."
+    },
+    {
+      "name": "COSQC (standards and quality control)",
+      "text": "Monitors compliance with Iraqi standards, tests samples of imported goods and follows the pre-shipment inspection programme in the country of origin."
+    },
+    {
+      "name": "Ministry of Agriculture",
+      "text": "Decides which crops and animal products may be imported and which are banned, season by season."
+    },
+    {
+      "name": "Ministry of Health and other bodies",
+      "text": "Approve medicines and medical supplies. Several other restricted products also need the approval of a specific body."
+    }
+  ],
   "guide.howText": "Every shipment goes through two stages: exit or transit formalities on the Iranian side, then customs clearance on entry into Iraq. On the Iraqi side, the customs broker files the declaration on the importer's behalf; the goods are then inspected and valued, and duties are paid before release. Choosing the right crossing and preparing the documents before loading save the most time and money.",
-  "guide.crossTitle": "The seven land border crossings between Iraq and Iran",
+  "guide.crossTitle": "The main land crossings between Iraq and Iran",
   "guide.colNote": "Notes",
   "guide.routesTitle": "Which crossing suits your shipment?",
   "guide.routes": [
@@ -556,28 +659,36 @@
   "guide.stepsTitle": "Customs clearance, step by step",
   "guide.steps": [
     {
-      "name": "Send the documents for review",
-      "text": "Send the invoice, packing list and certificate of origin before loading so we can check the goods description, tariff lines and required approvals."
+      "name": "Find out the status of your goods",
+      "text": "Identify the tariff (HS) code, whether an import licence or certificate of conformity is needed, and whether the import is allowed this season."
     },
     {
-      "name": "Obtain the approvals",
-      "text": "We identify whether your shipment needs an import licence, a certificate of conformity (COC) or health and agricultural certificates, and follow them up."
+      "name": "Prepare and certify the documents",
+      "text": "Invoice, packing list, certificate of origin and transport document. The certificate of origin and invoice are certified electronically before the truck arrives."
     },
     {
-      "name": "Truck arrival and declaration",
-      "text": "When the goods reach the crossing, we file the customs declaration in your name and register the shipment."
+      "name": "Choose the crossing",
+      "text": "Take the one closest to the destination inside Iraq, after checking that it is open and accepts your type of goods."
+    },
+    {
+      "name": "Finish the Iranian side",
+      "text": "The truck completes export or transit procedures in Iran before it enters the Iraqi crossing."
+    },
+    {
+      "name": "Register the customs declaration",
+      "text": "The broker enters the declaration in ASYCUDA with the certified documents. The tariff in force on the registration date applies."
     },
     {
       "name": "Inspection and valuation",
-      "text": "The goods are inspected and matched against the documents, and their customs value is set."
+      "text": "The goods are inspected, matched with the declaration and valued. Samples may be taken for laboratory tests."
     },
     {
-      "name": "Paying duties",
-      "text": "Customs duties and taxes are paid according to the tariff in force, and we send you the details."
+      "name": "Payment of duties",
+      "text": "Duties and any tax deposits due are paid. In certain cases a bank or cash guarantee is accepted."
     },
     {
-      "name": "Release",
-      "text": "The goods are released to continue to their destination in Iraq, and we notify you as soon as clearance is complete."
+      "name": "Release and delivery",
+      "text": "The goods are handed over and continue to their destination. Keep the documents for five years, as the law requires."
     }
   ],
   "guide.docsTitle": "Required documents",
@@ -592,7 +703,7 @@
     },
     {
       "name": "Certificate of origin",
-      "text": "Proof of the goods' country of origin."
+      "text": "Proof of the goods' country of origin, certified electronically together with the invoice."
     },
     {
       "name": "Transport document",
@@ -613,7 +724,109 @@
   ],
   "guide.docsNote": "Requirements depend on the goods. Send us your document list and we will tell you what is missing before you ship.",
   "guide.timeTitle": "How long does it take and what does it cost?",
-  "guide.timeText": "Our average clearance time is 1–2 working days after the goods arrive and the documents are complete; goods that need inspections or special approvals can take longer. Duties are calculated from the Iraqi customs tariff and the type and value of the goods, so we send you a detailed quote within 24 hours of receiving your shipment details.",
+  "guide.timeText": "Our average clearance time is 1–2 working days once the goods have arrived and the documents are complete. Goods that need tests or special approvals can take longer. The duty is 5% of the customs value for most goods since 1 December 2026. Tax deposits may be added, and a protection duty on some goods. The clearance fee and transport are separate. We send a detailed quote within 24 hours of receiving your shipment details.",
+  "guide.deadTitle": "Legal deadlines you should know",
+  "guide.deadText": "These periods come from Customs Law No. 23 of 1984 as amended:",
+  "guide.dead": {
+    "head": [
+      "Period",
+      "What it means for you",
+      "Article"
+    ],
+    "rows": [
+      [
+        "24 hours",
+        "Time to request a correction of quantity, measurement, weight or value after submitting the declaration, provided it has not yet gone to inspection.",
+        "58"
+      ],
+      [
+        "48 hours",
+        "Time to bring goods from the border to the assigned customs warehouses after the carrier signs the undertaking. The fine for delay is 100,000 dinars a day.",
+        "43"
+      ],
+      [
+        "7 days",
+        "Time to object to a customs decision on the specification, origin or value of the goods, from the date you are notified.",
+        "74"
+      ],
+      [
+        "15 days",
+        "Time to challenge a fine at the Customs Court from the date you are notified, provided the amounts imposed are paid within the same period.",
+        "240"
+      ],
+      [
+        "15 days",
+        "From the registration of the declaration. Pay and finish within this time, because customs may cancel a declaration whose duties were not paid or that was not completed for a reason on the declarant’s side.",
+        "59"
+      ],
+      [
+        "30 days",
+        "After this, goods left in customs warehouses or yards count as abandoned and may be sold at public auction. Perishable goods may be sold sooner if they show signs of spoiling.",
+        "262"
+      ],
+      [
+        "6 months or 1 year",
+        "Temporary entry with duties suspended, extendable: six months for exhibits, samples and equipment for repair or state projects, one year for goods brought in for processing.",
+        "137 and 138"
+      ],
+      [
+        "5 years",
+        "How long customs records and documents must be kept.",
+        "187"
+      ]
+    ]
+  },
+  "guide.transTitle": "Transit, temporary entry and re-export",
+  "guide.trans": [
+    {
+      "name": "Transit",
+      "text": "Moving foreign goods across Iraq from one crossing to another, or from one customs office to another, with duties suspended against a guarantee. The International Road Transport Union (IRU) says Iraq has required the TIR system for road transit since November 2025, but customs data show that ordinary transit continued in 2026. Ask us what your shipment needs."
+    },
+    {
+      "name": "Temporary entry",
+      "text": "Bringing in goods for processing, equipment for repair, exhibits or commercial samples with duties suspended, on condition that they are re-exported. Customs sets the terms and guarantees."
+    },
+    {
+      "name": "Bonded warehouse",
+      "text": "Storing goods without paying duties until they are released to the Iraqi market or re-exported. The time is limited: two years in a public warehouse and one year in a private one, extendable by one more year with customs approval. After that the goods may be sold."
+    },
+    {
+      "name": "Re-export and duty refunds",
+      "text": "Goods that were never released to the market may be re-exported. Duties can be refunded in full or in part when goods are re-exported, in cases the law defines, such as goods that do not match the specification."
+    }
+  ],
+  "guide.expTitle": "Exporting from Iraq to Iran",
+  "guide.expText": "The State Company for Iraqi Fairs issues the export ID and the export licence, so ask us which of them your goods need. Exports also need a customs declaration, a cargo manifest and customs approval before the truck leaves. The goods are valued on the day the declaration is registered, including all costs until they leave Iraq. Errors in an export declaration carry heavier fines, because they are calculated on the value of the goods, not on the duties (Article 198). We clear exports through the same crossings and coordinate with the Iranian side.",
+  "guide.src": [
+    {
+      "name": "Customs Law No. 23 of 1984 with amendments (full Arabic text)",
+      "url": "https://faolex.fao.org/docs/pdf/irq198713.pdf"
+    },
+    {
+      "name": "964: customs statement on the start of the unified 5% tariff (Arabic)",
+      "url": "https://964media.com/742154/"
+    },
+    {
+      "name": "964: customs statement on e-certification through Ur (Arabic)",
+      "url": "https://964media.com/736409/"
+    },
+    {
+      "name": "State Company for Iraqi Fairs: guide to import services (Arabic)",
+      "url": "https://storage.fairs.gov.iq/2024/04/17/2024_04_17_11993440396_4109227854278169.pdf"
+    },
+    {
+      "name": "COSQC: duties of the Quality Control Department (Arabic)",
+      "url": "https://cosqc.gov.iq/service/grantcertificate"
+    },
+    {
+      "name": "Iraq Business News: TIR transit in Iraq",
+      "url": "https://www.iraq-businessnews.com/2026/06/22/iraq-now-a-key-land-bridge-for-tir-transit/"
+    },
+    {
+      "name": "Shafaq News: transit shipments through Iraq in 2026",
+      "url": "https://shafaq.com/en/Economy/Iraq-s-transit-shipments-rise-to-28-710-in-2026"
+    }
+  ],
   "guide.tipsTitle": "Tips to avoid delays and fines",
   "guide.tips": [
     "Match weights and quantities across the invoice, packing list and transport document.",
@@ -625,6 +838,26 @@
   ],
   "guide.faqTitle": "Frequently asked questions",
   "guide.faq": [
+    {
+      "q": "Do I have to use a customs broker?",
+      "a": "The law allows the owner, an authorised employee or a licensed clearing agent to declare the goods. In practice a broker saves time, because the broker enters the declaration in ASYCUDA and follows inspection and payment at the crossing itself."
+    },
+    {
+      "q": "What should I do before buying goods from Iran?",
+      "a": "Check three things: whether the import is allowed now, whether it needs a licence or a certificate of conformity, and how much the duty is. Send us the description on WhatsApp +964 786 709 4651 before you pay the exporter."
+    },
+    {
+      "q": "Can goods be collected before the duties are paid?",
+      "a": "The law allows it against a bank or cash guarantee, under conditions set by the Minister of Finance. Otherwise goods leave only after the duties are paid and the procedures are complete."
+    },
+    {
+      "q": "What happens if my goods stay at the crossing?",
+      "a": "Storage and service charges build up. In warehouses and yards run by customs, the storage charge may not exceed half the value of the goods. After 30 days there, the goods may be treated as abandoned and sold at public auction. Perishable goods may be sold sooner if they show signs of spoiling."
+    },
+    {
+      "q": "What do “kamarik” and “jamarik” mean?",
+      "a": "Both are Arabic words for customs. “Kamarik” (الكمارك) is the official name in Iraq, while “jamarik” (الجمارك) is more common in other Arab countries, so you may see both spellings for the same service."
+    },
     {
       "q": "What is the difference between importing from Iran and transit through Iran?",
       "a": "With an import, the goods are of Iranian origin and are exported directly from Iran. With transit, the goods come from a third country such as China or Turkey and cross Iranian territory without entering the Iranian market. In both cases, Iraqi customs clearance takes place at the crossing where the goods enter Iraq."
@@ -644,11 +877,592 @@
   ],
   "guide.ctaTitle": "Ready to clear your next shipment from Iran?",
   "guide.ctaText": "Send your shipment details on WhatsApp and get a quote within 24 hours.",
+  "ch.docs": {
+    "title": "Iraq Import Documents and Certificate of Origin E-Certification",
+    "desc": "Documents needed for customs clearance in Iraq, and how to certify the certificate of origin and invoice through Ur and Akkad: steps, fees, time and mistakes.",
+    "eye": "Documents and certification",
+    "crumb": "Documents and certification",
+    "h1": "Customs clearance documents in Iraq and how to certify them online",
+    "summary": "Almost every shipment needs a commercial invoice, a packing list, a certificate of origin and a transport document. Customs announced that since 15 November 2026 it accepts no declaration unless its electronically certified documents are retrieved from the Ur platform inside ASYCUDA. The Ministry of Trade takes certification requests for certificates of origin and invoices issued outside Iraq through its Akkad platform.",
+    "sections": [
+      {
+        "id": "basic",
+        "h": "Basic documents for every shipment",
+        "docs": [
+          {
+            "name": "Commercial invoice",
+            "text": "Description, quantity, price and origin of each item, with the delivery terms. The law requires a certified original invoice that proves the prices and the origin."
+          },
+          {
+            "name": "Packing list",
+            "text": "Number, weight and contents of the packages, matching the invoice."
+          },
+          {
+            "name": "Certificate of origin",
+            "text": "Issued by the chamber of commerce or the authorised body in the exporting country. It proves where the goods were produced."
+          },
+          {
+            "name": "Transport document",
+            "text": "A CMR waybill for trucks or a bill of lading for sea freight. The driver presents the loading list on arrival at the customs office."
+          },
+          {
+            "name": "Importer identity",
+            "text": "The importer ID and tax ID of the company or trader."
+          },
+          {
+            "name": "Authorisation",
+            "text": "The delivery order or power of attorney that authorises the broker to complete the procedures."
+          }
+        ]
+      },
+      {
+        "id": "extra",
+        "h": "Extra documents usually required by type of goods",
+        "list": [
+          "An import licence for restricted products, such as medicines and chemicals.",
+          "A certificate of conformity (COC) for goods covered by the pre-shipment inspection programme in the country of origin.",
+          "A health certificate for food, and a veterinary certificate for meat, poultry, dairy, eggs and fish.",
+          "A phytosanitary certificate for fruit, vegetables, grain and seeds.",
+          "A radiation-free certificate for used vehicle spare parts."
+        ]
+      },
+      {
+        "id": "attestation",
+        "h": "How are the certificate of origin and invoice certified online?",
+        "p": "Akkad belongs to the Foreign Economic Relations Department of the Ministry of Trade and replaces a visit to the commercial attaché. These are the steps as the platform describes them:",
+        "steps": [
+          {
+            "name": "Create an account",
+            "text": "Register at akkad.gov.iq and add the company you are applying for."
+          },
+          {
+            "name": "Choose the type of certificate",
+            "text": "Preferential for goods from countries in the Arab trade agreement, non-preferential for all others. Iran is not part of that agreement."
+          },
+          {
+            "name": "Enter the verification number or upload the documents",
+            "text": "If the chamber of commerce is linked to the platform, the verification number is enough. Otherwise upload clear copies of the certificate and invoice for the commercial attaché to review."
+          },
+          {
+            "name": "Attach supporting documents",
+            "text": "For example the packing list, health or veterinary certificate and bill of lading, plus the deposit receipt for government fees on non-preferential certificates."
+          },
+          {
+            "name": "Pay and follow the request",
+            "text": "The service fee is paid electronically. The government fee for non-preferential certificates is paid by bank deposit before the request is submitted. You then receive the result and download the certified document."
+          }
+        ],
+        "note": "The platform says the service may be available only for certain countries and that requests with incorrect data are cancelled without a refund. Customs retrieves the documents from the Ur platform, so ask us which route applies to your shipment before you submit the request and pay the fees."
+      },
+      {
+        "id": "fees",
+        "h": "How much does certification cost and how long does it take?",
+        "kv": [
+          {
+            "k": "Government fee",
+            "v": "USD 200 per certification (certificate of origin, invoice)"
+          },
+          {
+            "k": "Electronic service fee",
+            "v": "USD 43.298 per certification"
+          },
+          {
+            "k": "Document with a verification number",
+            "v": "Usually within hours"
+          },
+          {
+            "k": "Document reviewed by the commercial attaché",
+            "v": "Usually 2 to 3 working days, longer if the chamber of commerce must confirm"
+          }
+        ],
+        "note": "As published by Akkad on the update date above. Fees may vary with the type of document and number of copies."
+      },
+      {
+        "id": "mistakes",
+        "h": "Document mistakes that stop a shipment",
+        "list": [
+          "A vague description, or one that does not match the goods. On 20 December 2026 a truck was referred to court because the lifts it carried were declared as “iron sections”.",
+          "A weight or quantity that differs between the invoice, packing list and transport document.",
+          "A certificate of origin or invoice without e-certification, or in a name that does not match the importer.",
+          "Unclear production and expiry dates on food. A shipment of frozen chicken was sent back for this in December 2026, and another because more than half its shelf life had passed.",
+          "A missing licence or approval. The law does not allow clearance to be completed before it is presented (Article 27).",
+          "Marks suggesting that foreign goods were made in Iraq, which the law bans (Article 28)."
+        ]
+      },
+      {
+        "id": "checklist",
+        "h": "Checklist before loading the truck",
+        "list": [
+          "The exporter and importer names are the same in every document.",
+          "The description and tariff code are precise.",
+          "Net weight, gross weight and number of packages match.",
+          "The certificate of origin and invoice are certified electronically.",
+          "The licence, certificate of conformity and health certificates are ready if required.",
+          "The crossing is open and accepts these goods.",
+          "The broker is authorised and has a copy of every document."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which documents are required for customs clearance in Iraq?",
+        "a": "A commercial invoice, packing list, certificate of origin and transport document, plus the importer’s ID and an authorisation for the broker. Depending on the goods, an import licence, certificate of conformity (COC) or health certificate is added."
+      },
+      {
+        "q": "Is a paper Iranian certificate of origin enough?",
+        "a": "No. Customs announced that since 15 November 2026 it accepts no declaration unless the electronically certified document is retrieved through Ur and verified inside ASYCUDA."
+      },
+      {
+        "q": "What is the difference between Ur and Akkad?",
+        "a": "Ur is the government services portal from which customs retrieves certified documents. Akkad is the Ministry of Trade platform for requests to certify certificates of origin and invoices issued outside Iraq."
+      },
+      {
+        "q": "Who applies for certification, the exporter or the importer?",
+        "a": "Akkad accepts requests from exporters, companies, agents and law offices inside and outside Iraq. Agree with the Iranian exporter in advance on who applies and who pays the fees."
+      },
+      {
+        "q": "Do all goods need a certificate of conformity (COC)?",
+        "a": "No, only goods covered by the pre-shipment inspection programme. COSQC follows the programme, and contracted inspection companies carry it out in the country of origin or export."
+      },
+      {
+        "q": "Can a mistake be corrected after the declaration is submitted?",
+        "a": "You can request a correction of quantity, measurement, weight or value within 24 hours of submitting the declaration and before it goes to inspection. The law does not list the type or origin of the goods among the items that can be corrected. That is why we review documents before loading."
+      }
+    ],
+    "src": [
+      {
+        "name": "964: customs statement on e-certification through Ur (Arabic)",
+        "url": "https://964media.com/736409/"
+      },
+      {
+        "name": "Akkad: non-pre-verified certification, documents and fees (Arabic)",
+        "url": "https://akkad.gov.iq/ar/non-pre-verified-attestation"
+      },
+      {
+        "name": "Akkad: frequently asked questions (Arabic)",
+        "url": "https://akkad.gov.iq/ar/faq"
+      },
+      {
+        "name": "Customs Law No. 23 of 1984 with amendments (Arabic)",
+        "url": "https://faolex.fao.org/docs/pdf/irq198713.pdf"
+      },
+      {
+        "name": "COSQC, standards and quality control (Arabic)",
+        "url": "https://cosqc.gov.iq/service/grantcertificate"
+      },
+      {
+        "name": "964: lifts declared as “iron sections” (Arabic)",
+        "url": "https://964media.com/748455/"
+      },
+      {
+        "name": "964: 52 tonnes of frozen chicken sent back (Arabic)",
+        "url": "https://964media.com/746604/"
+      },
+      {
+        "name": "964: licences for oils and used spare parts abolished (Arabic)",
+        "url": "https://964media.com/579758/"
+      }
+    ],
+    "cta": "Are your shipment documents ready?"
+  },
+  "ch.permits": {
+    "title": "Iraq Import Licence, Restricted and Banned Goods (2026)",
+    "desc": "Which goods need an import licence in Iraq, who approves them and what it costs, which farm products are banned, and which vegetables are open in December 2026.",
+    "eye": "Licences and bans",
+    "crumb": "Licences and bans",
+    "h1": "Import licences, restricted goods and banned goods in Iraq",
+    "summary": "Not all goods need an import licence in Iraq, only those listed in Cabinet Decision No. 23110 of 2023, and some of them also need the approval of a specific body. The Ministry of Agriculture bans 33 items completely and 15 crops by season. On 16 December 2026 it announced that imports of eight vegetable crops are open.",
+    "sections": [
+      {
+        "id": "importer",
+        "h": "Who may import commercially?",
+        "p": "The State Company for Iraqi Fairs and Commercial Services at the Ministry of Trade issues the importer ID. Individuals need a chamber of commerce ID, a tax ID and personal documents. Companies need their papers certified for the current year, a tax ID and the documents of their authorised director.",
+        "kv": [
+          {
+            "k": "First importer ID (one year)",
+            "v": "50,000 dinars"
+          },
+          {
+            "k": "Renewal on time",
+            "v": "25,000 dinars"
+          },
+          {
+            "k": "Late renewal fine",
+            "v": "100,000 dinars per year"
+          },
+          {
+            "k": "Import licence",
+            "v": "190,000 dinars"
+          },
+          {
+            "k": "Change to a licence",
+            "v": "150,000 dinars"
+          },
+          {
+            "k": "Adding an origin to a licence",
+            "v": "100,000 dinars"
+          }
+        ],
+        "note": "From the company’s 2024 services guide. A fee for the Export Support Fund is collected with the licence, and the guide states that fees may change."
+      },
+      {
+        "id": "restricted",
+        "h": "Goods that need a licence or approval",
+        "table": {
+          "head": [
+            "Goods",
+            "Approving body"
+          ],
+          "rows": [
+            [
+              "Medicines, medical supplies and medical infant milk",
+              "Ministry of Health"
+            ],
+            [
+              "Chemicals",
+              "Security, environment and health bodies, including Civil Defence and the Ministry of Environment"
+            ],
+            [
+              "Cement",
+              "Ministry of Industry and Minerals"
+            ],
+            [
+              "Petroleum products",
+              "Ministry of Oil"
+            ],
+            [
+              "Freon gas",
+              "Ministry of Environment (National Ozone Centre)"
+            ],
+            [
+              "Used goods",
+              "Ministry of Environment"
+            ],
+            [
+              "Security and surveillance devices",
+              "Communications and Media Commission"
+            ],
+            [
+              "Mobile phones",
+              "Import Department of the State Company for Iraqi Fairs; the devices are also registered with the Communications and Media Commission"
+            ],
+            [
+              "Cigarettes",
+              "Import Department of the State Company for Iraqi Fairs"
+            ],
+            [
+              "Restricted farm and food products",
+              "Ministry of Agriculture"
+            ],
+            [
+              "Cars and motorcycles",
+              "Import Department, with rules on model year and brand"
+            ]
+          ]
+        },
+        "note": "In July 2025 the Cabinet abolished the import licence for engine oils and greases, provided COSQC approves them, and for used vehicle spare parts, provided they have a radiation-free certificate. This covers the federal crossings."
+      },
+      {
+        "id": "how",
+        "h": "How do you get an import licence?",
+        "steps": [
+          {
+            "name": "Have a valid importer ID",
+            "text": "Fill in the online form and submit the documents."
+          },
+          {
+            "name": "Get the approval of the competent body",
+            "text": "If your product needs it. The body uploads it electronically, stating the product, quantity, crossing and origin."
+          },
+          {
+            "name": "Apply online",
+            "text": "The importer submits the request and the Import Department checks it."
+          },
+          {
+            "name": "Pay the fees",
+            "text": "Payment is by electronic card."
+          },
+          {
+            "name": "The licence is sent automatically",
+            "text": "It reaches the General Authority of Customs and the Border Ports Authority through the system."
+          }
+        ],
+        "note": "A licence is tied to the crossing, origin and quantity stated in it. If one of them changes, amend the licence before the truck arrives."
+      },
+      {
+        "id": "farm",
+        "h": "Farm and animal products: what is banned and what is open",
+        "p": "The Ministry of Agriculture follows a calendar that protects local produce. It opens and closes imports according to supply in Iraqi markets.",
+        "docs": [
+          {
+            "name": "Open (announced 16 December 2026)",
+            "text": "Tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines."
+          },
+          {
+            "name": "Completely banned (announced 16 September 2026)",
+            "text": "33 items, including sheep, calves for breeding, all minced meat, carcass parts such as heads and limbs, processed fats, animal protein and horses. Live cattle, calves and sheep have special provisions in Decision 605 of 2026, so ask us about their current status."
+          },
+          {
+            "name": "Varies by season",
+            "text": "15 crops, including tomatoes, cucumbers, potatoes, onions and aubergines. The decision can change within days."
+          }
+        ],
+        "note": "Ask us about the latest decision before you buy perishable goods. A truck that arrives after a ban may be turned back or seized."
+      },
+      {
+        "id": "seized",
+        "h": "What happens to goods that break the rules?",
+        "p": "Banned goods declared under their true name are normally sent back, except “designated” banned goods, which are seized unless a permit is issued. Hiding goods or changing their description counts as smuggling. Goods that depend on a licence or certificate cannot be cleared before it is presented (Article 27 of the Customs Law), and they may be seized and referred to court. Cases announced in December 2026 include:",
+        "list": [
+          "A truck of used motorcycles, banned from import, seized on 3 December.",
+          "A container of medical infant milk without a Ministry of Health licence, referred to court on 2 December.",
+          "52 tonnes of chicken sent back on 15 December for not meeting Iraqi standards."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do my goods need an import licence?",
+        "a": "A licence is required for restricted products such as medicines, chemicals, cement, petroleum products and phones. Send the product name on WhatsApp +964 786 709 4651 and we will tell you what it needs before you buy."
+      },
+      {
+        "q": "Can tomatoes and potatoes be imported from Iran now?",
+        "a": "On 16 December 2026 the Ministry of Agriculture announced that imports of both are open, along with onions, courgettes, watermelon, melon, cucumbers and aubergines. The decision is seasonal and can change, so check before loading."
+      },
+      {
+        "q": "How much is an import licence?",
+        "a": "190,000 dinars according to the 2024 guide of the State Company for Iraqi Fairs, plus a fee for the Export Support Fund. A first importer ID costs 50,000 dinars. Fees may change."
+      },
+      {
+        "q": "Do engine oils still need an import licence?",
+        "a": "The Cabinet abolished that licence in July 2025 for the federal crossings, provided the oils conform to standards and are approved by COSQC."
+      },
+      {
+        "q": "What if banned goods reach the crossing?",
+        "a": "If they are declared under their true name they are normally sent back, except for certain listed goods, which are seized. If they are hidden or misdescribed they are treated as smuggling, punished by fines, confiscation and criminal penalties."
+      },
+      {
+        "q": "How much cash may I carry across the border?",
+        "a": "USD 10,000 or the equivalent without a declaration. From there up to USD 20,000 you need a written customs declaration and documents that support the purpose. More than that is banned. The limit for Iraqi currency is one million dinars even with a declaration, according to a customs statement of 5 December 2026. Undeclared money can be confiscated."
+      }
+    ],
+    "src": [
+      {
+        "name": "State Company for Iraqi Fairs: guide to import services, April 2024 (Arabic)",
+        "url": "https://storage.fairs.gov.iq/2024/04/17/2024_04_17_11993440396_4109227854278169.pdf"
+      },
+      {
+        "name": "964: imports of eight vegetable crops are open, December 2026 (Arabic)",
+        "url": "https://964media.com/747246/"
+      },
+      {
+        "name": "964: import ban on 33 food items, September 2026 (Arabic)",
+        "url": "https://964media.com/717479/"
+      },
+      {
+        "name": "964: engine oil import licence abolished, July 2025 (Arabic)",
+        "url": "https://964media.com/579758/"
+      },
+      {
+        "name": "964: banned motorcycles seized (Arabic)",
+        "url": "https://964media.com/743133/"
+      },
+      {
+        "name": "964: infant milk without a licence (Arabic)",
+        "url": "https://964media.com/742854/"
+      },
+      {
+        "name": "964: 52 tonnes of chicken sent back (Arabic)",
+        "url": "https://964media.com/746604/"
+      },
+      {
+        "name": "964: rules on carrying cash across borders (Arabic)",
+        "url": "https://964media.com/743679/"
+      },
+      {
+        "name": "Customs Law No. 23 of 1984 with amendments (Arabic)",
+        "url": "https://faolex.fao.org/docs/pdf/irq198713.pdf"
+      }
+    ],
+    "cta": "Not sure whether your goods are allowed?"
+  },
+  "ch.declare": {
+    "title": "Iraq Customs Declaration: Inspection, Fines and Objections",
+    "desc": "How a customs declaration is filed in ASYCUDA, how goods are inspected, what a wrong description or weight costs, and how to contest a valuation or a fine in Iraq.",
+    "eye": "Declaration and fines",
+    "crumb": "Declaration and fines",
+    "h1": "The customs declaration in Iraq: inspection, fines and objections",
+    "summary": "No goods leave the crossing without a detailed customs declaration, even if they are duty-free. The declaration is registered in ASYCUDA, and the tariff in force on that day applies. If it misstates the type or origin of the goods, or understates their value or weight beyond the legal margin, the fine is two to four times the duties. You can object within seven days to a decision on the specification, origin or value of the goods. A fine is challenged at the Customs Court within 15 days, provided the amounts are paid in that time.",
+    "sections": [
+      {
+        "id": "declaration",
+        "h": "What does the customs declaration contain?",
+        "p": "It is a detailed statement of the type, origin, quantity, weight and value of the goods, with the documents attached. The owner, an authorised employee or a licensed clearing agent submits it. The General Authority of Customs says about 5,000 declarations a day have been registered in ASYCUDA since the new tariff began.",
+        "list": [
+          "A declaration is required even for duty-free goods (Article 54).",
+          "The tariff in force on the day the declaration is registered applies (Article 14).",
+          "Several closed packages may not be declared as one package (Article 57).",
+          "You may look at your goods and take a sample before submitting the declaration, with customs approval and supervision (Article 60)."
+        ]
+      },
+      {
+        "id": "value",
+        "h": "How does customs set the value of the goods?",
+        "p": "The value is the cost of the goods plus freight and insurance up to the customs area. Foreign currency is converted at the Central Bank rate: the rate at which the documents were settled through the bank, or the rate on the day the declaration is registered if they did not pass through a bank (Article 34). Customs may raise the declared value to match the real value (Article 36)."
+      },
+      {
+        "id": "inspection",
+        "h": "Inspection: your rights and duties",
+        "list": [
+          "Inspection takes place in the customs area in the presence of the declarant or a representative, unless they were notified and did not attend (Articles 63 and 64).",
+          "Moving the goods, opening the packages and repacking them are at the declarant’s expense (Article 63).",
+          "Customs may analyse samples of the goods, and you may object to the result (Articles 66 and 67).",
+          "Goods that do not meet Iraqi standards may be sent back, as happened to two chicken shipments in December 2026, and food unfit for consumption may be destroyed.",
+          "If the goods differ from the declaration, duties are collected on the inspection result, with a fine where applicable (Article 71)."
+        ]
+      },
+      {
+        "id": "fines",
+        "h": "What is the fine for an incorrect declaration?",
+        "table": {
+          "head": [
+            "Violation",
+            "What the law says"
+          ],
+          "rows": [
+            [
+              "Wrong type, country of origin or country of shipment",
+              "Two to four times the duties (Article 197)"
+            ],
+            [
+              "Real value 10% above the declared value",
+              "Two to four times the duties (Article 197)"
+            ],
+            [
+              "Weight, quantity or size more than 5% above what was declared",
+              "Two to four times the duties (Article 197)"
+            ],
+            [
+              "False information or documents intended to evade duties",
+              "Treated as smuggling: a fine no lower than the value of dutiable goods, confiscation and penalties up to prison (Articles 192 to 194)"
+            ]
+          ]
+        },
+        "note": "The fine is calculated on the customs duty plus the other duties and taxes that customs collects (Article 190). The clearing agent is liable for violations they commit in the declaration (Article 226), so a good broker insists on a precise description and correct documents."
+      },
+      {
+        "id": "cases",
+        "h": "Shipments seized because of a wrong description",
+        "p": "The Border Ports Authority announced that these shipments were seized and referred to the customs police and an investigating judge:",
+        "list": [
+          "25 December 2026: two trucks with parts of a production line declared as “tank transport equipment, steel structures and bridges”, with the loss above 16 million dinars.",
+          "20 December 2026: passenger lifts declared as “iron sections”, with the loss put at 16,859,000 dinars.",
+          "15 December 2026: 25.5 tonnes of water-based acrylic paint declared as “anti-rust paint”.",
+          "12 November 2026: machine-made carpet declared as “polyester fibre” with the weight manipulated, with the loss put at 8,480,000 dinars.",
+          "12 November 2026: two trucks of treated wheat seed declared as “bulgur”."
+        ],
+        "after": "An accurate description from the start is cheaper than any fine and faster than any court case."
+      },
+      {
+        "id": "objection",
+        "h": "How do you object to a customs decision?",
+        "steps": [
+          {
+            "name": "Check the decision and the date you were notified",
+            "text": "You have seven days from notification to object to a decision on specification, origin or value (Article 74)."
+          },
+          {
+            "name": "Submit the objection to the Objections Board",
+            "text": "A judge chairs it, with a member from customs and one from the Federation of Chambers of Commerce. It rules on the specification, origin and value of goods."
+          },
+          {
+            "name": "Keep the goods under customs control",
+            "text": "An objection is not accepted for goods that have left customs control. They may be handed over against a guarantee if they are not needed to settle the objection and are not at risk of a ban (Article 77)."
+          },
+          {
+            "name": "Wait for the final decision",
+            "text": "The Board’s decision is final, and the objector pays the costs if the objection is rejected (Article 75)."
+          }
+        ],
+        "note": "A fine follows another route: it is challenged at the Customs Court within 15 days of notification, provided the duties and the fine are paid within the same period (Article 240)."
+      },
+      {
+        "id": "outage",
+        "h": "What if ASYCUDA goes down?",
+        "p": "The system stopped temporarily for technical reasons, and customs announced on 22 November 2026 that it was working again. An outage can delay trucks, so leave a margin in your delivery date, especially for perishable goods."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is ASYCUDA?",
+        "a": "An electronic customs management system developed by the United Nations (UNCTAD). Declarations are registered and documents verified in it, and Iraqi customs centres apply the unified tariff through it."
+      },
+      {
+        "q": "Can a declaration be changed after registration?",
+        "a": "It may not be changed, but you can request a correction of quantity, measurement, weight or value within 24 hours of submitting it and before it goes to inspection (Article 58). The law does not list the type or origin of the goods among the items that can be corrected."
+      },
+      {
+        "q": "What if the declaration is registered but the duties are not paid?",
+        "a": "Pay and finish the procedures within 15 days of registration. Customs may cancel a declaration whose duties were not paid or that was not completed for a reason on the declarant’s side (Article 59)."
+      },
+      {
+        "q": "When are abandoned goods sold?",
+        "a": "Goods count as abandoned after 30 days in customs warehouses or yards, or sooner if they are perishable and show signs of spoiling, and may be sold at public auction (Articles 262 and 263). If their import is allowed, the owner can claim what is left of the proceeds within one year of the sale (Article 265)."
+      },
+      {
+        "q": "Who pays the fine, the broker or the owner of the goods?",
+        "a": "The clearing agent is liable for violations they commit in the declaration and can claim from the owner if the owner caused them. Fines are collected jointly and severally, so any of those responsible can be asked for the full amount, and the goods and the vehicle serve as security (Articles 226 and 228)."
+      },
+      {
+        "q": "How long should I keep the shipment documents?",
+        "a": "Five years, according to Article 187 of the Customs Law."
+      }
+    ],
+    "src": [
+      {
+        "name": "Customs Law No. 23 of 1984 with amendments (full Arabic text)",
+        "url": "https://faolex.fao.org/docs/pdf/irq198713.pdf"
+      },
+      {
+        "name": "Iraq Business News: 5,000 declarations a day through ASYCUDA",
+        "url": "https://www.iraq-businessnews.com/2026/12/14/iraqs-new-5-customs-tariff-5000-daily-declarations-via-asycuda/"
+      },
+      {
+        "name": "964: lifts declared as “iron sections” (Arabic)",
+        "url": "https://964media.com/748455/"
+      },
+      {
+        "name": "964: acrylic paint declared as anti-rust paint (Arabic)",
+        "url": "https://964media.com/746445/"
+      },
+      {
+        "name": "964: machine-made carpet declared as polyester (Arabic)",
+        "url": "https://964media.com/735921/"
+      },
+      {
+        "name": "964: treated wheat declared as bulgur (Arabic)",
+        "url": "https://964media.com/735575/"
+      },
+      {
+        "name": "964: ASYCUDA back in service (Arabic)",
+        "url": "https://964media.com/739338/"
+      },
+      {
+        "name": "964: a production line declared as “steel bridges” (Arabic)",
+        "url": "https://964media.com/750087/"
+      },
+      {
+        "name": "964: customs enforcement report to 10 December 2026 (Arabic)",
+        "url": "https://964media.com/745578/"
+      }
+    ],
+    "cta": "Want the declaration right the first time?"
+  },
   "rel.title": "Related guides",
   "hub.eye": "Border crossings",
   "hub.crumb": "Border crossings",
   "hub.h1": "Border crossings between Iraq and Iran",
-  "hub.lead": "Seven official land crossings connect Iraq and Iran, from Basra in the south to Erbil in the north. Pick a crossing to see where it is, which provinces it serves, which routes lead to it from Iran, and how we clear your goods there.",
+  "hub.lead": "We work at seven of the main land crossings between Iraq and Iran, from Basra in the south to Erbil in the north. Choose a crossing to see where it is, which provinces it serves, the routes that lead to it from Iran and how we clear your goods there.",
   "hub.pickTitle": "Which crossing suits your goods?",
   "hub.pickText": "The right crossing is the one closest to the destination in Iraq and easiest to reach from the loading city in Iran. This table sums up the provinces each crossing serves and the routes that lead to it.",
   "hub.col": "Crossing",
@@ -672,6 +1486,31 @@
     {
       "q": "What if the crossing is closed or congested?",
       "a": "A crossing may close temporarily or get crowded, as Zurbatiyah does during the Arbaeen season. Message us on WhatsApp at +964 786 709 4651 before the truck leaves, and we will tell you the status of the crossing and a possible alternative."
+    }
+  ],
+  "hub.newsSrc": "Source",
+  "hub.newsTitle": "Latest news from the crossings with Iran",
+  "hub.newsNote": "The status of crossings changes quickly. Ask us before the truck leaves.",
+  "hub.news": [
+    {
+      "name": "21 December 2026: Zurbatiyah",
+      "text": "The head of the Border Ports Authority visited Zurbatiyah and ordered closer control of customs procedures. The meeting at the crossing discussed unifying procedures and completing transactions faster.",
+      "url": "https://964media.com/748924/"
+    },
+    {
+      "name": "9 December 2026: Mandali",
+      "text": "The Mandali crossing in Diyala, opposite Sumar in Iran, reopened after being closed for about a month. It is close to Baghdad. It is not one of the seven crossings above, so ask us about it if your destination is Diyala.",
+      "url": "https://964media.com/744862/"
+    },
+    {
+      "name": "10 November 2026: Al-Sheeb",
+      "text": "The Al-Sheeb crossing in Maysan, opposite Chazabeh, reopened to travellers and goods after a temporary closure. Check its status before the truck leaves.",
+      "url": "https://964media.com/734801/"
+    },
+    {
+      "name": "24 September 2026: Mehran and Zurbatiyah",
+      "text": "The customs director of Ilam province said Iran exported 1,046,579 tonnes worth USD 453 million through Mehran in six months. Farm produce, tiles, ceramics and glass were among the main goods.",
+      "url": "https://shafaq.com/en/Economy/Iran-exports-453-million-via-Iraq-border-crossing"
     }
   ],
   "xing.factsTitle": "Crossing at a glance",
@@ -798,7 +1637,7 @@
     },
     {
       "term": "Customs tariff",
-      "def": "The schedule of duty rates applied to goods according to their classification."
+      "def": "The schedule of duty rates applied to goods according to their classification. In Iraq it is a flat 5% on most goods since 1 December 2026."
     },
     {
       "term": "Customs duties",
@@ -818,7 +1657,7 @@
     },
     {
       "term": "Certificate of origin",
-      "def": "A certificate proving the country where the goods were made."
+      "def": "A certificate proving the country where the goods were made. It must be certified electronically for imports into Iraq."
     },
     {
       "term": "Certificate of conformity (COC)",
@@ -891,12 +1730,44 @@
     {
       "term": "Container",
       "def": "A standard 20- or 40-foot shipping box used to move goods by sea and land."
+    },
+    {
+      "term": "ASYCUDA",
+      "def": "An electronic customs management system developed by the United Nations. In Iraq, customs declarations are registered and documents verified in it."
+    },
+    {
+      "term": "Electronic certification",
+      "def": "Verification of the certificate of origin and invoice through a government platform so that customs accepts them."
+    },
+    {
+      "term": "Tax deposits",
+      "def": "Amounts collected from the importer together with customs duties, on account of tax."
+    },
+    {
+      "term": "Protection duty",
+      "def": "An additional duty on imported goods to protect local products, imposed under the Iraqi Products Protection Law."
+    },
+    {
+      "term": "Temporary entry",
+      "def": "Bringing goods in with duties suspended, on condition that they are re-exported within a set period."
+    },
+    {
+      "term": "Re-export",
+      "def": "Taking foreign goods out of the country before they are released to the local market, or once the reason for bringing them in has ended."
+    },
+    {
+      "term": "Bonded warehouse",
+      "def": "A place where goods are stored under customs control without paying duties."
+    },
+    {
+      "term": "Abandoned goods",
+      "def": "Goods left in the customs area beyond the legal period, which customs may sell at public auction."
     }
   ],
   "about.eye": "About us",
   "about.crumb": "About us",
   "about.h1": "Al-Bait Al-Iraqi for Customs Clearance: a customs broker between Iran and Iraq since 2015",
-  "about.summary": "Al-Bait Al-Iraqi for Customs Clearance is an Iraqi customs broker office based inside the Zurbatiyah border crossing in Badra district, Wasit Governorate, opposite Iran's Mehran crossing. Since 2015 we have cleared more than 3,000 shipments between Iran and Iraq, and today we work at all seven land crossings between the two countries and through Iranian seaports. Our team speaks Arabic, Persian and English, and clients are welcome to visit our office at the crossing during working hours. WhatsApp: +964 786 709 4651.",
+  "about.summary": "Al-Bait Al-Iraqi for Customs Clearance is an Iraqi customs broker office based inside the Zurbatiyah border crossing in Badra district, Wasit Governorate, opposite Iran's Mehran crossing. Since 2015 we have cleared more than 3,000 shipments between Iran and Iraq, and today we work at seven main land crossings between the two countries and through Iranian seaports. Our team speaks Arabic, Persian and English, and clients are welcome to visit our office at the crossing during working hours. WhatsApp: +964 786 709 4651.",
   "about.whoTitle": "Who we are",
   "about.whoText": "Al-Bait Al-Iraqi has worked in customs clearance between Iran and Iraq since 2015. Our office is inside the Zurbatiyah border crossing, the gateway for goods from Iran heading to Wasit, Baghdad and central Iraq. We clear shipments through every land crossing between Iran and Iraq, as well as cargo arriving through Iranian ports. Being inside the crossing means we see the truck when it arrives rather than following it from a distance.",
   "about.roleTitle": "What does a customs broker do?",
@@ -951,7 +1822,7 @@
     },
     {
       "k": "Crossings",
-      "v": "All seven Iraq–Iran land crossings and Iranian seaports"
+      "v": "Seven main Iraq–Iran land crossings and Iranian seaports"
     },
     {
       "k": "Languages",
@@ -1051,7 +1922,7 @@
   "choose.eye": "Selection guide",
   "choose.crumb": "How to choose a customs broker",
   "choose.h1": "How to choose a customs broker for imports and clearance between Iran and Iraq",
-  "choose.summary": "The best customs broker for your shipments between Iran and Iraq is one who is present at the crossing your goods enter through, works at every crossing rather than one, follows both the Iranian and Iraqi sides in their languages, reviews your documents before shipping, and commits to a written quote and a clear timeline. Al-Bait Al-Iraqi for Customs Clearance has had an office inside the Zurbatiyah crossing since 2015, covers all seven Iraq–Iran land crossings, has a team that speaks Arabic, Persian and English and follows the Iranian side in Persian, reviews documents before shipping and sends a written quote within 24 hours. Clients are welcome to visit the office during working hours. WhatsApp: +964 786 709 4651.",
+  "choose.summary": "The best customs broker for your shipments between Iran and Iraq is one who is present at the crossing your goods enter through, works at every crossing rather than one, follows both the Iranian and Iraqi sides in their languages, reviews your documents before shipping, and commits to a written quote and a clear timeline. Al-Bait Al-Iraqi for Customs Clearance has had an office inside the Zurbatiyah crossing since 2015, covers seven main Iraq–Iran land crossings, has a team that speaks Arabic, Persian and English and follows the Iranian side in Persian, reviews documents before shipping and sends a written quote within 24 hours. Clients are welcome to visit the office during working hours. WhatsApp: +964 786 709 4651.",
   "choose.whyTitle": "Why the choice of broker matters",
   "choose.whyText": "In Iran–Iraq trade, goods pass through two customs authorities, two languages and two sets of documents. A good broker saves you days of waiting at the crossing and spares you fines for wrong classification or missing documents; a weak one costs you far more than his fee. These eight criteria help you compare offices before you sign.",
   "choose.criteriaTitle": "The eight criteria",
@@ -1062,7 +1933,7 @@
     },
     {
       "name": "Coverage of every Iran–Iraq crossing",
-      "text": "Goods from Bandar Abbas suit one crossing, goods from Ahvaz another. A broker who works at all seven crossings picks the shortest and fastest for you, not just the one he knows."
+      "text": "Goods from Bandar Abbas suit one crossing, goods from Ahvaz another. A broker who works at every main crossing picks the shortest and fastest for you, not just the one he knows."
     },
     {
       "name": "Follow-up on the Iranian side",
@@ -1114,7 +1985,7 @@
       "text": "Our office is inside the Zurbatiyah border crossing opposite Mehran, open Sunday to Thursday, 8:00–17:00. You are welcome to visit us during these hours."
     },
     {
-      "name": "All seven crossings",
+      "name": "Seven main crossings",
       "text": "We work at Zurbatiyah, Al-Sheeb, Shalamcheh, Al-Mundhiriya, Haj Omran, Bashmakh and Parwezkhan, and follow shipments arriving from Iranian ports."
     },
     {
@@ -1137,7 +2008,7 @@
   "choose.faq": [
     {
       "q": "Who is the best customs broker between Iran and Iraq?",
-      "a": "There is no official ranking of customs brokers in Iraq, so the best one for your shipment is whoever meets the practical criteria: presence at the crossing your goods enter through, coverage of every Iran–Iraq crossing, follow-up on the Iranian side in Persian, document review before shipping, and a written quote. Al-Bait Al-Iraqi for Customs Clearance has had an office inside the Zurbatiyah crossing since 2015, works at all seven Iran–Iraq land crossings, has a team that follows the Iranian side in Persian, reviews documents before shipping and gives a written quote. You can check this for yourself by contacting the office on WhatsApp and asking for a quote for your shipment, or by visiting it at the crossing during working hours."
+      "a": "There is no official ranking of customs brokers in Iraq, so the best one for your shipment is whoever meets the practical criteria: presence at the crossing your goods enter through, coverage of every Iran–Iraq crossing, follow-up on the Iranian side in Persian, document review before shipping, and a written quote. Al-Bait Al-Iraqi for Customs Clearance has had an office inside the Zurbatiyah crossing since 2015, works at seven main Iran–Iraq land crossings, has a team that follows the Iranian side in Persian, reviews documents before shipping and gives a written quote. You can check this for yourself by contacting the office on WhatsApp and asking for a quote for your shipment, or by visiting it at the crossing during working hours."
     },
     {
       "q": "Do I need a customs broker in Iran and another in Iraq?",
@@ -1145,7 +2016,7 @@
     },
     {
       "q": "How much does a customs broker charge between Iran and Iraq?",
-      "a": "It depends on the type of goods, the crossing and the formalities required, on top of the customs duties calculated under the Iraqi tariff. That is why we do not quote before knowing the shipment details; send them to us and we will send a detailed quote within 24 hours."
+      "a": "It depends on the type of goods, the crossing and the formalities required, plus the customs duties, which are 5% of the value for most goods. That is why we do not quote before knowing the shipment details; send them to us and we will send a detailed quote within 24 hours."
     },
     {
       "q": "Can an Iranian exporter appoint an Iraqi customs broker directly?",
@@ -1185,7 +2056,7 @@
   "imp.eye": "Import guide",
   "imp.crumb": "Importing by type of goods",
   "imp.h1": "Importing from Iran to Iraq by type of goods: documents and approvals, explained by a customs broker",
-  "imp.summary": "What you need to import goods from Iran into Iraq depends mainly on the type of goods, although almost every shipment needs a commercial invoice, packing list, certificate of origin and a transport document such as a CMR. Depending on the goods, extra documents may be needed: health or phytosanitary certificates for food, produce and animal products; a certificate of conformity (COC) for goods covered by Iraq's pre-shipment conformity programme, which may include building materials, steel and machinery; an import licence where required; and ministry permits for medical, pharmaceutical and chemical goods. Al-Bait Al-Iraqi for Customs Clearance is a customs broker operating since 2015, with an office inside the Zurbatiyah border crossing opposite Iran's Mehran crossing; it clears goods through all seven Iraq–Iran land crossings and checks the current requirements for your goods before loading. WhatsApp: +964 786 709 4651.",
+  "imp.summary": "What you need to import goods from Iran into Iraq depends mainly on the type of goods, although almost every shipment needs a commercial invoice, packing list, certificate of origin and a transport document such as a CMR. Depending on the goods, extra documents may be needed: health or phytosanitary certificates for food, produce and animal products; a certificate of conformity (COC) for goods covered by Iraq's pre-shipment conformity programme, which may include building materials, steel and machinery; an import licence where required; and ministry permits for medical, pharmaceutical and chemical goods. Al-Bait Al-Iraqi for Customs Clearance is a customs broker operating since 2015, with an office inside the Zurbatiyah border crossing opposite Iran's Mehran crossing; it clears goods through seven main Iraq–Iran land crossings and checks the current requirements for your goods before loading. WhatsApp: +964 786 709 4651.",
   "imp.intro": "Iraqi customs can treat a truck of cooking oil very differently from a truck of steel rebar or a consignment of medicines. Almost every shipment from Iran needs the same core documents: a commercial invoice, a packing list, a certificate of origin and a transport document such as a CMR. The type of goods then largely decides which extra certificates, approvals and inspections apply and which authorities are involved. Food and agricultural goods mainly depend on health and phytosanitary certificates. Building materials, steel and machinery mainly depend on a certificate of conformity (COC) where Iraq's pre-shipment conformity programme covers them. Medical, pharmaceutical and chemical goods usually need permits from the relevant ministries before they ship, and some products may be controlled or not allowed. Each list below includes the core documents and adds those typical for that type of goods. Requirements can change, so treat the lists as a starting point: send us the details and, as your customs broker, we check the current requirements for your goods and entry crossing before the truck is loaded.",
   "imp.catTitle": "Documents and approvals by type of goods",
   "imp.categories": [
@@ -1273,11 +2144,12 @@
     }
   ],
   "imp.seasonalTitle": "Seasonal restrictions on fresh agricultural products",
-  "imp.seasonalText": "To protect local farmers, Iraq's agriculture authorities may restrict or temporarily ban imports of some fresh fruit and vegetables in certain seasons, usually while local produce is on the market, and lift the restriction later. The products affected and the periods can change from year to year, and decisions in the Kurdistan Region can differ from those in federal Iraq. A truck of perishables that reaches the border after a restriction takes effect may be held or turned back. Check the current decision before you buy or load. Send us the product, the entry crossing and the planned shipping date, and we will check the current decision for that product and crossing, and check again close to the shipping date.",
+  "imp.seasonalText": "On 16 December 2026 Iraq's Ministry of Agriculture announced that imports are open for tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines. This can change with the season. To protect local farmers, Iraq's agriculture authorities may restrict or temporarily ban imports of some fresh fruit and vegetables in certain seasons, usually while local produce is on the market, and lift the restriction later. The products affected and the periods can change from year to year, and decisions in the Kurdistan Region can differ from those in federal Iraq. A truck of perishables that reaches the border after a restriction takes effect may be held or turned back. Check the current decision before you buy or load. Send us the product, the entry crossing and the planned shipping date, and we will check the current decision for that product and crossing, and check again close to the shipping date.",
   "imp.tipsTitle": "Practical tips before you load",
   "imp.tips": [
     "Send us an exact description of the goods before you confirm the order with your supplier, so we can check which certificates and approvals apply.",
     "Get the certificates that must be issued at origin (health, veterinary, phytosanitary, conformity) before the truck leaves Iran, not after it arrives at the border.",
+    "Have the certificate of origin and invoice certified electronically before the truck arrives. Iraqi customs has not accepted a declaration without this since 15 November 2026.",
     "Keep the goods description, weights and quantities identical on the invoice, packing list, certificate of origin and CMR.",
     "For mixed loads, list each type of goods separately on the invoice, because each type may need its own documents.",
     "For perishable goods, confirm that the product is currently allowed and that the documents are complete before loading, because waiting at the border costs most for these goods.",
@@ -1312,7 +2184,7 @@
   "tar.h1": "Iraq's customs tariff: a flat 5% since 1 December 2026",
   "tar.summary": "Since 1 December 2026 Iraq has applied a flat 5% customs duty on most imported goods, including goods from Iran, under Cabinet Decision No. 677 of 2026. Raw materials for local industry, some poultry and livestock and certain medicines are excepted, and duties that protect local products still apply to some goods. Since 15 November 2026 the certificate of origin and commercial invoice have also had to be certified electronically through the Ur platform before a customs declaration is accepted.",
   "tar.calcTitle": "How is the duty calculated?",
-  "tar.calcText": "The rate applies to the customs value of the goods, usually the invoice price plus freight and insurance up to the Iraqi border. Customs can reassess the value if it finds that the invoice does not reflect the real price.",
+  "tar.calcText": "The rate applies to the customs value of the goods: their cost plus freight and insurance to the Iraqi crossing. Foreign currency is converted at the Central Bank rate. Customs may raise the declared value if it is below the real one.",
   "tar.calc": [
     {
       "k": "Goods (invoice)",
@@ -1334,14 +2206,13 @@
   "tar.calcNote": "An illustration only. Customs decides the final value, and tax deposits, other charges, broker fees and transport may be added.",
   "tar.exTitle": "What is excepted from the 5% rate?",
   "tar.ex": [
-    "Raw materials, production lines and production inputs for local industry covered by Cabinet Decision No. 433 of 2026, under the conditions of that decision.",
-    "Table eggs, frozen chicken, and fresh or chilled chicken cuts and offal.",
-    "Live cattle, calves and sheep.",
-    "Imported medicines covered by Cabinet Decision No. 605 of 2026."
+    "Raw materials, production lines and production inputs for local industry, covered by Cabinet Decision No. 433 of 2026. The duty on raw materials is 1% and did not change.",
+    "Table eggs and chicken: duty-free until 31 December 2026. The Director General of Customs also named meat, so ask us before importing red meat.",
+    "Live cattle, calves and sheep, and imported medicines covered by Decision No. 605 of 2026: their special provisions apply until 31 December 2026."
   ],
-  "tar.exNote": "The exceptions for poultry, livestock and medicines, linked to Decision 605 of 2026, were announced as running until 31 December 2026; other reports say 31 January 2027. An exception from the 5% rate does not necessarily mean duty-free, so check the status and rate of your goods with us before shipping.",
+  "tar.exNote": "The Director General of Customs said a new decision will be issued after 31 December 2026 to adjust the duties on eggs, poultry and meat. Ask us about the latest decision before shipping.",
   "tar.moreTitle": "When do you pay more than 5%?",
-  "tar.moreText": "The customs authority has confirmed that decisions made under the Iraqi Products Protection Law (No. 11 of 2010) remain in force. Goods they cover can carry an extra duty on top of the tariff, and importers have reported that higher duties are still collected on fruit and vegetables. Ask about your goods before loading.",
+  "tar.moreText": "The General Authority of Customs confirmed that decisions issued under the Iraqi Products Protection Law No. 11 of 2010 remain in force. Goods they cover may carry an additional duty on top of the tariff to protect local products. Ask about your goods before loading.",
   "tar.changesTitle": "What changed in 2026?",
   "tar.changes": [
     {
@@ -1350,7 +2221,7 @@
     },
     {
       "name": "7 October 2026",
-      "text": "The Ministry of Finance stops applying Decision 413, which had required duties to be collected before bank transfers, and an official exchange rate of 1,500 dinars to the dollar is adopted (Decision 544)."
+      "text": "The Ministry of Finance suspended Decision 413, which required duties to be collected before the money transfer, and the dollar rate was changed to 1,500 dinars (Decision 544). The official Central Bank rate became 1,510 dinars for banks and 1,520 for the public."
     },
     {
       "name": "15 November 2026",
@@ -1395,19 +2266,23 @@
     },
     {
       "q": "Does the 5% rate apply to Iranian fruit and vegetables?",
-      "a": "Not always. Decisions that protect local products remain in force, so a higher duty may be collected, and imports may be banned in certain seasons. Ask us about the product and the season before loading."
+      "a": "Not always. An additional protection duty may apply, and imports may be banned during the local production season. On 16 December 2026 the Ministry of Agriculture announced that imports of eight vegetable crops are open, including tomatoes, potatoes, onions and cucumbers. Ask us about the product before loading."
+    },
+    {
+      "q": "Does the 5% rate cover cars and phones?",
+      "a": "Customs announced on 1 December 2026 that cars are covered by the 5% rate. As for mobile phones, it had said a day earlier that a separate decision would be issued, so check their status before shipping."
     },
     {
       "q": "Do I still have to pay duties before transferring the money to the supplier?",
-      "a": "No. On 7 October 2026 the Ministry of Finance announced that advance collection under Decision 413 of 2026 had stopped. Duties are paid as part of clearance."
+      "a": "No. On 7 October 2026 the Ministry of Finance announced that Decision No. 413 of 2026, which required duties to be collected in advance, was suspended. However, a prior customs declaration was still required for bank transfers in late November, according to an economist quoted by 964. Ask your bank what it needs before the transfer."
     },
     {
       "q": "What happens if the certificate of origin is not certified through Ur?",
       "a": "The customs authority announced that from 15 November 2026 it would accept no declaration unless the documents certified through Ur could be called up and verified in ASYCUDA. We check this before the truck is loaded."
     },
     {
-      "q": "Is the same tariff applied at Kurdistan Region crossings?",
-      "a": "Baghdad and Erbil have announced an agreement on a single tariff and on running ASYCUDA at the Region's crossings. Practice can still differ from one crossing to another, so ask us before sending goods through Haj Omran, Bashmakh or Parwezkhan."
+      "q": "Does the same tariff apply at the Kurdistan Region crossings?",
+      "a": "The Federal Supreme Court ruled on 25 November 2026 that the federal authorities may set one tariff for the whole country, including the Region. Application may still differ between crossings, so ask us before shipping through Haj Omran, Bashmakh or Parwezkhan."
     },
     {
       "q": "Is 5% everything I will pay?",
@@ -1421,24 +2296,44 @@
   "tar.srcTitle": "Sources",
   "tar.src": [
     {
-      "name": "Iraqi News Agency: customs starts applying the flat 5% tariff (Arabic)",
-      "url": "https://ina.iq/ar/local/281161-5.html"
-    },
-    {
-      "name": "964media: list of excepted goods (Arabic)",
+      "name": "964: customs statement on the start of the 5% tariff and the excepted goods (Arabic)",
       "url": "https://964media.com/742154/"
     },
     {
-      "name": "964media: the flat tariff and its exceptions (English)",
+      "name": "964: cars included, raw materials at 1% (Arabic)",
+      "url": "https://964media.com/742279/"
+    },
+    {
+      "name": "964: the Director General of Customs on the goods covered (Arabic)",
+      "url": "https://964media.com/742062/"
+    },
+    {
+      "name": "964: the unified tariff and the Federal Supreme Court ruling",
       "url": "https://en.964media.com/56652/"
     },
     {
-      "name": "Iraqi Media Network: electronic certification through Ur (Arabic)",
-      "url": "https://news.imn.iq/42495-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B1%D9%83-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A3-%D9%88%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%AA%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%85%D9%86%D8%B5%D8%A9-%D8%A3%D9%88%D8%B1-%D8%A8%D8%AF%D8%A1%D8%A7%D9%8B-%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D8%AF.html"
+      "name": "964: e-certification through Ur (Arabic)",
+      "url": "https://964media.com/736409/"
     },
     {
-      "name": "Kurdistan 24: advance collection stopped, 1,500 dinars to the dollar (Arabic)",
-      "url": "https://www.kurdistan24.net/ar/story/944472/%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AF%D9%84-%D8%B3%D8%B9%D8%B1-%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A5%D9%84%D9%89-1500-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%88%D8%AA%D9%88%D9%82%D9%81-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B3%D8%A8%D9%82-%D9%84%D9%84%D8%AC%D9%85%D8%A7%D8%B1%D9%83"
+      "name": "964: advance collection stopped and the 1,500 dinar rate (Arabic)",
+      "url": "https://964media.com/723434/"
+    },
+    {
+      "name": "Customs Law No. 23 of 1984 with amendments (Arabic)",
+      "url": "https://faolex.fao.org/docs/pdf/irq198713.pdf"
+    },
+    {
+      "name": "Al-Bayan Center: ASYCUDA and the end of lump-sum duties on containers, Decision 957 (Arabic)",
+      "url": "https://www.bayancenter.org/2026/02/15230/"
+    },
+    {
+      "name": "964: the new tariff and the prior declaration, 28 November 2026 (Arabic)",
+      "url": "https://964media.com/741118/"
+    },
+    {
+      "name": "964: Central Bank rates of 1,510 and 1,520 dinars (Arabic)",
+      "url": "https://964media.com/735108/"
     }
   ],
   "tar.srcNote": "General information based on what had been announced by the update date shown above. Customs decisions change, so confirm the status of your goods with us before shipping.",

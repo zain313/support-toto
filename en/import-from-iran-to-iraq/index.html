@@ -55,7 +55,7 @@
 --gold-deep: #a88a36;
 --ink: #0c1424;
 --ink-2: #38465f;
---muted: #6a7588;
+--muted: #647082;
 --line: #e6e9f0;
 --bg: #fbfaf6;
 --white: #ffffff;
@@ -839,6 +839,19 @@ a[href^="tel:"]{ white-space: nowrap; }
 .table-wrap a{ color: var(--navy); font-weight:700; border-bottom:1px solid var(--gold); }
 .table-wrap td:first-child{ color: var(--muted); font-weight:700; width:44px; }
 .table-wrap tr.hq td{ background: #fffaf0; }
+.table-wrap.stack table{ min-width:0; }
+.table-wrap.stack td:first-child{ width:30%; color: var(--navy); }
+@media (max-width: 640px){
+.table-wrap.stack{ border:0; background:none; overflow:visible; }
+.table-wrap.stack table, .table-wrap.stack tbody, .table-wrap.stack tr, .table-wrap.stack td{ display:block; width:auto; }
+.table-wrap.stack thead{ display:none; }
+.table-wrap.stack tr{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:14px 16px; margin-bottom:12px; }
+.table-wrap.stack tr:last-child{ margin-bottom:0; }
+.table-wrap.stack td, .table-wrap.stack td:first-child{ width:auto; padding:0; border:0; }
+.table-wrap.stack td:first-child{ font-size:16px; font-weight:800; }
+.table-wrap.stack td[data-h]{ margin-top:8px; line-height:1.75; color: var(--ink-2); }
+.table-wrap.stack td[data-h]::before{ content: attr(data-h) ": "; font-weight:700; font-size:13.5px; color: var(--muted); }
+}
 .guide-body .ports{ grid-template-columns: repeat(2, 1fr); }
 .guide-body .ports li{ background:#fff; border-color: var(--line); }
 .guide-body .ports strong{ color: var(--navy); }
@@ -855,6 +868,21 @@ a[href^="tel:"]{ white-space: nowrap; }
 .docs div{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:16px 18px; }
 .docs dt{ font-weight:800; color: var(--navy); margin-bottom:4px; }
 .docs dd{ margin:0; color: var(--muted); font-size:14.5px; line-height:1.7; }
+.guide-body section > h3{ font-size:19px; color: var(--navy); margin: 28px 0 14px; font-weight:800; }
+.guide-body .docs + p, .guide-body .facts + p, .guide-body .bullets + p, .guide-body .howto + p, .guide-body .table-wrap + p{ margin-top:16px; }
+.guide-body p + .bullets, .guide-body p + .howto, .guide-body p + .docs, .guide-body p + .facts, .guide-body p + .table-wrap{ margin-top:18px; }
+.toc{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin: 0 0 52px; }
+.guide-body .toc h2{ font-size:18px; margin:0 0 12px; }
+.toc ol{ margin:0; padding:0; list-style:none; columns: 2; column-gap: 32px; }
+.toc li{ break-inside: avoid; }
+.toc a{ display:block; padding:8px 0; color: var(--navy); font-weight:700; font-size:15px; line-height:1.55; border-bottom:1px solid var(--line); }
+.toc a:hover{ color: var(--gold-deep); }
+.chapters{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns: repeat(2, 1fr); gap:14px; }
+.chapters a{ position:relative; display:block; height:100%; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:18px 20px; padding-inline-start:66px; }
+.chapters a:hover{ border-color: var(--gold); }
+.chapters .no{ position:absolute; inset-inline-start:18px; top:18px; width:34px; height:34px; border-radius:50%; background: var(--navy); color: var(--gold); display:grid; place-items:center; font-weight:800; font-family:'Inter',var(--font); }
+.chapters strong{ display:block; color: var(--navy); font-size:16px; line-height:1.55; }
+.chapters .d{ display:block; margin-top:6px; color: var(--muted); font-size:14px; line-height:1.7; }
 .guide-body .note{ margin-top:14px; font-size:15px; color: var(--muted); }
 .guide-body .faq{ max-width:none; }
 .guide-cta{ background: var(--navy); border-radius: 18px; padding: 34px 32px; text-align:center; }
@@ -865,7 +893,10 @@ a[href^="tel:"]{ white-space: nowrap; }
 .ports{ grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px){
-.crossings, .facts, .gloss-list{ grid-template-columns: 1fr; }
+.crossings, .facts, .gloss-list, .chapters{ grid-template-columns: 1fr; }
+.toc ol{ columns:1; }
+.toc{ padding:18px 18px; }
+.chapters a{ padding-inline-start:62px; }
 .numbers{ grid-template-columns: repeat(2, 1fr); }
 .crossing .pair{ grid-template-columns: 1fr; gap:6px; }
 .crossing .swap{ transform: rotate(90deg); justify-self:start; }
@@ -986,10 +1017,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <a href="/en/#cases">Our cases</a>
 <a href="/en/#why">Why Us</a>
 <a href="/en/#faq">FAQ</a>
-<a href="/en/iran-iraq-customs-clearance/">Iran–Iraq clearance guide</a>
+<a href="/en/iran-iraq-customs-clearance/">Complete clearance guide</a>
 <a href="/en/border-crossings/">Border crossings</a>
 <a href="/en/china-to-iraq-via-iran/">China to Iraq via Iran</a>
-<a href="/en/import-from-iran-to-iraq/">Importing by type of goods</a>
+<a href="/en/import-from-iran-to-iraq/">Importing by type of goods</a><a href="/en/iraq-customs-tariff/">Customs tariff</a>
 <a href="/en/customs-glossary/">Customs glossary</a>
 <a href="/en/about/">About us</a>
 <a href="/en/how-to-choose-a-customs-broker-iran-iraq/">How to choose a customs broker</a>
@@ -1016,7 +1047,7 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <div class="container guide-body">
 <aside class="tldr">
 <h2>In short</h2>
-<p>What you need to import goods from Iran into Iraq depends mainly on the type of goods, although almost every shipment needs a commercial invoice, packing list, certificate of origin and a transport document such as a CMR. Depending on the goods, extra documents may be needed: health or phytosanitary certificates for food, produce and animal products; a certificate of conformity (COC) for goods covered by Iraq&#39;s pre-shipment conformity programme, which may include building materials, steel and machinery; an import licence where required; and ministry permits for medical, pharmaceutical and chemical goods. Al-Bait Al-Iraqi for Customs Clearance is a customs broker operating since 2015, with an office inside the Zurbatiyah border crossing opposite Iran&#39;s Mehran crossing; it clears goods through all seven Iraq–Iran land crossings and checks the current requirements for your goods before loading. WhatsApp: <a href="https://wa.me/9647867094651" target="_blank" rel="noopener" dir="ltr">+964 786 709 4651</a>.</p>
+<p>What you need to import goods from Iran into Iraq depends mainly on the type of goods, although almost every shipment needs a commercial invoice, packing list, certificate of origin and a transport document such as a CMR. Depending on the goods, extra documents may be needed: health or phytosanitary certificates for food, produce and animal products; a certificate of conformity (COC) for goods covered by Iraq&#39;s pre-shipment conformity programme, which may include building materials, steel and machinery; an import licence where required; and ministry permits for medical, pharmaceutical and chemical goods. Al-Bait Al-Iraqi for Customs Clearance is a customs broker operating since 2015, with an office inside the Zurbatiyah border crossing opposite Iran&#39;s Mehran crossing; it clears goods through seven main Iraq–Iran land crossings and checks the current requirements for your goods before loading. WhatsApp: <a href="https://wa.me/9647867094651" target="_blank" rel="noopener" dir="ltr">+964 786 709 4651</a>.</p>
 <a href="https://wa.me/9647867094651" target="_blank" rel="noopener" class="wa-btn">
 <span class="wa-ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 1.9 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6.3 1.5h.1c6.6 0 12-5.4 12-12S22.6 3 16 3zm6.9 17c-.3.8-1.6 1.6-2.3 1.7-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.4-1.4-5.6-4.8-5.8-5-.2-.2-1.4-1.8-1.4-3.5s.9-2.5 1.2-2.8c.3-.3.7-.4 1-.4h.7c.2 0 .5 0 .8.6.3.7 1 2.5 1.1 2.7.1.2.1.4 0 .6-.1.2-.2.3-.4.5-.2.2-.4.4-.5.5-.2.2-.4.4-.2.7.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.5 2.9 1.7.4.2.6.2.8-.1.2-.3.9-1 1.1-1.4.2-.4.4-.3.7-.2.3.1 1.9.9 2.2 1.1.3.2.5.2.6.4.1.2.1.9-.2 1.6z"/></svg></span>
 <span class="lbl"><span class="t">Chat on WhatsApp</span><span class="s" dir="ltr">+964 786 709 4651</span></span>
@@ -1036,17 +1067,18 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <div class="imp-cat" id="goods-6"><h3>Machinery, equipment and spare parts</h3><p class="ex">Industrial and agricultural machinery, generators, pumps, construction equipment, electrical equipment, vehicle and machine spare parts</p><ul class="bullets"><li>Commercial invoice with models and, where applicable, serial numbers</li><li>Packing list, certificate of origin and transport document (CMR or bill of lading)</li><li>Technical specifications or catalogue where requested</li><li>Certificate of conformity (COC) where covered</li><li>Import licence where required</li></ul><p class="note">Tell us before loading whether the goods are new or used and what their dimensions are, so we can check the conditions that apply, since used machinery and parts may face extra conditions and oversized equipment needs suitable transport arranged in advance.</p></div>
 <div class="imp-cat" id="goods-7"><h3>Chemicals, medical and pharmaceutical goods</h3><p class="ex">Medicines, medical devices and consumables, laboratory supplies, cosmetics, industrial chemicals, fertilisers and pesticides, cleaning products</p><ul class="bullets"><li>Prior permit from the relevant ministry where required (usually for medicines, medical devices, pesticides and many chemicals)</li><li>Certificate of analysis and/or safety data sheet (SDS), where applicable to the product</li><li>Product or company registration where required</li><li>Certificate of origin</li><li>Commercial invoice, packing list and transport document (CMR or bill of lading)</li></ul><p class="note">Depending on the product, permits may come from the health, agriculture or another relevant ministry and are usually needed before the goods ship, and some chemicals and medicines may be controlled or not allowed at all, so check before buying and load only once the approvals are in hand.</p></div>
 </div>
-<p class="note"><a class="text-link" href="/en/customs-glossary/">Customs glossary</a> · <a class="text-link" href="/en/iran-iraq-customs-clearance/">Read the Iran–Iraq customs clearance guide</a></p>
+<p class="note"><a class="text-link" href="/en/customs-glossary/">Customs glossary</a> · <a class="text-link" href="/en/iran-iraq-customs-clearance/">Read the complete customs clearance guide</a></p>
 </section>
 <section id="seasonal">
 <h2>Seasonal restrictions on fresh agricultural products</h2>
-<p>To protect local farmers, Iraq&#39;s agriculture authorities may restrict or temporarily ban imports of some fresh fruit and vegetables in certain seasons, usually while local produce is on the market, and lift the restriction later. The products affected and the periods can change from year to year, and decisions in the Kurdistan Region can differ from those in federal Iraq. A truck of perishables that reaches the border after a restriction takes effect may be held or turned back. Check the current decision before you buy or load. Send us the product, the entry crossing and the planned shipping date, and we will check the current decision for that product and crossing, and check again close to the shipping date.</p>
+<p>On 16 December 2026 Iraq&#39;s Ministry of Agriculture announced that imports are open for tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines. This can change with the season. To protect local farmers, Iraq&#39;s agriculture authorities may restrict or temporarily ban imports of some fresh fruit and vegetables in certain seasons, usually while local produce is on the market, and lift the restriction later. The products affected and the periods can change from year to year, and decisions in the Kurdistan Region can differ from those in federal Iraq. A truck of perishables that reaches the border after a restriction takes effect may be held or turned back. Check the current decision before you buy or load. Send us the product, the entry crossing and the planned shipping date, and we will check the current decision for that product and crossing, and check again close to the shipping date.</p>
 </section>
 <section id="tips">
 <h2>Practical tips before you load</h2>
 <ul class="bullets">
 <li>Send us an exact description of the goods before you confirm the order with your supplier, so we can check which certificates and approvals apply.</li>
 <li>Get the certificates that must be issued at origin (health, veterinary, phytosanitary, conformity) before the truck leaves Iran, not after it arrives at the border.</li>
+<li>Have the certificate of origin and invoice certified electronically before the truck arrives. Iraqi customs has not accepted a declaration without this since 15 November 2026.</li>
 <li>Keep the goods description, weights and quantities identical on the invoice, packing list, certificate of origin and CMR.</li>
 <li>For mixed loads, list each type of goods separately on the invoice, because each type may need its own documents.</li>
 <li>For perishable goods, confirm that the product is currently allowed and that the documents are complete before loading, because waiting at the border costs most for these goods.</li>
@@ -1066,10 +1098,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <section class="related" id="related">
 <h2>Related guides</h2>
 <ul>
-<li><a href="/en/iran-iraq-customs-clearance/"><small>Practical guide</small><strong>Iran–Iraq customs clearance guide: border crossings, ports, documents and steps</strong></a></li>
-<li><a href="/en/border-crossings/"><small>Border crossings</small><strong>Border crossings between Iraq and Iran</strong></a></li>
-<li><a href="/en/how-to-choose-a-customs-broker-iran-iraq/"><small>Selection guide</small><strong>How to choose a customs broker for imports and clearance between Iran and Iraq</strong></a></li>
-<li><a href="/en/customs-glossary/"><small>Glossary</small><strong>Customs clearance glossary in four languages</strong></a></li>
+<li><a href="/en/iraq-customs-documents/"><small>Documents and certification</small><strong>Customs clearance documents in Iraq and how to certify them online</strong></a></li>
+<li><a href="/en/iraq-import-licence-banned-goods/"><small>Licences and bans</small><strong>Import licences, restricted goods and banned goods in Iraq</strong></a></li>
+<li><a href="/en/iraq-customs-tariff/"><small>Duties and ASYCUDA</small><strong>Iraq&#39;s customs tariff: a flat 5% since 1 December 2026</strong></a></li>
+<li><a href="/en/iran-iraq-customs-clearance/"><small>Complete guide</small><strong>Customs clearance in Iraq: the complete guide to importing from Iran</strong></a></li>
 </ul>
 </section>
 <section class="guide-cta">
@@ -1109,10 +1141,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <li><a href="/en/#iran">Iran crossings</a></li>
 <li><a href="/en/#cases">Our cases</a></li>
 <li><a href="/en/#faq">FAQ</a></li>
-<li><a href="/en/iran-iraq-customs-clearance/">Iran–Iraq clearance guide</a></li>
+<li><a href="/en/iran-iraq-customs-clearance/">Complete clearance guide</a></li>
 <li><a href="/en/border-crossings/">Border crossings</a></li>
 <li><a href="/en/china-to-iraq-via-iran/">China to Iraq via Iran</a></li>
-<li><a href="/en/import-from-iran-to-iraq/">Importing by type of goods</a></li>
+<li><a href="/en/import-from-iran-to-iraq/">Importing by type of goods</a></li><li><a href="/en/iraq-customs-tariff/">Customs tariff</a></li>
 <li><a href="/en/customs-glossary/">Customs glossary</a></li>
 <li><a href="/en/about/">About us</a></li>
 <li><a href="/en/how-to-choose-a-customs-broker-iran-iraq/">How to choose a customs broker</a></li>

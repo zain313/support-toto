@@ -57,7 +57,7 @@
 --gold-deep: #a88a36;
 --ink: #0c1424;
 --ink-2: #38465f;
---muted: #6a7588;
+--muted: #647082;
 --line: #e6e9f0;
 --bg: #fbfaf6;
 --white: #ffffff;
@@ -841,6 +841,19 @@ a[href^="tel:"]{ white-space: nowrap; }
 .table-wrap a{ color: var(--navy); font-weight:700; border-bottom:1px solid var(--gold); }
 .table-wrap td:first-child{ color: var(--muted); font-weight:700; width:44px; }
 .table-wrap tr.hq td{ background: #fffaf0; }
+.table-wrap.stack table{ min-width:0; }
+.table-wrap.stack td:first-child{ width:30%; color: var(--navy); }
+@media (max-width: 640px){
+.table-wrap.stack{ border:0; background:none; overflow:visible; }
+.table-wrap.stack table, .table-wrap.stack tbody, .table-wrap.stack tr, .table-wrap.stack td{ display:block; width:auto; }
+.table-wrap.stack thead{ display:none; }
+.table-wrap.stack tr{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:14px 16px; margin-bottom:12px; }
+.table-wrap.stack tr:last-child{ margin-bottom:0; }
+.table-wrap.stack td, .table-wrap.stack td:first-child{ width:auto; padding:0; border:0; }
+.table-wrap.stack td:first-child{ font-size:16px; font-weight:800; }
+.table-wrap.stack td[data-h]{ margin-top:8px; line-height:1.75; color: var(--ink-2); }
+.table-wrap.stack td[data-h]::before{ content: attr(data-h) ": "; font-weight:700; font-size:13.5px; color: var(--muted); }
+}
 .guide-body .ports{ grid-template-columns: repeat(2, 1fr); }
 .guide-body .ports li{ background:#fff; border-color: var(--line); }
 .guide-body .ports strong{ color: var(--navy); }
@@ -857,6 +870,21 @@ a[href^="tel:"]{ white-space: nowrap; }
 .docs div{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:16px 18px; }
 .docs dt{ font-weight:800; color: var(--navy); margin-bottom:4px; }
 .docs dd{ margin:0; color: var(--muted); font-size:14.5px; line-height:1.7; }
+.guide-body section > h3{ font-size:19px; color: var(--navy); margin: 28px 0 14px; font-weight:800; }
+.guide-body .docs + p, .guide-body .facts + p, .guide-body .bullets + p, .guide-body .howto + p, .guide-body .table-wrap + p{ margin-top:16px; }
+.guide-body p + .bullets, .guide-body p + .howto, .guide-body p + .docs, .guide-body p + .facts, .guide-body p + .table-wrap{ margin-top:18px; }
+.toc{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin: 0 0 52px; }
+.guide-body .toc h2{ font-size:18px; margin:0 0 12px; }
+.toc ol{ margin:0; padding:0; list-style:none; columns: 2; column-gap: 32px; }
+.toc li{ break-inside: avoid; }
+.toc a{ display:block; padding:8px 0; color: var(--navy); font-weight:700; font-size:15px; line-height:1.55; border-bottom:1px solid var(--line); }
+.toc a:hover{ color: var(--gold-deep); }
+.chapters{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns: repeat(2, 1fr); gap:14px; }
+.chapters a{ position:relative; display:block; height:100%; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:18px 20px; padding-inline-start:66px; }
+.chapters a:hover{ border-color: var(--gold); }
+.chapters .no{ position:absolute; inset-inline-start:18px; top:18px; width:34px; height:34px; border-radius:50%; background: var(--navy); color: var(--gold); display:grid; place-items:center; font-weight:800; font-family:'Inter',var(--font); }
+.chapters strong{ display:block; color: var(--navy); font-size:16px; line-height:1.55; }
+.chapters .d{ display:block; margin-top:6px; color: var(--muted); font-size:14px; line-height:1.7; }
 .guide-body .note{ margin-top:14px; font-size:15px; color: var(--muted); }
 .guide-body .faq{ max-width:none; }
 .guide-cta{ background: var(--navy); border-radius: 18px; padding: 34px 32px; text-align:center; }
@@ -867,7 +895,10 @@ a[href^="tel:"]{ white-space: nowrap; }
 .ports{ grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px){
-.crossings, .facts, .gloss-list{ grid-template-columns: 1fr; }
+.crossings, .facts, .gloss-list, .chapters{ grid-template-columns: 1fr; }
+.toc ol{ columns:1; }
+.toc{ padding:18px 18px; }
+.chapters a{ padding-inline-start:62px; }
 .numbers{ grid-template-columns: repeat(2, 1fr); }
 .crossing .pair{ grid-template-columns: 1fr; gap:6px; }
 .crossing .swap{ transform: rotate(90deg); justify-self:start; }
@@ -988,10 +1019,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <a href="/fa/#cases">نمونه ترخیص‌ها</a>
 <a href="/fa/#why">چرا ما</a>
 <a href="/fa/#faq">پرسش‌های متداول</a>
-<a href="/fa/iran-iraq-customs-clearance/">راهنمای ترخیص ایران و عراق</a>
+<a href="/fa/iran-iraq-customs-clearance/">راهنمای کامل ترخیص در عراق</a>
 <a href="/fa/border-crossings/">گذرگاه‌های مرزی</a>
 <a href="/fa/china-to-iraq-via-iran/">حمل از چین به عراق از راه ایران</a>
-<a href="/fa/import-from-iran-to-iraq/">واردات بر اساس نوع کالا</a>
+<a href="/fa/import-from-iran-to-iraq/">واردات بر اساس نوع کالا</a><a href="/fa/iraq-customs-tariff/">تعرفه گمرکی عراق</a>
 <a href="/fa/customs-glossary/">واژه‌نامه گمرکی</a>
 <a href="/fa/about/">درباره ما</a>
 <a href="/fa/how-to-choose-a-customs-broker-iran-iraq/">چگونه ترخیص‌کار انتخاب کنیم</a>
@@ -1044,7 +1075,7 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <section id="how">
 <h2>چگونه کالای شما را ترخیص می‌کنیم</h2>
 <p>مدارک شما را پیش از بارگیری بررسی می‌کنیم، هنگام رسیدن کامیون اظهارنامه گمرکی را تسلیم می‌کنیم، بازرسی و پرداخت حقوق گمرکی را تا ترخیص نهایی پیگیری می‌کنیم و در هر مرحله از طریق واتساپ به شما اطلاع می‌دهیم.</p>
-<p><a class="text-link" href="/fa/iran-iraq-customs-clearance/">راهنمای ترخیص بین ایران و عراق را بخوانید</a></p>
+<p><a class="text-link" href="/fa/iran-iraq-customs-clearance/">راهنمای کامل ترخیص گمرکی در عراق را بخوانید</a></p>
 </section>
 <section id="faq">
 <h2>پرسش‌ها درباره این مرز</h2>
@@ -1068,10 +1099,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <section class="related" id="related">
 <h2>راهنماهای مرتبط</h2>
 <ul>
-<li><a href="/fa/iran-iraq-customs-clearance/"><small>راهنمای کاربردی</small><strong>راهنمای صادرات و ترخیص گمرکی کالا از ایران به عراق: مرزها، بنادر، مدارک و مراحل</strong></a></li>
-<li><a href="/fa/import-from-iran-to-iraq/"><small>راهنمای واردات</small><strong>واردات از ایران به عراق بر اساس نوع کالا: مدارک و مجوزهای لازم از زبان یک ترخیص‌کار گمرکی</strong></a></li>
+<li><a href="/fa/iran-iraq-customs-clearance/"><small>راهنمای کامل</small><strong>راهنمای کامل ترخیص گمرکی در عراق و صادرات کالا از ایران</strong></a></li>
+<li><a href="/fa/iraq-customs-documents/"><small>مدارک و تأیید</small><strong>مدارک ترخیص کالا در عراق و تأیید الکترونیکی آن‌ها</strong></a></li>
+<li><a href="/fa/iraq-customs-tariff/"><small>حقوق گمرکی و آسیکودا</small><strong>تعرفه گمرکی عراق: نرخ یکسان ۵ درصد از ۱ دسامبر ۲۰۲۶</strong></a></li>
 <li><a href="/fa/border-crossings/"><small>گذرگاه‌های مرزی</small><strong>گذرگاه‌های مرزی ایران و عراق</strong></a></li>
-<li><a href="/fa/how-to-choose-a-customs-broker-iran-iraq/"><small>راهنمای انتخاب</small><strong>چگونه برای صادرات و ترخیص کالا بین ایران و عراق ترخیص‌کار انتخاب کنیم</strong></a></li>
 </ul>
 </section>
 <section class="guide-cta">
@@ -1111,10 +1142,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <li><a href="/fa/#iran">مرزهای ایران</a></li>
 <li><a href="/fa/#cases">نمونه ترخیص‌ها</a></li>
 <li><a href="/fa/#faq">پرسش‌های متداول</a></li>
-<li><a href="/fa/iran-iraq-customs-clearance/">راهنمای ترخیص ایران و عراق</a></li>
+<li><a href="/fa/iran-iraq-customs-clearance/">راهنمای کامل ترخیص در عراق</a></li>
 <li><a href="/fa/border-crossings/">گذرگاه‌های مرزی</a></li>
 <li><a href="/fa/china-to-iraq-via-iran/">حمل از چین به عراق از راه ایران</a></li>
-<li><a href="/fa/import-from-iran-to-iraq/">واردات بر اساس نوع کالا</a></li>
+<li><a href="/fa/import-from-iran-to-iraq/">واردات بر اساس نوع کالا</a></li><li><a href="/fa/iraq-customs-tariff/">تعرفه گمرکی عراق</a></li>
 <li><a href="/fa/customs-glossary/">واژه‌نامه گمرکی</a></li>
 <li><a href="/fa/about/">درباره ما</a></li>
 <li><a href="/fa/how-to-choose-a-customs-broker-iran-iraq/">چگونه ترخیص‌کار انتخاب کنیم</a></li>

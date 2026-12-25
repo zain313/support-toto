@@ -271,6 +271,19 @@
 </div>
 </section>
 {{@tstHome}}
+<section class="block" id="guide">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">{{guide.eye}}</div>
+<h2>{{guide.homeTitle}}</h2>
+<p>{{guide.homeText}}</p>
+</div>
+{{#chapters 4}}
+<div class="band-cta light">
+<a class="btn btn-navy" href="{{@guide}}">{{iran.guideLink}}</a>
+</div>
+</div>
+</section>
 <section class="block cases-bg" id="faq">
 <div class="container">
 <div class="section-head">
@@ -279,7 +292,7 @@
 <p>{{faq.sub}}</p>
 </div>
 {{#faq home.faq}}
-<p class="faq-more"><a href="{{@choose}}">{{nav.choose}}</a><a href="{{@guide}}">{{iran.guideLink}}</a><a href="{{@import}}">{{nav.import}}</a>{{@tarNav}}<a href="{{@china}}">{{nav.china}}</a><a href="{{@glossary}}">{{nav.glossary}}</a></p>
+<p class="faq-more"><a href="{{@choose}}">{{nav.choose}}</a><a href="{{@guide}}">{{nav.guide}}</a>{{@tarNav}}<a href="{{@import}}">{{nav.import}}</a><a href="{{@china}}">{{nav.china}}</a><a href="{{@glossary}}">{{nav.glossary}}</a></p>
 </div>
 </section>
 <section class="block" id="contact">
