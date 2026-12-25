@@ -55,7 +55,7 @@
 --gold-deep: #a88a36;
 --ink: #0c1424;
 --ink-2: #38465f;
---muted: #6a7588;
+--muted: #647082;
 --line: #e6e9f0;
 --bg: #fbfaf6;
 --white: #ffffff;
@@ -839,6 +839,19 @@ a[href^="tel:"]{ white-space: nowrap; }
 .table-wrap a{ color: var(--navy); font-weight:700; border-bottom:1px solid var(--gold); }
 .table-wrap td:first-child{ color: var(--muted); font-weight:700; width:44px; }
 .table-wrap tr.hq td{ background: #fffaf0; }
+.table-wrap.stack table{ min-width:0; }
+.table-wrap.stack td:first-child{ width:30%; color: var(--navy); }
+@media (max-width: 640px){
+.table-wrap.stack{ border:0; background:none; overflow:visible; }
+.table-wrap.stack table, .table-wrap.stack tbody, .table-wrap.stack tr, .table-wrap.stack td{ display:block; width:auto; }
+.table-wrap.stack thead{ display:none; }
+.table-wrap.stack tr{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:14px 16px; margin-bottom:12px; }
+.table-wrap.stack tr:last-child{ margin-bottom:0; }
+.table-wrap.stack td, .table-wrap.stack td:first-child{ width:auto; padding:0; border:0; }
+.table-wrap.stack td:first-child{ font-size:16px; font-weight:800; }
+.table-wrap.stack td[data-h]{ margin-top:8px; line-height:1.75; color: var(--ink-2); }
+.table-wrap.stack td[data-h]::before{ content: attr(data-h) ": "; font-weight:700; font-size:13.5px; color: var(--muted); }
+}
 .guide-body .ports{ grid-template-columns: repeat(2, 1fr); }
 .guide-body .ports li{ background:#fff; border-color: var(--line); }
 .guide-body .ports strong{ color: var(--navy); }
@@ -855,6 +868,21 @@ a[href^="tel:"]{ white-space: nowrap; }
 .docs div{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:16px 18px; }
 .docs dt{ font-weight:800; color: var(--navy); margin-bottom:4px; }
 .docs dd{ margin:0; color: var(--muted); font-size:14.5px; line-height:1.7; }
+.guide-body section > h3{ font-size:19px; color: var(--navy); margin: 28px 0 14px; font-weight:800; }
+.guide-body .docs + p, .guide-body .facts + p, .guide-body .bullets + p, .guide-body .howto + p, .guide-body .table-wrap + p{ margin-top:16px; }
+.guide-body p + .bullets, .guide-body p + .howto, .guide-body p + .docs, .guide-body p + .facts, .guide-body p + .table-wrap{ margin-top:18px; }
+.toc{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin: 0 0 52px; }
+.guide-body .toc h2{ font-size:18px; margin:0 0 12px; }
+.toc ol{ margin:0; padding:0; list-style:none; columns: 2; column-gap: 32px; }
+.toc li{ break-inside: avoid; }
+.toc a{ display:block; padding:8px 0; color: var(--navy); font-weight:700; font-size:15px; line-height:1.55; border-bottom:1px solid var(--line); }
+.toc a:hover{ color: var(--gold-deep); }
+.chapters{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns: repeat(2, 1fr); gap:14px; }
+.chapters a{ position:relative; display:block; height:100%; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:18px 20px; padding-inline-start:66px; }
+.chapters a:hover{ border-color: var(--gold); }
+.chapters .no{ position:absolute; inset-inline-start:18px; top:18px; width:34px; height:34px; border-radius:50%; background: var(--navy); color: var(--gold); display:grid; place-items:center; font-weight:800; font-family:'Inter',var(--font); }
+.chapters strong{ display:block; color: var(--navy); font-size:16px; line-height:1.55; }
+.chapters .d{ display:block; margin-top:6px; color: var(--muted); font-size:14px; line-height:1.7; }
 .guide-body .note{ margin-top:14px; font-size:15px; color: var(--muted); }
 .guide-body .faq{ max-width:none; }
 .guide-cta{ background: var(--navy); border-radius: 18px; padding: 34px 32px; text-align:center; }
@@ -865,7 +893,10 @@ a[href^="tel:"]{ white-space: nowrap; }
 .ports{ grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px){
-.crossings, .facts, .gloss-list{ grid-template-columns: 1fr; }
+.crossings, .facts, .gloss-list, .chapters{ grid-template-columns: 1fr; }
+.toc ol{ columns:1; }
+.toc{ padding:18px 18px; }
+.chapters a{ padding-inline-start:62px; }
 .numbers{ grid-template-columns: repeat(2, 1fr); }
 .crossing .pair{ grid-template-columns: 1fr; gap:6px; }
 .crossing .swap{ transform: rotate(90deg); justify-self:start; }
@@ -986,10 +1017,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <a href="/zh/#cases">报关案例</a>
 <a href="/zh/#why">为何选择我们</a>
 <a href="/zh/#faq">常见问题</a>
-<a href="/zh/iran-iraq-customs-clearance/">伊朗—伊拉克清关指南</a>
+<a href="/zh/iran-iraq-customs-clearance/">伊拉克清关完整指南</a>
 <a href="/zh/border-crossings/">边境口岸</a>
 <a href="/zh/china-to-iraq-via-iran/">中国经伊朗至伊拉克</a>
-<a href="/zh/import-from-iran-to-iraq/">按货物类别进口</a>
+<a href="/zh/import-from-iran-to-iraq/">按货物类别进口</a><a href="/zh/iraq-customs-tariff/">伊拉克关税</a>
 <a href="/zh/customs-glossary/">清关术语表</a>
 <a href="/zh/about/">关于我们</a>
 <a href="/zh/how-to-choose-a-customs-broker-iran-iraq/">如何选择清关代理</a>
@@ -1038,12 +1069,13 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <ul class="bullets">
 <li>阿尔巴因朝圣期间该口岸也供朝圣者通行，通行量会明显增加。</li>
 <li>在运输单据上写明正确的入境口岸，可避免延误。</li>
+<li>该口岸在临时关闭后，已于 2026 年 11 月 10 日重新开放。卡车出发前请向我们询问口岸情况。</li>
 </ul>
 </section>
 <section id="how">
 <h2>我们如何为您清关</h2>
 <p>我们在装货前审核您的单据，卡车到达时提交报关单，跟进查验和缴税直至放行，并在每个阶段通过 WhatsApp 向您通报进展。</p>
-<p><a class="text-link" href="/zh/iran-iraq-customs-clearance/">阅读伊朗—伊拉克清关指南</a></p>
+<p><a class="text-link" href="/zh/iran-iraq-customs-clearance/">阅读伊拉克清关完整指南</a></p>
 </section>
 <section id="faq">
 <h2>关于该口岸的问题</h2>
@@ -1067,10 +1099,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <section class="related" id="related">
 <h2>相关指南</h2>
 <ul>
-<li><a href="/zh/iran-iraq-customs-clearance/"><small>实用指南</small><strong>伊朗—伊拉克清关指南：口岸、港口、单据与流程</strong></a></li>
-<li><a href="/zh/import-from-iran-to-iraq/"><small>进口指南</small><strong>按货物类别从伊朗进口到伊拉克：报关行详解所需单据与审批</strong></a></li>
+<li><a href="/zh/iran-iraq-customs-clearance/"><small>完整指南</small><strong>伊拉克清关完整指南：从伊朗及经伊朗进口货物</strong></a></li>
+<li><a href="/zh/iraq-customs-documents/"><small>单据与认证</small><strong>伊拉克清关单据及其电子认证</strong></a></li>
+<li><a href="/zh/iraq-customs-tariff/"><small>关税与 ASYCUDA</small><strong>伊拉克关税：自 2026 年 12 月 1 日起统一为 5%</strong></a></li>
 <li><a href="/zh/border-crossings/"><small>边境口岸</small><strong>伊拉克与伊朗之间的边境口岸</strong></a></li>
-<li><a href="/zh/how-to-choose-a-customs-broker-iran-iraq/"><small>选择指南</small><strong>如何为伊朗与伊拉克之间的进口和清关选择清关代理</strong></a></li>
 </ul>
 </section>
 <section class="guide-cta">
@@ -1110,10 +1142,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <li><a href="/zh/#iran">伊朗口岸</a></li>
 <li><a href="/zh/#cases">报关案例</a></li>
 <li><a href="/zh/#faq">常见问题</a></li>
-<li><a href="/zh/iran-iraq-customs-clearance/">伊朗—伊拉克清关指南</a></li>
+<li><a href="/zh/iran-iraq-customs-clearance/">伊拉克清关完整指南</a></li>
 <li><a href="/zh/border-crossings/">边境口岸</a></li>
 <li><a href="/zh/china-to-iraq-via-iran/">中国经伊朗至伊拉克</a></li>
-<li><a href="/zh/import-from-iran-to-iraq/">按货物类别进口</a></li>
+<li><a href="/zh/import-from-iran-to-iraq/">按货物类别进口</a></li><li><a href="/zh/iraq-customs-tariff/">伊拉克关税</a></li>
 <li><a href="/zh/customs-glossary/">清关术语表</a></li>
 <li><a href="/zh/about/">关于我们</a></li>
 <li><a href="/zh/how-to-choose-a-customs-broker-iran-iraq/">如何选择清关代理</a></li>

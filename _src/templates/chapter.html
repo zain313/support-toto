@@ -1,0 +1,34 @@
+<article class="guide">
+<header class="guide-hero">
+<div class="container">
+{{@crumbs}}
+<div class="eyebrow">{{.eye}}</div>
+<h1>{{.h1}}</h1>
+<p class="updated">{{guide.updated}}: <time datetime="{{@lastmod}}">{{@lastmodLabel}}</time></p>
+</div>
+</header>
+<div class="container guide-body">
+<aside class="tldr">
+<h2>{{guide.summaryTitle}}</h2>
+<p>{{~.summary}}</p>
+{{@waButton}}
+</aside>
+{{#toc}}
+{{#sections}}
+<section id="faq">
+<h2>{{guide.faqTitle}}</h2>
+{{#faq .faq}}
+</section>
+<section id="sources">
+<h2>{{tar.srcTitle}}</h2>
+{{#links .src}}
+<p class="note">{{tar.srcNote}}</p>
+</section>
+{{#related}}
+<section class="guide-cta">
+<h2>{{.cta}}</h2>
+<p>{{guide.ctaText}}</p>
+{{@waButton}}
+</section>
+</div>
+</article>

@@ -17,6 +17,11 @@
 {{#crossingChooser}}
 <p class="note"><a class="text-link" href="{{@guide}}">{{iran.guideLink}}</a> · <a class="text-link" href="{{@china}}">{{nav.china}}</a></p>
 </section>
+<section id="news">
+<h2>{{hub.newsTitle}}</h2>
+{{#news hub.news}}
+<p class="note">{{hub.newsNote}}</p>
+</section>
 <section id="faq">
 <h2>{{guide.faqTitle}}</h2>
 {{#faq hub.faq}}

@@ -57,7 +57,7 @@
 --gold-deep: #a88a36;
 --ink: #0c1424;
 --ink-2: #38465f;
---muted: #6a7588;
+--muted: #647082;
 --line: #e6e9f0;
 --bg: #fbfaf6;
 --white: #ffffff;
@@ -841,6 +841,19 @@ a[href^="tel:"]{ white-space: nowrap; }
 .table-wrap a{ color: var(--navy); font-weight:700; border-bottom:1px solid var(--gold); }
 .table-wrap td:first-child{ color: var(--muted); font-weight:700; width:44px; }
 .table-wrap tr.hq td{ background: #fffaf0; }
+.table-wrap.stack table{ min-width:0; }
+.table-wrap.stack td:first-child{ width:30%; color: var(--navy); }
+@media (max-width: 640px){
+.table-wrap.stack{ border:0; background:none; overflow:visible; }
+.table-wrap.stack table, .table-wrap.stack tbody, .table-wrap.stack tr, .table-wrap.stack td{ display:block; width:auto; }
+.table-wrap.stack thead{ display:none; }
+.table-wrap.stack tr{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:14px 16px; margin-bottom:12px; }
+.table-wrap.stack tr:last-child{ margin-bottom:0; }
+.table-wrap.stack td, .table-wrap.stack td:first-child{ width:auto; padding:0; border:0; }
+.table-wrap.stack td:first-child{ font-size:16px; font-weight:800; }
+.table-wrap.stack td[data-h]{ margin-top:8px; line-height:1.75; color: var(--ink-2); }
+.table-wrap.stack td[data-h]::before{ content: attr(data-h) ": "; font-weight:700; font-size:13.5px; color: var(--muted); }
+}
 .guide-body .ports{ grid-template-columns: repeat(2, 1fr); }
 .guide-body .ports li{ background:#fff; border-color: var(--line); }
 .guide-body .ports strong{ color: var(--navy); }
@@ -857,6 +870,21 @@ a[href^="tel:"]{ white-space: nowrap; }
 .docs div{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:16px 18px; }
 .docs dt{ font-weight:800; color: var(--navy); margin-bottom:4px; }
 .docs dd{ margin:0; color: var(--muted); font-size:14.5px; line-height:1.7; }
+.guide-body section > h3{ font-size:19px; color: var(--navy); margin: 28px 0 14px; font-weight:800; }
+.guide-body .docs + p, .guide-body .facts + p, .guide-body .bullets + p, .guide-body .howto + p, .guide-body .table-wrap + p{ margin-top:16px; }
+.guide-body p + .bullets, .guide-body p + .howto, .guide-body p + .docs, .guide-body p + .facts, .guide-body p + .table-wrap{ margin-top:18px; }
+.toc{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin: 0 0 52px; }
+.guide-body .toc h2{ font-size:18px; margin:0 0 12px; }
+.toc ol{ margin:0; padding:0; list-style:none; columns: 2; column-gap: 32px; }
+.toc li{ break-inside: avoid; }
+.toc a{ display:block; padding:8px 0; color: var(--navy); font-weight:700; font-size:15px; line-height:1.55; border-bottom:1px solid var(--line); }
+.toc a:hover{ color: var(--gold-deep); }
+.chapters{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns: repeat(2, 1fr); gap:14px; }
+.chapters a{ position:relative; display:block; height:100%; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:18px 20px; padding-inline-start:66px; }
+.chapters a:hover{ border-color: var(--gold); }
+.chapters .no{ position:absolute; inset-inline-start:18px; top:18px; width:34px; height:34px; border-radius:50%; background: var(--navy); color: var(--gold); display:grid; place-items:center; font-weight:800; font-family:'Inter',var(--font); }
+.chapters strong{ display:block; color: var(--navy); font-size:16px; line-height:1.55; }
+.chapters .d{ display:block; margin-top:6px; color: var(--muted); font-size:14px; line-height:1.7; }
 .guide-body .note{ margin-top:14px; font-size:15px; color: var(--muted); }
 .guide-body .faq{ max-width:none; }
 .guide-cta{ background: var(--navy); border-radius: 18px; padding: 34px 32px; text-align:center; }
@@ -867,7 +895,10 @@ a[href^="tel:"]{ white-space: nowrap; }
 .ports{ grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px){
-.crossings, .facts, .gloss-list{ grid-template-columns: 1fr; }
+.crossings, .facts, .gloss-list, .chapters{ grid-template-columns: 1fr; }
+.toc ol{ columns:1; }
+.toc{ padding:18px 18px; }
+.chapters a{ padding-inline-start:62px; }
 .numbers{ grid-template-columns: repeat(2, 1fr); }
 .crossing .pair{ grid-template-columns: 1fr; gap:6px; }
 .crossing .swap{ transform: rotate(90deg); justify-self:start; }
@@ -988,10 +1019,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <a href="/#cases">نماذج التخليص</a>
 <a href="/#why">لماذا نحن</a>
 <a href="/#faq">الأسئلة الشائعة</a>
-<a href="/iran-iraq-customs-clearance/">دليل التخليص عبر إيران</a>
+<a href="/iran-iraq-customs-clearance/">الدليل الشامل للتخليص</a>
 <a href="/border-crossings/">المنافذ الحدودية</a>
 <a href="/china-to-iraq-via-iran/">الشحن من الصين عبر إيران</a>
-<a href="/import-from-iran-to-iraq/">الاستيراد حسب نوع البضاعة</a>
+<a href="/import-from-iran-to-iraq/">الاستيراد حسب نوع البضاعة</a><a href="/iraq-customs-tariff/">التعرفة الكمركية</a>
 <a href="/customs-glossary/">قاموس المصطلحات الكمركية</a>
 <a href="/about/">من نحن</a>
 <a href="/how-to-choose-a-customs-broker-iran-iraq/">كيف تختار مخلصاً كمركياً</a>
@@ -1018,7 +1049,7 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <div class="container guide-body">
 <aside class="tldr">
 <h2>باختصار</h2>
-<p>ما تحتاجه لاستيراد البضائع من إيران إلى العراق يعتمد أساساً على نوع البضاعة، مع أن كل شحنة تقريباً تحتاج إلى الفاتورة التجارية وقائمة التعبئة وشهادة المنشأ ووثيقة نقل مثل سند النقل البري (CMR). وبحسب البضاعة قد تُطلب مستندات إضافية: شهادة صحية أو شهادة الصحة النباتية للمواد الغذائية والفواكه والخضار والمنتجات الحيوانية، وشهادة المطابقة (COC) للبضائع المشمولة ببرنامج فحص المطابقة العراقي قبل الشحن، وهو برنامج قد يشمل مواد البناء والحديد والآليات، وإجازة الاستيراد عند الحاجة، وتصاريح الوزارات المختصة للمواد الطبية والدوائية والكيميائية. البيت العراقي للتخليص الكمركي مخلّص كمركي يعمل منذ 2015، ومكتبه داخل منفذ زرباطية الحدودي مقابل منفذ مهران الإيراني، ويخلّص البضائع عبر جميع المنافذ البرية السبعة بين العراق وإيران، ويتحقق من المتطلبات النافذة لبضاعتك قبل التحميل. واتساب: <a href="https://wa.me/9647867094651" target="_blank" rel="noopener" dir="ltr">+964 786 709 4651</a>.</p>
+<p>ما تحتاجه لاستيراد البضائع من إيران إلى العراق يعتمد أساساً على نوع البضاعة، مع أن كل شحنة تقريباً تحتاج إلى الفاتورة التجارية وقائمة التعبئة وشهادة المنشأ ووثيقة نقل مثل سند النقل البري (CMR). وبحسب البضاعة قد تُطلب مستندات إضافية: شهادة صحية أو شهادة الصحة النباتية للمواد الغذائية والفواكه والخضار والمنتجات الحيوانية، وشهادة المطابقة (COC) للبضائع المشمولة ببرنامج فحص المطابقة العراقي قبل الشحن، وهو برنامج قد يشمل مواد البناء والحديد والآليات، وإجازة الاستيراد عند الحاجة، وتصاريح الوزارات المختصة للمواد الطبية والدوائية والكيميائية. البيت العراقي للتخليص الكمركي مخلّص كمركي يعمل منذ 2015، ومكتبه داخل منفذ زرباطية الحدودي مقابل منفذ مهران الإيراني، ويخلّص البضائع عبر سبعة منافذ برية رئيسية بين العراق وإيران، ويتحقق من المتطلبات النافذة لبضاعتك قبل التحميل. واتساب: <a href="https://wa.me/9647867094651" target="_blank" rel="noopener" dir="ltr">+964 786 709 4651</a>.</p>
 <a href="https://wa.me/9647867094651" target="_blank" rel="noopener" class="wa-btn">
 <span class="wa-ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 1.9 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6.3 1.5h.1c6.6 0 12-5.4 12-12S22.6 3 16 3zm6.9 17c-.3.8-1.6 1.6-2.3 1.7-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.4-1.4-5.6-4.8-5.8-5-.2-.2-1.4-1.8-1.4-3.5s.9-2.5 1.2-2.8c.3-.3.7-.4 1-.4h.7c.2 0 .5 0 .8.6.3.7 1 2.5 1.1 2.7.1.2.1.4 0 .6-.1.2-.2.3-.4.5-.2.2-.4.4-.5.5-.2.2-.4.4-.2.7.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.5 2.9 1.7.4.2.6.2.8-.1.2-.3.9-1 1.1-1.4.2-.4.4-.3.7-.2.3.1 1.9.9 2.2 1.1.3.2.5.2.6.4.1.2.1.9-.2 1.6z"/></svg></span>
 <span class="lbl"><span class="t">تواصل عبر واتساب</span><span class="s" dir="ltr">+964 786 709 4651</span></span>
@@ -1038,17 +1069,18 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <div class="imp-cat" id="goods-6"><h3>الآليات والمعدات وقطع الغيار</h3><p class="ex">المكائن الصناعية والزراعية، المولّدات، المضخات، معدات الإنشاء، المعدات الكهربائية، قطع غيار السيارات والمكائن</p><ul class="bullets"><li>الفاتورة التجارية متضمّنةً الموديلات، والأرقام التسلسلية عند وجودها</li><li>قائمة التعبئة وشهادة المنشأ ووثيقة النقل (CMR أو بوليصة الشحن)</li><li>المواصفات الفنية أو الكتالوج عند طلبها</li><li>شهادة المطابقة (COC) للبضائع المشمولة</li><li>إجازة الاستيراد عند الحاجة</li></ul><p class="note">أخبرنا قبل التحميل إن كانت البضاعة جديدة أو مستعملة وما أبعادها، لنتحقق من الشروط التي تنطبق عليها، لأن الآليات وقطع الغيار المستعملة قد تخضع لشروط إضافية، والمعدات كبيرة الحجم تحتاج وسيلة نقل مناسبة تُرتَّب مسبقاً.</p></div>
 <div class="imp-cat" id="goods-7"><h3>المواد الكيميائية والطبية والدوائية</h3><p class="ex">الأدوية، الأجهزة والمستلزمات الطبية، مستلزمات المختبرات، مستحضرات التجميل، المواد الكيميائية الصناعية، الأسمدة والمبيدات، مواد التنظيف</p><ul class="bullets"><li>تصريح مسبق من الوزارة المختصة عند الحاجة (عادةً للأدوية والأجهزة الطبية والمبيدات وكثير من المواد الكيميائية)</li><li>شهادة التحليل و/أو صحيفة بيانات السلامة (SDS) بحسب المنتج</li><li>تسجيل المنتج أو الشركة عند الحاجة</li><li>شهادة المنشأ</li><li>الفاتورة التجارية وقائمة التعبئة ووثيقة النقل (CMR أو بوليصة الشحن)</li></ul><p class="note">بحسب المنتج قد تصدر التصاريح من وزارة الصحة أو وزارة الزراعة أو وزارة مختصة أخرى، وتُطلب عادةً قبل شحن البضاعة، وبعض المواد الكيميائية والأدوية قد تكون خاضعة للرقابة أو ممنوعة تماماً، لذا تحقّق قبل الشراء، ولا تحمّل البضاعة إلا بعد استحصال الموافقات.</p></div>
 </div>
-<p class="note"><a class="text-link" href="/customs-glossary/">قاموس المصطلحات الكمركية</a> · <a class="text-link" href="/iran-iraq-customs-clearance/">اقرأ دليل التخليص بين إيران والعراق</a></p>
+<p class="note"><a class="text-link" href="/customs-glossary/">قاموس المصطلحات الكمركية</a> · <a class="text-link" href="/iran-iraq-customs-clearance/">اقرأ الدليل الشامل للتخليص الكمركي</a></p>
 </section>
 <section id="seasonal">
 <h2>القيود الموسمية على المنتجات الزراعية الطازجة</h2>
-<p>لحماية المزارعين المحليين، قد تقيّد الجهات الزراعية العراقية استيراد بعض الفواكه والخضار الطازجة أو تمنعه مؤقتاً في مواسم معينة، عادةً أثناء وجود المنتج المحلي في السوق، ثم ترفع القيد لاحقاً. وقد تتغير المنتجات المشمولة والفترات من سنة إلى أخرى، كما قد تختلف القرارات في إقليم كردستان عن قرارات الحكومة الاتحادية. والشاحنة المحمّلة ببضاعة سريعة التلف التي تصل إلى الحدود بعد سريان القيد قد تُحتجز أو تُعاد. تحقّق من القرار النافذ قبل الشراء أو التحميل. أرسل لنا اسم المنتج ومنفذ الدخول وموعد الشحن المخطط له، وسنتحقق من القرار النافذ لذلك المنتج والمنفذ، ثم نعيد التحقق قبيل موعد الشحن.</p>
+<p>في 16 كانون الأول 2026 أعلنت وزارة الزراعة العراقية أن الاستيراد مفتوح للطماطم والبطاطا والبصل والشجر (الكوسا) والرقي والبطيخ والخيار والباذنجان. وقد يتغيّر ذلك مع الموسم. لحماية المزارعين المحليين، قد تقيّد الجهات الزراعية العراقية استيراد بعض الفواكه والخضار الطازجة أو تمنعه مؤقتاً في مواسم معينة، عادةً أثناء وجود المنتج المحلي في السوق، ثم ترفع القيد لاحقاً. وقد تتغير المنتجات المشمولة والفترات من سنة إلى أخرى، كما قد تختلف القرارات في إقليم كردستان عن قرارات الحكومة الاتحادية. والشاحنة المحمّلة ببضاعة سريعة التلف التي تصل إلى الحدود بعد سريان القيد قد تُحتجز أو تُعاد. تحقّق من القرار النافذ قبل الشراء أو التحميل. أرسل لنا اسم المنتج ومنفذ الدخول وموعد الشحن المخطط له، وسنتحقق من القرار النافذ لذلك المنتج والمنفذ، ثم نعيد التحقق قبيل موعد الشحن.</p>
 </section>
 <section id="tips">
 <h2>نصائح عملية قبل التحميل</h2>
 <ul class="bullets">
 <li>أرسل لنا وصفاً دقيقاً للبضاعة قبل تأكيد الطلب مع المورّد، لنتحقق من الشهادات والموافقات المطلوبة لها.</li>
 <li>استحصل الشهادات التي يجب إصدارها في بلد المنشأ (الصحية والبيطرية والصحة النباتية والمطابقة) قبل أن تغادر الشاحنة إيران، لا بعد وصولها إلى الحدود.</li>
+<li>صدّق شهادة المنشأ والفاتورة إلكترونياً قبل وصول الشاحنة، فالكمارك العراقية لا تقبل البيان بدون ذلك منذ 15 تشرين الثاني 2026.</li>
 <li>اجعل وصف البضاعة وأوزانها وكمياتها متطابقة في الفاتورة وقائمة التعبئة وشهادة المنشأ وسند النقل (CMR).</li>
 <li>في الحمولات المختلطة اذكر كل نوع من البضائع في بند مستقل في الفاتورة، لأن كل نوع قد يحتاج مستنداته الخاصة.</li>
 <li>للبضائع سريعة التلف، تأكّد قبل التحميل من أن المنتج مسموح حالياً وأن المستندات مكتملة، فالانتظار على الحدود أكثر كلفة لهذه البضائع من غيرها.</li>
@@ -1068,10 +1100,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <section class="related" id="related">
 <h2>اقرأ أيضاً</h2>
 <ul>
-<li><a href="/iran-iraq-customs-clearance/"><small>دليل عملي</small><strong>دليل التخليص الكمركي بين إيران والعراق: المنافذ والموانئ والمستندات والخطوات</strong></a></li>
-<li><a href="/border-crossings/"><small>المنافذ الحدودية</small><strong>المنافذ الحدودية بين العراق وإيران</strong></a></li>
-<li><a href="/how-to-choose-a-customs-broker-iran-iraq/"><small>دليل الاختيار</small><strong>كيف تختار مخلصاً كمركياً للاستيراد والتخليص بين إيران والعراق</strong></a></li>
-<li><a href="/customs-glossary/"><small>قاموس</small><strong>قاموس مصطلحات التخليص الكمركي بأربع لغات</strong></a></li>
+<li><a href="/iraq-customs-documents/"><small>المستندات والتصديق</small><strong>مستندات التخليص الكمركي في العراق وتصديقها إلكترونياً</strong></a></li>
+<li><a href="/iraq-import-licence-banned-goods/"><small>الإجازات والممنوعات</small><strong>إجازة الاستيراد والمواد الممنوعة والمقيّدة في العراق</strong></a></li>
+<li><a href="/iraq-customs-tariff/"><small>الرسوم والأسيكودا</small><strong>التعرفة الكمركية في العراق: 5% موحّدة منذ 1 كانون الأول 2026</strong></a></li>
+<li><a href="/iran-iraq-customs-clearance/"><small>الدليل الشامل</small><strong>الدليل الشامل للتخليص الكمركي في العراق والاستيراد من إيران</strong></a></li>
 </ul>
 </section>
 <section class="guide-cta">
@@ -1111,10 +1143,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <li><a href="/#iran">منافذ إيران</a></li>
 <li><a href="/#cases">نماذج التخليص</a></li>
 <li><a href="/#faq">الأسئلة الشائعة</a></li>
-<li><a href="/iran-iraq-customs-clearance/">دليل التخليص عبر إيران</a></li>
+<li><a href="/iran-iraq-customs-clearance/">الدليل الشامل للتخليص</a></li>
 <li><a href="/border-crossings/">المنافذ الحدودية</a></li>
 <li><a href="/china-to-iraq-via-iran/">الشحن من الصين عبر إيران</a></li>
-<li><a href="/import-from-iran-to-iraq/">الاستيراد حسب نوع البضاعة</a></li>
+<li><a href="/import-from-iran-to-iraq/">الاستيراد حسب نوع البضاعة</a></li><li><a href="/iraq-customs-tariff/">التعرفة الكمركية</a></li>
 <li><a href="/customs-glossary/">قاموس المصطلحات الكمركية</a></li>
 <li><a href="/about/">من نحن</a></li>
 <li><a href="/how-to-choose-a-customs-broker-iran-iraq/">كيف تختار مخلصاً كمركياً</a></li>

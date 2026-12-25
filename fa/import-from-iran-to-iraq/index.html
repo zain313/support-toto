@@ -57,7 +57,7 @@
 --gold-deep: #a88a36;
 --ink: #0c1424;
 --ink-2: #38465f;
---muted: #6a7588;
+--muted: #647082;
 --line: #e6e9f0;
 --bg: #fbfaf6;
 --white: #ffffff;
@@ -841,6 +841,19 @@ a[href^="tel:"]{ white-space: nowrap; }
 .table-wrap a{ color: var(--navy); font-weight:700; border-bottom:1px solid var(--gold); }
 .table-wrap td:first-child{ color: var(--muted); font-weight:700; width:44px; }
 .table-wrap tr.hq td{ background: #fffaf0; }
+.table-wrap.stack table{ min-width:0; }
+.table-wrap.stack td:first-child{ width:30%; color: var(--navy); }
+@media (max-width: 640px){
+.table-wrap.stack{ border:0; background:none; overflow:visible; }
+.table-wrap.stack table, .table-wrap.stack tbody, .table-wrap.stack tr, .table-wrap.stack td{ display:block; width:auto; }
+.table-wrap.stack thead{ display:none; }
+.table-wrap.stack tr{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:14px 16px; margin-bottom:12px; }
+.table-wrap.stack tr:last-child{ margin-bottom:0; }
+.table-wrap.stack td, .table-wrap.stack td:first-child{ width:auto; padding:0; border:0; }
+.table-wrap.stack td:first-child{ font-size:16px; font-weight:800; }
+.table-wrap.stack td[data-h]{ margin-top:8px; line-height:1.75; color: var(--ink-2); }
+.table-wrap.stack td[data-h]::before{ content: attr(data-h) ": "; font-weight:700; font-size:13.5px; color: var(--muted); }
+}
 .guide-body .ports{ grid-template-columns: repeat(2, 1fr); }
 .guide-body .ports li{ background:#fff; border-color: var(--line); }
 .guide-body .ports strong{ color: var(--navy); }
@@ -857,6 +870,21 @@ a[href^="tel:"]{ white-space: nowrap; }
 .docs div{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:16px 18px; }
 .docs dt{ font-weight:800; color: var(--navy); margin-bottom:4px; }
 .docs dd{ margin:0; color: var(--muted); font-size:14.5px; line-height:1.7; }
+.guide-body section > h3{ font-size:19px; color: var(--navy); margin: 28px 0 14px; font-weight:800; }
+.guide-body .docs + p, .guide-body .facts + p, .guide-body .bullets + p, .guide-body .howto + p, .guide-body .table-wrap + p{ margin-top:16px; }
+.guide-body p + .bullets, .guide-body p + .howto, .guide-body p + .docs, .guide-body p + .facts, .guide-body p + .table-wrap{ margin-top:18px; }
+.toc{ background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin: 0 0 52px; }
+.guide-body .toc h2{ font-size:18px; margin:0 0 12px; }
+.toc ol{ margin:0; padding:0; list-style:none; columns: 2; column-gap: 32px; }
+.toc li{ break-inside: avoid; }
+.toc a{ display:block; padding:8px 0; color: var(--navy); font-weight:700; font-size:15px; line-height:1.55; border-bottom:1px solid var(--line); }
+.toc a:hover{ color: var(--gold-deep); }
+.chapters{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns: repeat(2, 1fr); gap:14px; }
+.chapters a{ position:relative; display:block; height:100%; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:18px 20px; padding-inline-start:66px; }
+.chapters a:hover{ border-color: var(--gold); }
+.chapters .no{ position:absolute; inset-inline-start:18px; top:18px; width:34px; height:34px; border-radius:50%; background: var(--navy); color: var(--gold); display:grid; place-items:center; font-weight:800; font-family:'Inter',var(--font); }
+.chapters strong{ display:block; color: var(--navy); font-size:16px; line-height:1.55; }
+.chapters .d{ display:block; margin-top:6px; color: var(--muted); font-size:14px; line-height:1.7; }
 .guide-body .note{ margin-top:14px; font-size:15px; color: var(--muted); }
 .guide-body .faq{ max-width:none; }
 .guide-cta{ background: var(--navy); border-radius: 18px; padding: 34px 32px; text-align:center; }
@@ -867,7 +895,10 @@ a[href^="tel:"]{ white-space: nowrap; }
 .ports{ grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px){
-.crossings, .facts, .gloss-list{ grid-template-columns: 1fr; }
+.crossings, .facts, .gloss-list, .chapters{ grid-template-columns: 1fr; }
+.toc ol{ columns:1; }
+.toc{ padding:18px 18px; }
+.chapters a{ padding-inline-start:62px; }
 .numbers{ grid-template-columns: repeat(2, 1fr); }
 .crossing .pair{ grid-template-columns: 1fr; gap:6px; }
 .crossing .swap{ transform: rotate(90deg); justify-self:start; }
@@ -988,10 +1019,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <a href="/fa/#cases">نمونه ترخیص‌ها</a>
 <a href="/fa/#why">چرا ما</a>
 <a href="/fa/#faq">پرسش‌های متداول</a>
-<a href="/fa/iran-iraq-customs-clearance/">راهنمای ترخیص ایران و عراق</a>
+<a href="/fa/iran-iraq-customs-clearance/">راهنمای کامل ترخیص در عراق</a>
 <a href="/fa/border-crossings/">گذرگاه‌های مرزی</a>
 <a href="/fa/china-to-iraq-via-iran/">حمل از چین به عراق از راه ایران</a>
-<a href="/fa/import-from-iran-to-iraq/">واردات بر اساس نوع کالا</a>
+<a href="/fa/import-from-iran-to-iraq/">واردات بر اساس نوع کالا</a><a href="/fa/iraq-customs-tariff/">تعرفه گمرکی عراق</a>
 <a href="/fa/customs-glossary/">واژه‌نامه گمرکی</a>
 <a href="/fa/about/">درباره ما</a>
 <a href="/fa/how-to-choose-a-customs-broker-iran-iraq/">چگونه ترخیص‌کار انتخاب کنیم</a>
@@ -1018,7 +1049,7 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <div class="container guide-body">
 <aside class="tldr">
 <h2>به‌طور خلاصه</h2>
-<p>آنچه برای واردات کالا از ایران به عراق لازم است بیشتر به نوع کالا بستگی دارد، هرچند تقریباً هر محموله‌ای به فاکتور تجاری (اینویس)، لیست بسته‌بندی (پکینگ لیست)، گواهی مبدأ و یک سند حمل مانند بارنامه زمینی (CMR) نیاز دارد. بسته به کالا ممکن است مدارک دیگری هم لازم باشد: گواهی بهداشت یا گواهی بهداشت گیاهی (قرنطینه) برای مواد غذایی، میوه و تره‌بار و فرآورده‌های دامی؛ گواهی انطباق (COC) برای کالاهای مشمول برنامه انطباق پیش از حمل عراق، که ممکن است مصالح ساختمانی، فولاد و ماشین‌آلات را هم در بر گیرد؛ مجوز واردات در موارد لازم؛ و مجوز وزارتخانه‌های مربوط برای کالاهای پزشکی، دارویی و شیمیایی. «خانه عراقی برای ترخیص گمرکی» (البيت العراقي) ترخیص‌کاری است که از سال ۲۰۱۵ فعالیت می‌کند و دفترش داخل گذرگاه مرزی زرباطیه، روبه‌روی مرز مهران ایران، قرار دارد؛ این دفتر کالا را از هر هفت گذرگاه زمینی ایران و عراق ترخیص می‌کند و پیش از بارگیری، الزامات فعلی کالای شما را بررسی می‌کند. واتساپ: <a href="https://wa.me/9647867094651" target="_blank" rel="noopener" dir="ltr">+964 786 709 4651</a>.</p>
+<p>آنچه برای واردات کالا از ایران به عراق لازم است بیشتر به نوع کالا بستگی دارد، هرچند تقریباً هر محموله‌ای به فاکتور تجاری (اینویس)، لیست بسته‌بندی (پکینگ لیست)، گواهی مبدأ و یک سند حمل مانند بارنامه زمینی (CMR) نیاز دارد. بسته به کالا ممکن است مدارک دیگری هم لازم باشد: گواهی بهداشت یا گواهی بهداشت گیاهی (قرنطینه) برای مواد غذایی، میوه و تره‌بار و فرآورده‌های دامی؛ گواهی انطباق (COC) برای کالاهای مشمول برنامه انطباق پیش از حمل عراق، که ممکن است مصالح ساختمانی، فولاد و ماشین‌آلات را هم در بر گیرد؛ مجوز واردات در موارد لازم؛ و مجوز وزارتخانه‌های مربوط برای کالاهای پزشکی، دارویی و شیمیایی. «خانه عراقی برای ترخیص گمرکی» (البيت العراقي) ترخیص‌کاری است که از سال ۲۰۱۵ فعالیت می‌کند و دفترش داخل گذرگاه مرزی زرباطیه، روبه‌روی مرز مهران ایران، قرار دارد؛ این دفتر کالا را از هفت گذرگاه اصلی زمینی ایران و عراق ترخیص می‌کند و پیش از بارگیری، الزامات فعلی کالای شما را بررسی می‌کند. واتساپ: <a href="https://wa.me/9647867094651" target="_blank" rel="noopener" dir="ltr">+964 786 709 4651</a>.</p>
 <a href="https://wa.me/9647867094651" target="_blank" rel="noopener" class="wa-btn">
 <span class="wa-ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 1.9 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6.3 1.5h.1c6.6 0 12-5.4 12-12S22.6 3 16 3zm6.9 17c-.3.8-1.6 1.6-2.3 1.7-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.4-1.4-5.6-4.8-5.8-5-.2-.2-1.4-1.8-1.4-3.5s.9-2.5 1.2-2.8c.3-.3.7-.4 1-.4h.7c.2 0 .5 0 .8.6.3.7 1 2.5 1.1 2.7.1.2.1.4 0 .6-.1.2-.2.3-.4.5-.2.2-.4.4-.5.5-.2.2-.4.4-.2.7.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.5 2.9 1.7.4.2.6.2.8-.1.2-.3.9-1 1.1-1.4.2-.4.4-.3.7-.2.3.1 1.9.9 2.2 1.1.3.2.5.2.6.4.1.2.1.9-.2 1.6z"/></svg></span>
 <span class="lbl"><span class="t">تماس از طریق واتساپ</span><span class="s" dir="ltr">+964 786 709 4651</span></span>
@@ -1038,17 +1069,18 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <div class="imp-cat" id="goods-6"><h3>ماشین‌آلات، تجهیزات و قطعات یدکی</h3><p class="ex">ماشین‌آلات صنعتی و کشاورزی، ژنراتور، پمپ، ماشین‌آلات ساختمانی، تجهیزات برقی، قطعات یدکی خودرو و ماشین‌آلات</p><ul class="bullets"><li>فاکتور تجاری با ذکر مدل‌ها و شماره سریال (در صورت وجود)</li><li>لیست بسته‌بندی، گواهی مبدأ و سند حمل (CMR یا بارنامه دریایی)</li><li>مشخصات فنی یا کاتالوگ، در صورت درخواست</li><li>گواهی انطباق (COC) در صورت شمول</li><li>مجوز واردات در صورت لزوم</li></ul><p class="note">پیش از بارگیری به ما بگویید کالا نو است یا دست‌دوم و ابعادش چقدر است تا شرایط مربوط را بررسی کنیم؛ زیرا ماشین‌آلات و قطعات دست‌دوم ممکن است با شرایط اضافه روبه‌رو شوند و تجهیزات با ابعاد بزرگ (بار ترافیکی) به وسیله حمل مناسبی نیاز دارند که باید از قبل هماهنگ شود.</p></div>
 <div class="imp-cat" id="goods-7"><h3>مواد شیمیایی، کالاهای پزشکی و دارویی</h3><p class="ex">دارو، تجهیزات و ملزومات مصرفی پزشکی، لوازم آزمایشگاهی، لوازم آرایشی، مواد شیمیایی صنعتی، کود و سموم دفع آفات، مواد شوینده</p><ul class="bullets"><li>مجوز وزارتخانه مربوط که پیش از حمل گرفته می‌شود، در صورت لزوم (معمولاً برای دارو، تجهیزات پزشکی، سموم دفع آفات و بسیاری از مواد شیمیایی)</li><li>گواهی آنالیز (COA) و/یا برگه اطلاعات ایمنی (SDS)، بسته به محصول</li><li>ثبت محصول یا شرکت، در صورت لزوم</li><li>گواهی مبدأ</li><li>فاکتور تجاری، لیست بسته‌بندی و سند حمل (CMR یا بارنامه دریایی)</li></ul><p class="note">بسته به محصول، مجوز ممکن است از وزارت بهداشت، وزارت کشاورزی یا وزارتخانه مربوط دیگری صادر شود و معمولاً پیش از حمل کالا لازم است؛ برخی مواد شیمیایی و داروها نیز ممکن است کنترل‌شده یا کاملاً ممنوع باشند، پس پیش از خرید بررسی کنید و تنها پس از دریافت مجوزها بارگیری کنید.</p></div>
 </div>
-<p class="note"><a class="text-link" href="/fa/customs-glossary/">واژه‌نامه گمرکی</a> · <a class="text-link" href="/fa/iran-iraq-customs-clearance/">راهنمای ترخیص بین ایران و عراق را بخوانید</a></p>
+<p class="note"><a class="text-link" href="/fa/customs-glossary/">واژه‌نامه گمرکی</a> · <a class="text-link" href="/fa/iran-iraq-customs-clearance/">راهنمای کامل ترخیص گمرکی در عراق را بخوانید</a></p>
 </section>
 <section id="seasonal">
 <h2>محدودیت‌های فصلی واردات محصولات تازه کشاورزی</h2>
-<p>نهادهای کشاورزی عراق برای حمایت از کشاورزان داخلی ممکن است ورود برخی میوه‌ها و سبزیجات تازه را در فصل‌های معینی محدود یا موقتاً ممنوع کنند، معمولاً زمانی که محصول داخلی در بازار است، و بعداً این محدودیت را بردارند. محصولات مشمول و بازه‌های زمانی ممکن است از سالی به سال دیگر تغییر کند و تصمیم‌های اقلیم کردستان ممکن است با تصمیم‌های دولت مرکزی عراق متفاوت باشد. کامیون حامل کالای فاسدشدنی که پس از اجرایی شدن محدودیت به مرز برسد، ممکن است متوقف یا برگردانده شود. پیش از خرید یا بارگیری، تصمیم فعلی را بررسی کنید. نوع محصول، مرز ورودی و تاریخ پیش‌بینی‌شده ارسال را برای ما بفرستید تا تصمیم فعلی را برای همان محصول و همان مرز بررسی کنیم و نزدیک به تاریخ ارسال دوباره آن را کنترل کنیم.</p>
+<p>وزارت کشاورزی عراق در ۱۶ دسامبر ۲۰۲۶ (۲۵ آذر ۱۴۰۵) اعلام کرد واردات گوجه‌فرنگی، سیب‌زمینی، پیاز، کدو سبز، هندوانه، خربزه، خیار و بادمجان آزاد است. این وضعیت ممکن است با تغییر فصل عوض شود. نهادهای کشاورزی عراق برای حمایت از کشاورزان داخلی ممکن است ورود برخی میوه‌ها و سبزیجات تازه را در فصل‌های معینی محدود یا موقتاً ممنوع کنند، معمولاً زمانی که محصول داخلی در بازار است، و بعداً این محدودیت را بردارند. محصولات مشمول و بازه‌های زمانی ممکن است از سالی به سال دیگر تغییر کند و تصمیم‌های اقلیم کردستان ممکن است با تصمیم‌های دولت مرکزی عراق متفاوت باشد. کامیون حامل کالای فاسدشدنی که پس از اجرایی شدن محدودیت به مرز برسد، ممکن است متوقف یا برگردانده شود. پیش از خرید یا بارگیری، تصمیم فعلی را بررسی کنید. نوع محصول، مرز ورودی و تاریخ پیش‌بینی‌شده ارسال را برای ما بفرستید تا تصمیم فعلی را برای همان محصول و همان مرز بررسی کنیم و نزدیک به تاریخ ارسال دوباره آن را کنترل کنیم.</p>
 </section>
 <section id="tips">
 <h2>نکات کاربردی پیش از بارگیری</h2>
 <ul class="bullets">
 <li>پیش از نهایی کردن سفارش با تأمین‌کننده، شرح دقیق کالا را برای ما بفرستید تا بررسی کنیم کدام گواهی‌ها و مجوزها لازم است.</li>
 <li>گواهی‌هایی را که باید در مبدأ صادر شوند (بهداشت، دامپزشکی، قرنطینه گیاهی، انطباق) پیش از خروج کامیون از ایران بگیرید، نه پس از رسیدن آن به مرز.</li>
+<li>گواهی مبدأ و فاکتور را پیش از رسیدن کامیون به‌صورت الکترونیکی تأیید کنید؛ گمرک عراق از ۱۵ نوامبر ۲۰۲۶ (۲۴ آبان ۱۴۰۵) اظهارنامه را بدون آن نمی‌پذیرد.</li>
 <li>شرح کالا، وزن و مقدار را در فاکتور، پکینگ لیست، گواهی مبدأ و CMR کاملاً یکسان بنویسید.</li>
 <li>در بارهای مختلط، هر نوع کالا را جداگانه در فاکتور بنویسید، زیرا هر نوع ممکن است مدارک خاص خود را لازم داشته باشد.</li>
 <li>برای کالاهای فاسدشدنی، پیش از بارگیری مطمئن شوید که ورود محصول در حال حاضر مجاز است و مدارک کامل است، زیرا معطلی در مرز برای این کالاها از همه پرهزینه‌تر است.</li>
@@ -1068,10 +1100,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <section class="related" id="related">
 <h2>راهنماهای مرتبط</h2>
 <ul>
-<li><a href="/fa/iran-iraq-customs-clearance/"><small>راهنمای کاربردی</small><strong>راهنمای صادرات و ترخیص گمرکی کالا از ایران به عراق: مرزها، بنادر، مدارک و مراحل</strong></a></li>
-<li><a href="/fa/border-crossings/"><small>گذرگاه‌های مرزی</small><strong>گذرگاه‌های مرزی ایران و عراق</strong></a></li>
-<li><a href="/fa/how-to-choose-a-customs-broker-iran-iraq/"><small>راهنمای انتخاب</small><strong>چگونه برای صادرات و ترخیص کالا بین ایران و عراق ترخیص‌کار انتخاب کنیم</strong></a></li>
-<li><a href="/fa/customs-glossary/"><small>واژه‌نامه</small><strong>واژه‌نامه اصطلاحات ترخیص گمرکی به چهار زبان</strong></a></li>
+<li><a href="/fa/iraq-customs-documents/"><small>مدارک و تأیید</small><strong>مدارک ترخیص کالا در عراق و تأیید الکترونیکی آن‌ها</strong></a></li>
+<li><a href="/fa/iraq-import-licence-banned-goods/"><small>مجوزها و ممنوعیت‌ها</small><strong>مجوز واردات عراق و کالاهای ممنوع و مشروط</strong></a></li>
+<li><a href="/fa/iraq-customs-tariff/"><small>حقوق گمرکی و آسیکودا</small><strong>تعرفه گمرکی عراق: نرخ یکسان ۵ درصد از ۱ دسامبر ۲۰۲۶</strong></a></li>
+<li><a href="/fa/iran-iraq-customs-clearance/"><small>راهنمای کامل</small><strong>راهنمای کامل ترخیص گمرکی در عراق و صادرات کالا از ایران</strong></a></li>
 </ul>
 </section>
 <section class="guide-cta">
@@ -1111,10 +1143,10 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <li><a href="/fa/#iran">مرزهای ایران</a></li>
 <li><a href="/fa/#cases">نمونه ترخیص‌ها</a></li>
 <li><a href="/fa/#faq">پرسش‌های متداول</a></li>
-<li><a href="/fa/iran-iraq-customs-clearance/">راهنمای ترخیص ایران و عراق</a></li>
+<li><a href="/fa/iran-iraq-customs-clearance/">راهنمای کامل ترخیص در عراق</a></li>
 <li><a href="/fa/border-crossings/">گذرگاه‌های مرزی</a></li>
 <li><a href="/fa/china-to-iraq-via-iran/">حمل از چین به عراق از راه ایران</a></li>
-<li><a href="/fa/import-from-iran-to-iraq/">واردات بر اساس نوع کالا</a></li>
+<li><a href="/fa/import-from-iran-to-iraq/">واردات بر اساس نوع کالا</a></li><li><a href="/fa/iraq-customs-tariff/">تعرفه گمرکی عراق</a></li>
 <li><a href="/fa/customs-glossary/">واژه‌نامه گمرکی</a></li>
 <li><a href="/fa/about/">درباره ما</a></li>
 <li><a href="/fa/how-to-choose-a-customs-broker-iran-iraq/">چگونه ترخیص‌کار انتخاب کنیم</a></li>
