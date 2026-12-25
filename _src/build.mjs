@@ -21,6 +21,9 @@ const SITE = {
   geo: { latitude: 33.13, longitude: 46.1 },
   ogImage: { path: '/images/og-cover-v3.jpg', width: 1200, height: 630 },
   fbVerification: 'sutxxrsdtg8j2zsn03ri442dxwtb39',
+  // Visitor counter: { url, key, showFrom } of its Supabase project (database: visits.sql). null = no counter on the site.
+  // key is the publishable key; showFrom is the number of real visits from which visitors see the counter.
+  visits: null,
 };
 
 // Object order = order of the language switcher.
@@ -81,8 +84,8 @@ const crossingPage = i => PAGES.find(p => p.template === 'crossing' && p.index =
 
 const read = rel => fs.readFileSync(path.join(SRC, rel), 'utf8');
 const T = Object.fromEntries(LANG_CODES.map(l => [l, JSON.parse(read(`i18n/${l}.json`))]));
-const CSS = read('styles.css').trim();
-const JS = read('script.js').trim();
+const CSS = read('styles.css').trim() + (SITE.visits ? '\n' + read('visits.css').trim() : '');
+const JS = read('script.js').trim() + (SITE.visits ? '\n' + read('visits.js').trim().replace('__VISITS__', () => JSON.stringify(SITE.visits)) : '');
 const TEMPLATES = Object.fromEntries(['base', ...new Set(PAGES.map(p => p.template))].map(n => [n, read(`templates/${n}.html`)]));
 
 const errors = [];
@@ -373,6 +376,12 @@ for (const pg of PAGES) {
       tstHome: TESTIMONIALS.length ? `<section class="block" id="testimonials"><div class="container"><div class="section-head"><div class="eyebrow">${esc(t(lang, 'tst.eye'))}</div>` +
         `<h2>${esc(t(lang, 'tst.homeTitle'))}</h2><p>${esc(t(lang, 'tst.homeSub'))}</p></div>${COMPONENTS.testimonialCards(lang, '3')}` +
         `<p class="faq-more"><a href="${pagePath(lang, page('testimonials'))}">${esc(t(lang, 'tst.homeMore'))}</a></p></div></section>` : '',
+      // Empty and hidden until the browser has the real numbers, so no stale number is ever indexed.
+      visits: SITE.visits ? `<p class="visits" id="visits" data-intl="${LANGS[lang].intl}-u-ca-gregory-nu-latn" hidden>` +
+        '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg>' +
+        `<span>${esc(t(lang, 'visits.total'))} <b dir="ltr" data-n="total"></b> <small data-since="${esc(t(lang, 'visits.since'))}"></small></span>` +
+        `<span>${esc(t(lang, 'visits.month'))} <b dir="ltr" data-n="month"></b></span>` +
+        `<span>${esc(t(lang, 'visits.today'))} <b dir="ltr" data-n="today"></b></span></p>` : '',
       lastmod: LM, lastmodLabel: LML, langSwitch: langSwitch(lang, pg), crumbs: crumbsHtml(lang, pg), css: CSS, js: JS,
     };
     vars.content = render(TEMPLATES[pg.template], lang, vars, ctx);
