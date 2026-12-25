@@ -13,8 +13,8 @@
 <div class="container inner">
 <div class="topbar-meta">
 <span><span class="dot"></span><span>{{top.hours}}</span></span>
-<a href="https://wa.me/9647867094651" target="_blank" rel="noopener"><span>{{contact.phone.k}}</span><span dir="ltr" style="font-family:'Inter',sans-serif">+964 786 709 4651</span></a>
-<a href="mailto:support@iqbait.com" dir="ltr" style="font-family:'Inter',sans-serif">✉ support@iqbait.com</a>
+<a href="https://wa.me/9647867094651" target="_blank" rel="noopener"><span>{{contact.phone.k}}</span><span dir="ltr" style="font-family:'Inter',var(--font)">+964 786 709 4651</span></a>
+<a href="mailto:support@iqbait.com" dir="ltr" style="font-family:'Inter',var(--font)">✉ support@iqbait.com</a>
 </div>
 <nav class="lang-switch" aria-label="{{lang.label}}">
 {{@langSwitch}}
@@ -66,7 +66,7 @@
 <a href="{{@guide}}">{{nav.guide}}</a>
 <a href="{{@hub}}">{{nav.crossings}}</a>
 <a href="{{@china}}">{{nav.china}}</a>
-<a href="{{@import}}">{{nav.import}}</a>
+<a href="{{@import}}">{{nav.import}}</a>{{@tarNav}}
 <a href="{{@glossary}}">{{nav.glossary}}</a>
 <a href="{{@about}}">{{nav.about}}</a>
 <a href="{{@choose}}">{{nav.choose}}</a>
@@ -97,7 +97,7 @@
 <p>{{foot.about}}</p>
 </div>
 <div class="foot">
-<h4>{{foot.links}}</h4>
+<h3>{{foot.links}}</h3>
 <ul>
 <li><a href="{{@home}}#home">{{nav.home}}</a></li>
 <li><a href="{{@home}}#services">{{nav.services}}</a></li>
@@ -107,7 +107,7 @@
 <li><a href="{{@guide}}">{{nav.guide}}</a></li>
 <li><a href="{{@hub}}">{{nav.crossings}}</a></li>
 <li><a href="{{@china}}">{{nav.china}}</a></li>
-<li><a href="{{@import}}">{{nav.import}}</a></li>
+<li><a href="{{@import}}">{{nav.import}}</a></li>{{@tarFoot}}
 <li><a href="{{@glossary}}">{{nav.glossary}}</a></li>
 <li><a href="{{@about}}">{{nav.about}}</a></li>
 <li><a href="{{@choose}}">{{nav.choose}}</a></li>
@@ -116,7 +116,7 @@
 </ul>
 </div>
 <div class="foot">
-<h4>{{foot.services}}</h4>
+<h3>{{foot.services}}</h3>
 <ul>
 <li><a href="{{@home}}#services">{{svc.t1}}</a></li>
 <li><a href="{{@home}}#services">{{svc.t2}}</a></li>
@@ -126,16 +126,16 @@
 </ul>
 </div>
 <div class="foot">
-<h4>{{foot.contact}}</h4>
+<h3>{{foot.contact}}</h3>
 <ul>
-<li><a href="https://wa.me/9647867094651" target="_blank" rel="noopener">{{contact.phone.k}}: <span dir="ltr" style="font-family:'Inter',sans-serif">+964 786 709 4651</span></a></li>
-<li><a href="mailto:support@iqbait.com" dir="ltr" style="font-family:'Inter',sans-serif">support@iqbait.com</a></li>
+<li><a href="https://wa.me/9647867094651" target="_blank" rel="noopener">{{contact.phone.k}}: <span dir="ltr" style="font-family:'Inter',var(--font)">+964 786 709 4651</span></a></li>
+<li><a href="mailto:support@iqbait.com" dir="ltr" style="font-family:'Inter',var(--font)">support@iqbait.com</a></li>
 <li>{{contact.addr.v}}</li>
 </ul>
 </div>
 </div>
 <div class="foot-bottom">
-<div dir="ltr" style="font-family:'Inter',sans-serif">© 2015 Al-Bait Al-Iraqi</div>
+<div dir="ltr" style="font-family:'Inter',var(--font)">© 2015 Al-Bait Al-Iraqi</div>
 <div class="copy-grid">
 <span>جميع الحقوق محفوظة</span>
 <span>All rights reserved</span>

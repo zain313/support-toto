@@ -6,7 +6,7 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 }
 .visits[hidden]{ display:none; }
 .visits svg{ width:20px; height:20px; color: var(--gold); margin-inline-end:-16px; }
-.visits b{ color: var(--gold); font-size:16px; font-weight:800; font-family:'Inter','Cairo',sans-serif; }
+.visits b{ color: var(--gold); font-size:16px; font-weight:800; font-family:'Inter',var(--font); }
 .visits small{ font-size:12.5px; color:#9aa6bd; }
 @media (max-width: 1024px){
 .visits{ position:static; order:1; margin-top:-34px; }

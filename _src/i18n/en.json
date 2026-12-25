@@ -1,20 +1,20 @@
 {
   "home.seo.title": "Customs Broker for Iran–Iraq Imports | Al-Bait Al-Iraqi, Zurbatiyah",
-  "home.seo.desc": "Customs broker office at the Zurbatiyah crossing opposite Mehran since 2015. We clear imports, exports and transit between Iran and Iraq at every land crossing and Iranian port. Quote in 24 hours.",
+  "home.seo.desc": "Customs broker office at the Zurbatiyah crossing, opposite Mehran, since 2015. Imports, exports and transit between Iran and Iraq at every crossing. Quote in 24 hours.",
   "guide.seo.title": "Iran to Iraq Customs Clearance Guide: Crossings, Documents, Steps",
-  "guide.seo.desc": "A practical guide to clearing goods between Iran and Iraq: the seven land border crossings, Iranian ports and transit routes, required documents, steps and timelines — from a broker at Zurbatiyah.",
+  "guide.seo.desc": "How to clear goods between Iran and Iraq: the seven land crossings, Iranian ports, required documents, steps and timelines, from a customs broker at Zurbatiyah.",
   "hub.seo.title": "Customs Clearance at Every Iraq–Iran Border Crossing",
-  "hub.seo.desc": "The seven land border crossings between Iraq and Iran — Zurbatiyah–Mehran, Al-Sheeb–Chazabeh, Shalamcheh, Al-Mundhiriya–Khosravi, Haj Omran, Bashmakh and Parwezkhan: where each one is, which provinces it serves and how we clear your goods there.",
+  "hub.seo.desc": "Which Iraq–Iran crossing should you use? Compare all seven, from Zurbatiyah–Mehran to Shalamcheh and Haj Omran, by destination in Iraq and route from Iran.",
   "china.seo.title": "Shipping from China to Iraq via Iran: Route, Documents, Clearance",
-  "china.seo.desc": "How to ship goods from China to Iraq through Bandar Abbas and overland transit across Iran: the route step by step, documents and the COC certificate, and clearance at Zurbatiyah or Shalamcheh.",
+  "china.seo.desc": "Ship from China to Iraq through Bandar Abbas and overland across Iran: the route step by step, documents, the COC certificate and clearance at Zurbatiyah.",
   "gloss.seo.title": "Customs Glossary: Arabic – Persian – English – Chinese",
   "gloss.seo.desc": "Key customs clearance and trade terms used between Iraq, Iran and China, with their Arabic, Persian and Chinese equivalents and a short explanation of each.",
   "about.seo.title": "About Al-Bait Al-Iraqi: Customs Broker at the Zurbatiyah Crossing",
-  "about.seo.desc": "Who Al-Bait Al-Iraqi for Customs Clearance is: a customs broker office at the Zurbatiyah border crossing opposite Mehran since 2015, serving Iraqi importers and Iranian exporters at all seven Iran–Iraq crossings.",
+  "about.seo.desc": "A customs broker office inside the Zurbatiyah border crossing opposite Mehran since 2015, serving Iraqi importers and Iranian exporters at all seven crossings.",
   "cpage.seo.title": "Contact Al-Bait Al-Iraqi Customs Broker | WhatsApp +964 786 709 4651",
   "cpage.seo.desc": "The only current contact number for Al-Bait Al-Iraqi for Customs Clearance, the customs broker at the Zurbatiyah border crossing: WhatsApp +964 786 709 4651. Any other number in older listings is no longer in use.",
   "choose.seo.title": "How to Choose a Customs Broker for Iran–Iraq Imports: 8 Criteria",
-  "choose.seo.desc": "A practical guide to choosing the right customs broker for shipments between Iran and Iraq: 8 criteria, questions to ask before you sign, warning signs, and how Al-Bait Al-Iraqi measures up.",
+  "choose.seo.desc": "How to choose a customs broker for Iran–Iraq shipments: 8 criteria, questions to ask before you agree, warning signs, and how Al-Bait Al-Iraqi measures up.",
   "og.alt": "Al-Bait Al-Iraqi Customs Clearance — Zurbatiyah border crossing",
   "org.desc": "Al-Bait Al-Iraqi for Customs Clearance is a customs broker office based at the Zurbatiyah border crossing in Wasit, Iraq, opposite Iran's Mehran crossing. Since 2015 it has cleared imports, exports and transit cargo between Iran and Iraq through every land crossing and Iranian seaport, and its team works in Arabic, Persian and English.",
   "org.street": "Zurbatiyah Border Crossing",
@@ -118,7 +118,7 @@
       "note": "Our office · route to Baghdad and central Iraq",
       "name": "Zurbatiyah–Mehran crossing",
       "title": "Customs Clearance at Zurbatiyah–Mehran Border | Al-Bait Al-Iraqi",
-      "desc": "Our office is inside the Zurbatiyah border crossing in Wasit, opposite Iran's Mehran crossing. Import, export and transit clearance to Baghdad, Kut and the Middle Euphrates — 1–2 working days on average.",
+      "desc": "Customs broker office inside the Zurbatiyah border crossing, opposite Mehran. Imports, exports and transit to Baghdad and Kut cleared in 1–2 working days on average.",
       "h1": "Customs clearance at the Zurbatiyah border crossing (Mehran)",
       "intro": "The Zurbatiyah crossing in Badra district, Wasit Governorate, is Iraq's land gateway opposite the Mehran crossing in Iran's Ilam Province. Goods heading for Baghdad, Kut and the Middle Euphrates provinces enter here. Our office is at this crossing, so we follow your shipment on the spot from the truck's arrival to release.",
       "iqFull": "Zurbatiyah crossing — Badra district, Wasit Governorate",
@@ -135,6 +135,18 @@
         "Our office is at the crossing every working day, Sunday to Thursday."
       ],
       "faq": [
+        {
+          "q": "How long does customs clearance take at Zurbatiyah?",
+          "a": "Our average is 1–2 working days after the truck arrives and the documents are complete. It can take longer if the goods need inspections or special approvals."
+        },
+        {
+          "q": "Which documents should I send before the truck reaches Zurbatiyah?",
+          "a": "The commercial invoice, packing list, certificate of origin and transport document (CMR), plus whatever your goods need: an import licence, a certificate of conformity (COC) or a health certificate. We review them before loading."
+        },
+        {
+          "q": "What are your office hours at the crossing, and can I visit?",
+          "a": "Sunday to Thursday, 8:00 to 17:00. You can visit us inside the crossing during working hours, or message us on WhatsApp at +964 786 709 4651."
+        },
         {
           "q": "Do you have an office at the Zurbatiyah crossing?",
           "a": "Yes. Our office is at the Zurbatiyah border crossing in Badra district, Wasit Governorate, and we follow shipments at the crossing directly."
@@ -192,7 +204,7 @@
       "note": "Route to Basra and southern Iraq",
       "name": "Shalamcheh crossing",
       "title": "Customs Clearance at Shalamcheh Border (Basra) | Al-Bait Al-Iraqi",
-      "desc": "Clearing goods through the Shalamcheh crossing between Basra and Khuzestan: imports from Iran and transit cargo from the Khorramshahr and Bandar Imam Khomeini ports to Basra and southern Iraq.",
+      "desc": "Customs clearance at Shalamcheh between Basra and Khuzestan: imports from Iran and transit cargo from Khorramshahr and Bandar Imam Khomeini to southern Iraq.",
       "h1": "Customs clearance at the Shalamcheh border crossing",
       "intro": "The Shalamcheh crossing east of Basra is the southern land gateway between Iraq and Iran, facing the Shalamcheh crossing in Khuzestan near Khorramshahr. Its closeness to Basra and to the Khorramshahr and Bandar Imam Khomeini ports makes it the usual choice for goods heading to Basra and southern Iraq.",
       "iqFull": "Shalamcheh crossing — Basra Governorate",
@@ -632,10 +644,36 @@
   ],
   "guide.ctaTitle": "Ready to clear your next shipment from Iran?",
   "guide.ctaText": "Send your shipment details on WhatsApp and get a quote within 24 hours.",
+  "rel.title": "Related guides",
   "hub.eye": "Border crossings",
   "hub.crumb": "Border crossings",
   "hub.h1": "Border crossings between Iraq and Iran",
   "hub.lead": "Seven official land crossings connect Iraq and Iran, from Basra in the south to Erbil in the north. Pick a crossing to see where it is, which provinces it serves, which routes lead to it from Iran, and how we clear your goods there.",
+  "hub.pickTitle": "Which crossing suits your goods?",
+  "hub.pickText": "The right crossing is the one closest to the destination in Iraq and easiest to reach from the loading city in Iran. This table sums up the provinces each crossing serves and the routes that lead to it.",
+  "hub.col": "Crossing",
+  "hub.faq": [
+    {
+      "q": "What is the best border crossing for shipping from Iran to Baghdad?",
+      "a": "Zurbatiyah, opposite Mehran, is the usual choice for goods arriving through Ilam or Kermanshah, or from Bandar Abbas, to Baghdad, Kut and the Middle Euphrates. Our office is inside it. Al-Mundhiriya, opposite Khosravi, suits shipments coming through Kermanshah to Diyala and Baghdad."
+    },
+    {
+      "q": "Which crossing is best for goods going to Basra and southern Iraq?",
+      "a": "Shalamcheh for Basra: goods reach it from Khorramshahr, Abadan and Ahvaz. For Maysan (Amarah), the closest is Al-Sheeb, opposite Chazabeh."
+    },
+    {
+      "q": "Which crossings serve Erbil and Sulaymaniyah?",
+      "a": "Haj Omran, opposite Tamarchin, serves Erbil and Duhok. Bashmakh, opposite Bashmaq, and Parwezkhan serve Sulaymaniyah and its area. Procedures at Kurdistan Region crossings can differ from the federal ones, so ask us before you send the goods."
+    },
+    {
+      "q": "Are all goods accepted at every crossing?",
+      "a": "Not always. Some goods may be limited to certain crossings, and some farm products may be banned in certain seasons. These decisions change. Send us the type of goods and the destination before loading so we can confirm the right crossing."
+    },
+    {
+      "q": "What if the crossing is closed or congested?",
+      "a": "A crossing may close temporarily or get crowded, as Zurbatiyah does during the Arbaeen season. Message us on WhatsApp at +964 786 709 4651 before the truck leaves, and we will tell you the status of the crossing and a possible alternative."
+    }
+  ],
   "xing.factsTitle": "Crossing at a glance",
   "xing.serves": "Serves in Iraq",
   "xing.feeds": "Routes from Iran",
@@ -1139,8 +1177,11 @@
   "share.btn": "Send your feedback on WhatsApp",
   "share.msg": "Hello Al-Bait Al-Iraqi, I would like to share my feedback on your service:\n\nName / company:\nCity:\nGoods you cleared for me:\nMy feedback:\n\nI agree to you publishing my feedback with my name on your website: yes / no",
   "nav.import": "Importing by type of goods",
+  "nav.tariff": "Customs tariff",
   "imp.seo.title": "Import from Iran to Iraq: Documents by Goods Type | Customs Broker",
   "imp.seo.desc": "Customs broker at Zurbatiyah: documents usually needed to import food, produce, dairy, building materials, steel, machinery, chemicals and medicines from Iran to Iraq.",
+  "tar.seo.title": "Iraq's 5% Customs Tariff: Guide for Imports from Iran",
+  "tar.seo.desc": "Iraq now charges a flat 5% customs duty on most imports. How it is calculated on goods from Iran, what is excepted, when you pay more and what ASYCUDA requires.",
   "imp.eye": "Import guide",
   "imp.crumb": "Importing by type of goods",
   "imp.h1": "Importing from Iran to Iraq by type of goods: documents and approvals, explained by a customs broker",
@@ -1265,5 +1306,141 @@
       "a": "Often yes, if the product is permitted in Iraq: some medical, pharmaceutical and chemical products may be controlled or not allowed, and most permitted ones need permits from the relevant Iraqi ministries before they ship, in addition to the commercial invoice, packing list, certificate of origin and transport document. Depending on the product, a certificate of analysis, a safety data sheet or a product registration may also be requested. Because these approvals take time, check each product and start the permit process before loading. Al-Bait Al-Iraqi for Customs Clearance handles specialised goods, including medical and chemical materials, and can check which permits a product needs."
     }
   ],
-  "imp.ctaTitle": "Importing from Iran? Send us your goods list on WhatsApp before you load"
+  "imp.ctaTitle": "Importing from Iran? Send us your goods list on WhatsApp before you load",
+  "tar.eye": "Duties and ASYCUDA",
+  "tar.crumb": "Customs tariff",
+  "tar.h1": "Iraq's customs tariff: a flat 5% since 1 December 2026",
+  "tar.summary": "Since 1 December 2026 Iraq has applied a flat 5% customs duty on most imported goods, including goods from Iran, under Cabinet Decision No. 677 of 2026. Raw materials for local industry, some poultry and livestock and certain medicines are excepted, and duties that protect local products still apply to some goods. Since 15 November 2026 the certificate of origin and commercial invoice must also be certified electronically through the Ur platform before a customs declaration is accepted.",
+  "tar.calcTitle": "How is the duty calculated?",
+  "tar.calcText": "The rate applies to the customs value of the goods, usually the invoice price plus freight and insurance up to the Iraqi border. Customs can reassess the value if it finds that the invoice does not reflect the real price.",
+  "tar.calc": [
+    {
+      "k": "Goods (invoice)",
+      "v": "$20,000"
+    },
+    {
+      "k": "Freight and insurance to the border",
+      "v": "$1,000"
+    },
+    {
+      "k": "Customs value",
+      "v": "$21,000"
+    },
+    {
+      "k": "Duty at 5%",
+      "v": "$1,050"
+    }
+  ],
+  "tar.calcNote": "An illustration only. Customs decides the final value, and tax deposits, other charges, broker fees and transport may be added.",
+  "tar.exTitle": "What is excepted from the 5% rate?",
+  "tar.ex": [
+    "Raw materials, production lines and production inputs for local industry covered by Cabinet Decision No. 433 of 2026, under the conditions of that decision.",
+    "Table eggs, frozen chicken, and fresh or chilled chicken cuts and offal.",
+    "Live cattle, calves and sheep.",
+    "Imported medicines covered by Cabinet Decision No. 605 of 2026."
+  ],
+  "tar.exNote": "The exceptions linked to Decision 605 were announced as running until 31 December 2026; other reports say 31 January 2027. Check their status with us before shipping.",
+  "tar.moreTitle": "When do you pay more than 5%?",
+  "tar.moreText": "The customs authority has confirmed that decisions made under the Iraqi Products Protection Law (No. 11 of 2010) remain in force. Goods they cover can carry an extra duty on top of the tariff, and importers have reported that higher duties are still collected on fruit and vegetables. Ask about your goods before loading.",
+  "tar.changesTitle": "What changed in 2026?",
+  "tar.changes": [
+    {
+      "name": "1 January 2026",
+      "text": "Duties are calculated by the classification and value of each item instead of a lump sum per container (Decision 957 of 2025)."
+    },
+    {
+      "name": "7 October 2026",
+      "text": "The Ministry of Finance stops collecting duties in advance of bank transfers (Decision 413), and an official rate of 1,500 dinars to the dollar is adopted (Decision 544)."
+    },
+    {
+      "name": "15 November 2026",
+      "text": "Electronic certification of the certificate of origin and commercial invoice through the Ur platform becomes mandatory and is checked inside ASYCUDA."
+    },
+    {
+      "name": "1 December 2026",
+      "text": "The flat 5% tariff starts, and all higher rates are lowered to it (Decision 677)."
+    }
+  ],
+  "tar.stepsTitle": "How to prepare a shipment from Iran",
+  "tar.steps": [
+    {
+      "name": "Identify the tariff code",
+      "text": "The HS code decides whether the goods pay 5%, fall under an exception or carry a protection duty, and whether they need an import licence or a certificate of conformity (COC)."
+    },
+    {
+      "name": "Certify the certificate of origin and invoice",
+      "text": "Both must be certified electronically through Ur so that customs can call them up in ASYCUDA. The description, quantity and value must match on every document."
+    },
+    {
+      "name": "Prepare the shipment data early",
+      "text": "The customs broker enters the declaration in ASYCUDA. The earlier the data is ready, the less the truck waits at the border."
+    },
+    {
+      "name": "Confirm that the crossing accepts the goods",
+      "text": "Some goods may be limited to certain crossings by decisions that change. Ask before loading."
+    },
+    {
+      "name": "Inspection, payment and release",
+      "text": "Once the goods match the declaration, the duties are paid and the goods are released. Our average is 1–2 working days after the goods arrive and the documents are complete."
+    }
+  ],
+  "tar.faq": [
+    {
+      "q": "What is the customs duty rate in Iraq now?",
+      "a": "A flat 5% on most imported goods since 1 December 2026, under Cabinet Decision No. 677 of 2026. Raw materials for local industry, some poultry and livestock and certain medicines are excepted, and protection duties still apply to some goods."
+    },
+    {
+      "q": "Does the 5% rate apply to goods from Iran?",
+      "a": "Yes. It applies to imports in general, including goods arriving from Iran through Zurbatiyah, Shalamcheh and the other crossings. What matters is how the goods are classified and whether an exception or a protection duty covers them."
+    },
+    {
+      "q": "Does it apply to Iranian fruit and vegetables?",
+      "a": "Not always. Decisions that protect local products remain in force, so a higher duty may be collected, and imports may be banned in certain seasons. Ask us about the product and the season before loading."
+    },
+    {
+      "q": "Do I still have to pay duties before transferring the money to the supplier?",
+      "a": "No. On 7 October 2026 the Ministry of Finance announced that advance collection under Decision 413 of 2026 had stopped. Duties are paid as part of clearance."
+    },
+    {
+      "q": "What happens if the certificate of origin is not certified through Ur?",
+      "a": "The customs authority announced that since 15 November 2026 it accepts no declaration unless the certified certificate or invoice can be called up and verified inside ASYCUDA. We check this before the truck is loaded."
+    },
+    {
+      "q": "Is the same tariff applied at Kurdistan Region crossings?",
+      "a": "Baghdad and Erbil have announced an agreement on a single tariff and on running ASYCUDA at the Region's crossings. Practice can still differ from one crossing to another, so ask us before sending goods through Haj Omran, Bashmakh or Parwezkhan."
+    },
+    {
+      "q": "Is 5% everything I will pay?",
+      "a": "No. Tax deposits, a protection duty on some goods, inspection costs, broker fees and transport may be added. Send us the shipment details and we will reply with a detailed quote within 24 hours."
+    },
+    {
+      "q": "How do I find the exact rate for my goods?",
+      "a": "Send the invoice, or a photo and description of the goods, on WhatsApp to +964 786 709 4651. We will tell you the expected tariff code and the documents you need before shipping."
+    }
+  ],
+  "tar.srcTitle": "Sources",
+  "tar.src": [
+    {
+      "name": "Iraqi News Agency: customs starts applying the flat 5% tariff (Arabic)",
+      "url": "https://ina.iq/ar/local/281161-5.html"
+    },
+    {
+      "name": "964media: list of excepted goods (Arabic)",
+      "url": "https://964media.com/742154/"
+    },
+    {
+      "name": "964media: the flat tariff and its exceptions (English)",
+      "url": "https://en.964media.com/56652/"
+    },
+    {
+      "name": "Iraqi Media Network: electronic certification through Ur (Arabic)",
+      "url": "https://news.imn.iq/42495-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B1%D9%83-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A3-%D9%88%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%AA%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%85%D9%86%D8%B5%D8%A9-%D8%A3%D9%88%D8%B1-%D8%A8%D8%AF%D8%A1%D8%A7%D9%8B-%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D8%AF.html"
+    },
+    {
+      "name": "Kurdistan 24: advance collection stopped, 1,500 dinars to the dollar (Arabic)",
+      "url": "https://www.kurdistan24.net/ar/story/944472/%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AF%D9%84-%D8%B3%D8%B9%D8%B1-%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A5%D9%84%D9%89-1500-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%88%D8%AA%D9%88%D9%82%D9%81-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B3%D8%A8%D9%82-%D9%84%D9%84%D8%AC%D9%85%D8%A7%D8%B1%D9%83"
+    }
+  ],
+  "tar.srcNote": "General information based on what had been announced by the update date shown above. Customs decisions change, so confirm the status of your goods with us before shipping.",
+  "tar.ctaTitle": "Want to know the duty on your goods before shipping?"
 }
