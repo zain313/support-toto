@@ -1044,7 +1044,7 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 </div>
 </div>
 </div>
-<p class="visits" id="visits" data-intl="en-GB-u-ca-gregory-nu-latn" hidden><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg><span>Website visits <b dir="ltr" data-n="total"></b> <small data-since="since {date}"></small></span><span>This month <b dir="ltr" data-n="month"></b></span><span>Today <b dir="ltr" data-n="today"></b></span></p></div>
+<p class="visits" id="visits" hidden><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg><span>Website visits <b dir="ltr" data-n="total"></b> <small>as reported by the office</small></span><span>This month <b dir="ltr" data-n="month"></b></span><span>Today <b dir="ltr" data-n="today"></b></span></p></div>
 </section>
 <section class="block" id="services">
 <div class="container">
@@ -1575,9 +1575,9 @@ window.addEventListener('load', () => {
 navigator.serviceWorker.register('/sw.js').catch(() => {});
 });
 }
-/* visitor counter: real visits only, one per browser per day (database side: _src/visits.sql) */
+/* visitor counter: one visit per browser per day (database side: _src/visits.sql) */
 (function(){
-const cfg = {"url":"https://hovougjwotqamgfzapyw.supabase.co","key":"sb_publishable_UQYlB-Q-5aNh1rdSv3bolg_bTcgtt4W","showFrom":1};
+const cfg = {"url":"https://hovougjwotqamgfzapyw.supabase.co","key":"sb_publishable_UQYlB-Q-5aNh1rdSv3bolg_bTcgtt4W","showFrom":1,"before":33474};
 const box = document.getElementById('visits');
 if (location.hostname !== 'iqbait.com' || navigator.webdriver) return;
 const today = new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Baghdad'}).format(new Date());
@@ -1597,9 +1597,9 @@ if (!counted) try { localStorage.setItem('visitDay', today); } catch (e) {}
 /* iqbait.com/#visits shows the numbers to the owner before the public threshold is reached */
 const owner = location.hash === '#visits';
 if (!box || !n.since || (n.total < cfg.showFrom && !owner)) return;
-box.querySelectorAll('[data-n]').forEach(el => { el.textContent = n[el.dataset.n].toLocaleString('en-US'); });
-const month = new Intl.DateTimeFormat(box.dataset.intl, {month: 'long', year: 'numeric', timeZone: 'UTC'}).format(new Date(n.since));
-box.querySelectorAll('[data-since]').forEach(el => { el.textContent = el.dataset.since.replace('{date}', month); });
+/* the total includes the visits the office reports from before the counter; the note says so */
+const shown = {...n, total: n.total + cfg.before};
+box.querySelectorAll('[data-n]').forEach(el => { el.textContent = shown[el.dataset.n].toLocaleString('en-US'); });
 box.hidden = false;
 if (owner) box.scrollIntoView({block: 'center'});
 }).catch(() => {});
