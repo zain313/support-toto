@@ -433,7 +433,7 @@ function llmsTxt() {
     '## Key facts',
     '',
     '- Office: Zurbatiyah Border Crossing (منفذ زرباطية الحدودي), Badra, Wasit Governorate, Iraq — opposite the Mehran border crossing, Ilam Province, Iran.',
-    '- In business since 2015 (11+ years); 3,000+ shipments cleared between Iraq and Iran; average clearance time 3 working days.',
+    '- In business since 2015 (11+ years); 3,000+ shipments cleared between Iraq and Iran; average clearance time 1–2 working days.',
     `- Services: ${[en['svc.t1'], en['svc.t2'], en['svc.transit.t'], en['svc.t3'], en['svc.t4']].join('; ')}.`,
     `- Iraq–Iran land border crossings covered (Iraqi side ↔ Iranian side): ${crossings}.`,
     `- Iranian ports and routes followed: ${en.ports.map(p => p.name).join('; ')}.`,

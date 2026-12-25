@@ -22,7 +22,7 @@ Template syntax: `{{key}}` translated text, `{{.field}}` a field of the current 
 - No personal data is stored: only counts per day, page, country and source.
 
 ## Business facts (keep identical everywhere)
-WhatsApp +964 786 709 4651, local 07867094651 (preferred channel — every displayed number, in either form, links to WhatsApp, not tel:) · support@iqbait.com · واسط / بدرة / منفذ زرباطية الحدودي (opposite Mehran, Iran) · since 2015, 11+ years, 3000+ shipments · Sun–Thu 8:00–17:00 · © 2015.
+WhatsApp +964 786 709 4651, local 07867094651 (preferred channel — every displayed number, in either form, links to WhatsApp, not tel:) · support@iqbait.com · واسط / بدرة / منفذ زرباطية الحدودي (opposite Mehran, Iran) · since 2015, 11+ years, 3000+ shipments · average clearance 1–2 working days (owner, 25 December 2026; the three case studies on the home page keep their own durations) · Sun–Thu 8:00–17:00 · © 2015.
 
 ## SEO / AI search
 - URLs: `/` (Arabic, default), `/en/`, `/fa/`, `/zh/`; under each: `iran-iraq-customs-clearance/`, `border-crossings/` + 7 crossing pages, `china-to-iraq-via-iran/`, `customs-glossary/`, `about/`, `how-to-choose-a-customs-broker-iran-iraq/`, `import-from-iran-to-iraq/`, `contact/` (and `testimonials/` once real feedback exists). Canonical, hreflang, Open Graph and JSON-LD are generated per page; every page must keep a unique title and description.
