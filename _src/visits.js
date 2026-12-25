@@ -1,4 +1,4 @@
-/* visitor counter: real visits only, one per browser per day (database side: _src/visits.sql) */
+/* visitor counter: one visit per browser per day (database side: _src/visits.sql) */
 (function(){
 const cfg = __VISITS__;
 const box = document.getElementById('visits');
@@ -20,9 +20,9 @@ if (!counted) try { localStorage.setItem('visitDay', today); } catch (e) {}
 /* iqbait.com/#visits shows the numbers to the owner before the public threshold is reached */
 const owner = location.hash === '#visits';
 if (!box || !n.since || (n.total < cfg.showFrom && !owner)) return;
-box.querySelectorAll('[data-n]').forEach(el => { el.textContent = n[el.dataset.n].toLocaleString('en-US'); });
-const month = new Intl.DateTimeFormat(box.dataset.intl, {month: 'long', year: 'numeric', timeZone: 'UTC'}).format(new Date(n.since));
-box.querySelectorAll('[data-since]').forEach(el => { el.textContent = el.dataset.since.replace('{date}', month); });
+/* the total includes the visits the office reports from before the counter; the note says so */
+const shown = {...n, total: n.total + cfg.before};
+box.querySelectorAll('[data-n]').forEach(el => { el.textContent = shown[el.dataset.n].toLocaleString('en-US'); });
 box.hidden = false;
 if (owner) box.scrollIntoView({block: 'center'});
 }).catch(() => {});

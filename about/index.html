@@ -1025,7 +1025,7 @@ font-size: 14px; line-height:1.6; color:#c7d0e0;
 <div><strong>+3000</strong><span>شحنة مُخلَّصة بنجاح</span></div>
 <div><strong>+11</strong><span>سنة من الخبرة المتراكمة</span></div>
 <div><strong>7</strong><span>منافذ حدودية — العراق وإيران</span></div>
-<div><strong>3 أيام</strong><span>متوسط التخليص</span></div>
+<div><strong><bdi dir="ltr">1–2</bdi> يوم</strong><span>متوسط التخليص</span></div>
 </div>
 </section>
 <section id="role">
@@ -1253,9 +1253,9 @@ window.addEventListener('load', () => {
 navigator.serviceWorker.register('/sw.js').catch(() => {});
 });
 }
-/* visitor counter: real visits only, one per browser per day (database side: _src/visits.sql) */
+/* visitor counter: one visit per browser per day (database side: _src/visits.sql) */
 (function(){
-const cfg = {"url":"https://hovougjwotqamgfzapyw.supabase.co","key":"sb_publishable_UQYlB-Q-5aNh1rdSv3bolg_bTcgtt4W","showFrom":1};
+const cfg = {"url":"https://hovougjwotqamgfzapyw.supabase.co","key":"sb_publishable_UQYlB-Q-5aNh1rdSv3bolg_bTcgtt4W","showFrom":1,"before":33474};
 const box = document.getElementById('visits');
 if (location.hostname !== 'iqbait.com' || navigator.webdriver) return;
 const today = new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Baghdad'}).format(new Date());
@@ -1275,9 +1275,9 @@ if (!counted) try { localStorage.setItem('visitDay', today); } catch (e) {}
 /* iqbait.com/#visits shows the numbers to the owner before the public threshold is reached */
 const owner = location.hash === '#visits';
 if (!box || !n.since || (n.total < cfg.showFrom && !owner)) return;
-box.querySelectorAll('[data-n]').forEach(el => { el.textContent = n[el.dataset.n].toLocaleString('en-US'); });
-const month = new Intl.DateTimeFormat(box.dataset.intl, {month: 'long', year: 'numeric', timeZone: 'UTC'}).format(new Date(n.since));
-box.querySelectorAll('[data-since]').forEach(el => { el.textContent = el.dataset.since.replace('{date}', month); });
+/* the total includes the visits the office reports from before the counter; the note says so */
+const shown = {...n, total: n.total + cfg.before};
+box.querySelectorAll('[data-n]').forEach(el => { el.textContent = shown[el.dataset.n].toLocaleString('en-US'); });
 box.hidden = false;
 if (owner) box.scrollIntoView({block: 'center'});
 }).catch(() => {});

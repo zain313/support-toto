@@ -21,9 +21,11 @@ const SITE = {
   geo: { latitude: 33.13, longitude: 46.1 },
   ogImage: { path: '/images/og-cover-v3.jpg', width: 1200, height: 630 },
   fbVerification: 'sutxxrsdtg8j2zsn03ri442dxwtb39',
-  // Visitor counter: { url, key, showFrom } of its Supabase project (database: visits.sql). null = no counter on the site.
-  // key is the publishable key; showFrom is the number of real visits from which visitors see the counter.
-  visits: { url: 'https://hovougjwotqamgfzapyw.supabase.co', key: 'sb_publishable_UQYlB-Q-5aNh1rdSv3bolg_bTcgtt4W', showFrom: 1 },
+  // Visitor counter: { url, key, showFrom, before } of its Supabase project (database: visits.sql). null = no counter on the site.
+  // key is the publishable key; showFrom is the number of counted visits from which visitors see the counter.
+  // before: visits before the counter existed, as stated by the owner (their record is lost). Added to the total on the page,
+  // always next to the note that names the office as its source, and never written to the database.
+  visits: { url: 'https://hovougjwotqamgfzapyw.supabase.co', key: 'sb_publishable_UQYlB-Q-5aNh1rdSv3bolg_bTcgtt4W', showFrom: 1, before: 33474 },
 };
 
 // Object order = order of the language switcher.
@@ -377,9 +379,9 @@ for (const pg of PAGES) {
         `<h2>${esc(t(lang, 'tst.homeTitle'))}</h2><p>${esc(t(lang, 'tst.homeSub'))}</p></div>${COMPONENTS.testimonialCards(lang, '3')}` +
         `<p class="faq-more"><a href="${pagePath(lang, page('testimonials'))}">${esc(t(lang, 'tst.homeMore'))}</a></p></div></section>` : '',
       // Empty and hidden until the browser has the real numbers, so no stale number is ever indexed.
-      visits: SITE.visits ? `<p class="visits" id="visits" data-intl="${LANGS[lang].intl}-u-ca-gregory-nu-latn" hidden>` +
+      visits: SITE.visits ? `<p class="visits" id="visits" hidden>` +
         '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg>' +
-        `<span>${esc(t(lang, 'visits.total'))} <b dir="ltr" data-n="total"></b> <small data-since="${esc(t(lang, 'visits.since'))}"></small></span>` +
+        `<span>${esc(t(lang, 'visits.total'))} <b dir="ltr" data-n="total"></b> <small>${esc(t(lang, 'visits.note'))}</small></span>` +
         `<span>${esc(t(lang, 'visits.month'))} <b dir="ltr" data-n="month"></b></span>` +
         `<span>${esc(t(lang, 'visits.today'))} <b dir="ltr" data-n="today"></b></span></p>` : '',
       lastmod: LM, lastmodLabel: LML, langSwitch: langSwitch(lang, pg), crumbs: crumbsHtml(lang, pg), css: CSS, js: JS,
@@ -431,7 +433,7 @@ function llmsTxt() {
     '## Key facts',
     '',
     '- Office: Zurbatiyah Border Crossing (منفذ زرباطية الحدودي), Badra, Wasit Governorate, Iraq — opposite the Mehran border crossing, Ilam Province, Iran.',
-    '- In business since 2015 (11+ years); 3,000+ shipments cleared between Iraq and Iran; average clearance time 3 working days.',
+    '- In business since 2015 (11+ years); 3,000+ shipments cleared between Iraq and Iran; average clearance time 1–2 working days.',
     `- Services: ${[en['svc.t1'], en['svc.t2'], en['svc.transit.t'], en['svc.t3'], en['svc.t4']].join('; ')}.`,
     `- Iraq–Iran land border crossings covered (Iraqi side ↔ Iranian side): ${crossings}.`,
     `- Iranian ports and routes followed: ${en.ports.map(p => p.name).join('; ')}.`,
