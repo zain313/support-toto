@@ -66,6 +66,7 @@ if (tstErrors.length) { console.error(tstErrors.join('\n')); process.exit(1); }
 const TST_SORTED = [...TESTIMONIALS].sort((a, b) => b.date.localeCompare(a.date));
 
 // seo: prefix of the "<seo>.seo.title/desc" keys · crumb: breadcrumb label key · faq: FAQ list key · howto/howtoName/headline/published: Article + HowTo data.
+// draft: true keeps a page and every link to it off the site until the office has confirmed its facts.
 const PAGES = [
   { id: 'home', slug: '', template: 'home', seo: 'home', faq: 'home.faq', changefreq: 'weekly', priority: '1.0', images: ['/images/hero-1.webp', '/images/hero-2.webp', '/images/hero-3.webp'] },
   { id: 'guide', slug: 'iran-iraq-customs-clearance/', template: 'guide', seo: 'guide', faq: 'guide.faq', crumb: 'guide.crumb', priority: '0.9',
@@ -82,14 +83,17 @@ const PAGES = [
     headline: 'choose.h1', published: '2026-10-28' },
   { id: 'import', slug: 'import-from-iran-to-iraq/', template: 'import', seo: 'imp', faq: 'imp.faq', crumb: 'imp.crumb', priority: '0.9',
     headline: 'imp.h1', published: '2026-10-31' },
+  { id: 'tariff', draft: true, slug: 'iraq-customs-tariff/', template: 'tariff', seo: 'tar', faq: 'tar.faq', crumb: 'tar.crumb', priority: '0.9', changefreq: 'weekly',
+    headline: 'tar.h1', published: '2026-12-25', howto: 'tar.steps', howtoName: 'tar.stepsTitle', sources: 'tar.src' },
   ...(TESTIMONIALS.length ? [{ id: 'testimonials', slug: 'testimonials/', template: 'testimonials', seo: 'tst', crumb: 'tst.crumb', priority: '0.9' }] : []),
-].map(p => ({ changefreq: 'monthly', priority: '0.8', images: [], ...p }));
+].filter(p => !p.draft).map(p => ({ changefreq: 'monthly', priority: '0.8', images: [], ...p }));
 
-// Links at the end of each page, by template, so readers and crawlers move between the guides.
+// Links at the end of each page (the first four that exist), by template, so readers and crawlers move between the guides.
 const RELATED = {
-  guide: ['import', 'hub', 'choose', 'china'], hub: ['guide', 'import', 'choose', 'china'], crossing: ['guide', 'import', 'hub', 'choose'],
-  china: ['guide', 'hub', 'import', 'choose'], glossary: ['guide', 'import'], about: ['choose', 'guide', 'import', 'contact'],
-  choose: ['guide', 'import', 'about', 'contact'], import: ['guide', 'hub', 'choose', 'glossary'], contact: ['guide', 'import', 'choose', 'about'],
+  guide: ['tariff', 'import', 'hub', 'choose', 'china'], hub: ['guide', 'tariff', 'import', 'choose', 'china'], crossing: ['guide', 'tariff', 'import', 'hub', 'choose'],
+  china: ['guide', 'tariff', 'hub', 'import', 'choose'], glossary: ['guide', 'import'], about: ['choose', 'guide', 'import', 'contact'],
+  choose: ['guide', 'import', 'about', 'contact'], import: ['tariff', 'guide', 'hub', 'choose', 'glossary'], contact: ['guide', 'import', 'choose', 'about'],
+  tariff: ['import', 'guide', 'hub', 'choose'],
 };
 
 // Text an assistant may read aloud or quote: the summary box, or the hero lead on the home page.
@@ -172,7 +176,7 @@ const COMPONENTS = {
     t(lang, 'crossings').map((c, i) => `<tr${i === 0 ? ' class="hq"' : ''}><td>${i + 1}</td><td><a href="${pagePath(lang, crossingPage(i))}">${esc(c.name)}</a></td><td>${esc(c.serves)}</td><td>${esc(c.feeds)}</td></tr>`).join('\n') +
     '\n</tbody></table></div>',
   related: (lang, _, ctx) => `<section class="related" id="related">\n<h2>${esc(t(lang, 'rel.title'))}</h2>\n<ul>\n` +
-    RELATED[ctx.pg.template].map(page).map(p => `<li><a href="${pagePath(lang, p)}"><small>${esc(t(lang, `${p.seo}.eye`))}</small><strong>${esc(t(lang, `${p.seo}.h1`))}</strong></a></li>`).join('\n') + '\n</ul>\n</section>',
+    RELATED[ctx.pg.template].map(page).filter(Boolean).slice(0, 4).map(p => `<li><a href="${pagePath(lang, p)}"><small>${esc(t(lang, `${p.seo}.eye`))}</small><strong>${esc(t(lang, `${p.seo}.h1`))}</strong></a></li>`).join('\n') + '\n</ul>\n</section>',
   crossingFacts: (lang, _, ctx) => '<dl class="facts">' + [
     ['iran.iq', ctx.data.iqFull], ['iran.ir', ctx.data.irFull], ['xing.serves', ctx.data.serves],
     ['xing.feeds', ctx.data.feeds], ['xing.service', t(lang, 'xing.serviceText')],
@@ -187,6 +191,7 @@ const COMPONENTS = {
   steps: (lang, key, ctx) => '<ol class="howto">\n' + get(lang, key, ctx.data).map((s, i) => `<li id="step-${i + 1}"><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p></li>`).join('\n') + '\n</ol>',
   docs: (lang, key, ctx) => '<dl class="docs">\n' + get(lang, key, ctx.data).map(d => `<div><dt>${esc(d.name)}</dt><dd>${esc(d.text)}</dd></div>`).join('\n') + '\n</dl>',
   kv: (lang, key, ctx) => '<dl class="facts">' + get(lang, key, ctx.data).map(f => `<div><dt>${esc(f.k)}</dt><dd>${rich(f.v)}</dd></div>`).join('') + '</dl>',
+  links: (lang, key) => '<ul class="bullets">\n' + t(lang, key).map(x => `<li><a class="text-link" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a></li>`).join('\n') + '\n</ul>',
   glossaryList: lang => '<div class="gloss-list">\n' + t(lang, 'glossary').map((g, i) => {
     const others = LANG_CODES.filter(l => l !== lang).map(l => `<bdi lang="${l}" dir="${LANGS[l].dir}">${esc(T[l].glossary[i].term)}</bdi>`).join(' · ');
     return `<div class="gloss" id="${termId(i)}"><h2>${esc(g.term)}</h2><p class="tr">${others}</p><p>${esc(g.def)}</p></div>`;
@@ -284,7 +289,7 @@ function jsonLd(lang, pg, lastmod) {
   if (pg.headline) {
     graph.push({ '@type': 'Article', '@id': `${url}#article`, headline: t(lang, pg.headline), description: seo.desc, inLanguage: lang,
       image: ogImage, author: { '@id': orgId }, publisher: { '@id': orgId }, datePublished: pg.published, dateModified: lastmod,
-      mainEntityOfPage: { '@id': pageId }, about: areaServed });
+      mainEntityOfPage: { '@id': pageId }, about: areaServed, ...(pg.sources ? { citation: t(lang, pg.sources).map(x => x.url) } : {}) });
   }
   if (pg.howto) {
     graph.push({ '@type': 'HowTo', '@id': `${url}#howto`, name: t(lang, pg.howtoName), inLanguage: lang,
@@ -372,6 +377,8 @@ function head(lang, pg, lastmod) {
   return out.join('\n');
 }
 
+const navLink = (lang, id, key, tag = '') => (page(id) ? `${tag && `<${tag}>`}<a href="${pagePath(lang, page(id))}">${esc(t(lang, key))}</a>${tag && `</${tag}>`}` : '');
+const waButton = lang => `<a href="${SITE.whatsapp}" target="_blank" rel="noopener" class="wa-btn">${WA_ICON}<span class="lbl"><span class="t">${esc(t(lang, 'contact.wa'))}</span><span class="s" dir="ltr">${PHONE_DISPLAY}</span></span></a>`;
 const langSwitch = (lang, pg) => LANG_CODES.map(l =>
   `<a href="${pagePath(l, pg)}" hreflang="${l}" lang="${l}"${l === lang ? ' class="active" aria-current="page"' : ''}>${LANGS[l].label}</a>`).join('\n');
 
@@ -393,8 +400,8 @@ for (const pg of PAGES) {
       hub: pagePath(lang, page('hub')), china: pagePath(lang, page('china')), glossary: pagePath(lang, page('glossary')),
       about: pagePath(lang, page('about')), choose: pagePath(lang, page('choose')), import: pagePath(lang, page('import')),
       contact: pagePath(lang, page('contact')),
-      tstNav: page('testimonials') ? `<a href="${pagePath(lang, page('testimonials'))}">${esc(t(lang, 'nav.testimonials'))}</a>` : '',
-      tstFoot: page('testimonials') ? `<li><a href="${pagePath(lang, page('testimonials'))}">${esc(t(lang, 'nav.testimonials'))}</a></li>` : '',
+      tstNav: navLink(lang, 'testimonials', 'nav.testimonials'), tstFoot: navLink(lang, 'testimonials', 'nav.testimonials', 'li'),
+      tarNav: navLink(lang, 'tariff', 'nav.tariff'), tarFoot: navLink(lang, 'tariff', 'nav.tariff', 'li'), waButton: waButton(lang),
       tstHome: TESTIMONIALS.length ? `<section class="block" id="testimonials"><div class="container"><div class="section-head"><div class="eyebrow">${esc(t(lang, 'tst.eye'))}</div>` +
         `<h2>${esc(t(lang, 'tst.homeTitle'))}</h2><p>${esc(t(lang, 'tst.homeSub'))}</p></div>${COMPONENTS.testimonialCards(lang, '3')}` +
         `<p class="faq-more"><a href="${pagePath(lang, page('testimonials'))}">${esc(t(lang, 'tst.homeMore'))}</a></p></div></section>` : '',
@@ -627,6 +634,16 @@ function llmsFullTxt() {
       ...d['imp.tips'].map(x => `- ${x}`),
       '',
       ...qa(d['imp.faq']),
+      ...(page('tariff') ? [
+        `## ${d['tar.h1']} (${pageUrl(l, page('tariff'))})`, '', md(d['tar.summary']), '',
+        `### ${d['tar.calcTitle']}`, '', md(d['tar.calcText']), '', ...d['tar.calc'].map(x => `- ${x.k}: ${x.v}`), '', md(d['tar.calcNote']), '',
+        `### ${d['tar.moreTitle']}`, '', md(d['tar.moreText']), '',
+        `### ${d['tar.exTitle']}`, '', ...d['tar.ex'].map(x => `- ${x}`), '', md(d['tar.exNote']), '',
+        `### ${d['tar.changesTitle']}`, '', ...d['tar.changes'].map(x => `- **${x.name}:** ${x.text}`), '',
+        `### ${d['tar.stepsTitle']}`, '', ...d['tar.steps'].map((s, i) => `${i + 1}. **${s.name}:** ${s.text}`), '',
+        ...qa(d['tar.faq']),
+        `### ${d['tar.srcTitle']}`, '', ...d['tar.src'].map(x => `- [${x.name}](${x.url})`), '',
+      ] : []),
       `## ${d['gloss.h1']} (${pageUrl(l, page('glossary'))})`,
       '',
       ...d.glossary.map((g, i) => `- **${g.term}** (${LANG_CODES.filter(x => x !== l).map(x => T[x].glossary[i].term).join(' / ')}): ${g.def}`),

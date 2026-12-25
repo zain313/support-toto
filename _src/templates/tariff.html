@@ -1,0 +1,55 @@
+<article class="guide">
+<header class="guide-hero">
+<div class="container">
+{{@crumbs}}
+<div class="eyebrow">{{tar.eye}}</div>
+<h1>{{tar.h1}}</h1>
+<p class="updated">{{guide.updated}}: <time datetime="{{@lastmod}}">{{@lastmodLabel}}</time></p>
+</div>
+</header>
+<div class="container guide-body">
+<aside class="tldr">
+<h2>{{guide.summaryTitle}}</h2>
+<p>{{tar.summary}}</p>
+{{@waButton}}
+</aside>
+<section id="calculation">
+<h2>{{tar.calcTitle}}</h2>
+<p>{{tar.calcText}}</p>
+{{#kv tar.calc}}
+<p class="note">{{tar.calcNote}}</p>
+</section>
+<section id="more-than-5">
+<h2>{{tar.moreTitle}}</h2>
+<p>{{tar.moreText}}</p>
+</section>
+<section id="exceptions">
+<h2>{{tar.exTitle}}</h2>
+{{#list tar.ex}}
+<p class="note">{{tar.exNote}}</p>
+</section>
+<section id="changes">
+<h2>{{tar.changesTitle}}</h2>
+{{#docs tar.changes}}
+</section>
+<section id="steps">
+<h2>{{tar.stepsTitle}}</h2>
+{{#steps tar.steps}}
+</section>
+<section id="faq">
+<h2>{{guide.faqTitle}}</h2>
+{{#faq tar.faq}}
+</section>
+<section id="sources">
+<h2>{{tar.srcTitle}}</h2>
+{{#links tar.src}}
+<p class="note">{{tar.srcNote}}</p>
+</section>
+{{#related}}
+<section class="guide-cta">
+<h2>{{tar.ctaTitle}}</h2>
+<p>{{guide.ctaText}}</p>
+{{@waButton}}
+</section>
+</div>
+</article>
