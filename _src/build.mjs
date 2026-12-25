@@ -28,14 +28,23 @@ const SITE = {
   visits: { url: 'https://hovougjwotqamgfzapyw.supabase.co', key: 'sb_publishable_UQYlB-Q-5aNh1rdSv3bolg_bTcgtt4W', showFrom: 1, before: 33474 },
 };
 
-// Object order = order of the language switcher.
+// Object order = order of the language switcher. fonts: files in /fonts/ to load before the first paint.
 const LANGS = {
-  ar: { dir: 'rtl', locale: 'ar_IQ', label: 'العربية', name: 'Arabic', intl: 'ar-IQ', font: 'Cairo:wght@400;600;700;800' },
-  en: { dir: 'ltr', locale: 'en_US', label: 'EN', name: 'English', intl: 'en-GB', font: 'Inter:wght@400;600;700;800' },
-  zh: { dir: 'ltr', locale: 'zh_CN', label: '中文', name: 'Chinese', intl: 'zh-CN', font: 'Noto+Sans+SC:wght@400;600;700' },
-  fa: { dir: 'rtl', locale: 'fa_IR', label: 'فارسی', name: 'Persian', intl: 'fa-IR', font: 'Vazirmatn:wght@400;600;700;800' },
+  ar: { dir: 'rtl', locale: 'ar_IQ', label: 'العربية', name: 'Arabic', intl: 'ar-IQ', fonts: ['cairo-arabic', 'cairo-latin'] },
+  en: { dir: 'ltr', locale: 'en_US', label: 'EN', name: 'English', intl: 'en-GB', fonts: ['inter-latin'] },
+  zh: { dir: 'ltr', locale: 'zh_CN', label: '中文', name: 'Chinese', intl: 'zh-CN', fonts: ['inter-latin'] },
+  fa: { dir: 'rtl', locale: 'fa_IR', label: 'فارسی', name: 'Persian', intl: 'fa-IR', fonts: ['vazirmatn-arabic', 'vazirmatn-latin'] },
 };
 const LANG_CODES = Object.keys(LANGS);
+// Own font files, no third-party request. "optional" keeps the text from jumping when a font arrives late.
+const FONT_RANGES = {
+  arabic: 'U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC',
+  latin: 'U+0000-00FF,U+2010-2015,U+2018-201E,U+2020-2022,U+2026,U+2030,U+2039-203A,U+20AC,U+2212',
+};
+const fontFaces = lang => LANGS[lang].fonts.map(f => {
+  const [family, script] = f.split('-');
+  return `@font-face{ font-family:'${family[0].toUpperCase()}${family.slice(1)}'; src:url(/fonts/${f}.woff2) format('woff2'); font-weight:400 800; font-display:optional; unicode-range:${FONT_RANGES[script]}; }`;
+}).join('\n');
 const DEFAULT_LANG = 'ar';
 const X_DEFAULT_LANG = 'en';
 
@@ -61,7 +70,7 @@ const PAGES = [
   { id: 'home', slug: '', template: 'home', seo: 'home', faq: 'home.faq', changefreq: 'weekly', priority: '1.0', images: ['/images/hero-1.webp', '/images/hero-2.webp', '/images/hero-3.webp'] },
   { id: 'guide', slug: 'iran-iraq-customs-clearance/', template: 'guide', seo: 'guide', faq: 'guide.faq', crumb: 'guide.crumb', priority: '0.9',
     headline: 'guide.h1', howto: 'guide.steps', howtoName: 'guide.stepsTitle', published: '2026-10-22' },
-  { id: 'hub', slug: 'border-crossings/', template: 'hub', seo: 'hub', crumb: 'hub.crumb' },
+  { id: 'hub', slug: 'border-crossings/', template: 'hub', seo: 'hub', faq: 'hub.faq', crumb: 'hub.crumb', priority: '0.9' },
   ...CROSSING_SLUGS.map((slug, index) => ({ id: `crossing-${slug}`, slug: `border-crossings/${slug}/`, template: 'crossing', index })),
   { id: 'china', slug: 'china-to-iraq-via-iran/', template: 'china', seo: 'china', faq: 'china.faq', crumb: 'china.crumb',
     headline: 'china.h1', howto: 'china.steps', howtoName: 'china.routeTitle', published: '2026-10-23' },
@@ -75,6 +84,13 @@ const PAGES = [
     headline: 'imp.h1', published: '2026-10-31' },
   ...(TESTIMONIALS.length ? [{ id: 'testimonials', slug: 'testimonials/', template: 'testimonials', seo: 'tst', crumb: 'tst.crumb', priority: '0.9' }] : []),
 ].map(p => ({ changefreq: 'monthly', priority: '0.8', images: [], ...p }));
+
+// Links at the end of each page, by template, so readers and crawlers move between the guides.
+const RELATED = {
+  guide: ['import', 'hub', 'choose', 'china'], hub: ['guide', 'import', 'choose', 'china'], crossing: ['guide', 'import', 'hub', 'choose'],
+  china: ['guide', 'hub', 'import', 'choose'], glossary: ['guide', 'import'], about: ['choose', 'guide', 'import', 'contact'],
+  choose: ['guide', 'import', 'about', 'contact'], import: ['guide', 'hub', 'choose', 'glossary'], contact: ['guide', 'import', 'choose', 'about'],
+};
 
 // Text an assistant may read aloud or quote: the summary box, or the hero lead on the home page.
 const speakableSelector = pg => (pg.id === 'home' ? ['.hero .lead'] : ['.tldr p']);
@@ -151,6 +167,12 @@ const COMPONENTS = {
     `<thead><tr><th>#</th><th>${esc(t(lang, 'iran.iq'))}</th><th>${esc(t(lang, 'iran.ir'))}</th><th>${esc(t(lang, 'guide.colNote'))}</th></tr></thead>\n<tbody>\n` +
     t(lang, 'crossings').map((c, i) => `<tr${i === 0 ? ' class="hq"' : ''}><td>${i + 1}</td><td><a href="${pagePath(lang, crossingPage(i))}">${esc(c.iq)}</a></td><td>${esc(c.ir)}</td><td>${esc(c.note)}</td></tr>`).join('\n') +
     '\n</tbody></table></div>',
+  crossingChooser: lang => '<div class="table-wrap"><table>\n' +
+    `<thead><tr><th>#</th><th>${esc(t(lang, 'hub.col'))}</th><th>${esc(t(lang, 'xing.serves'))}</th><th>${esc(t(lang, 'xing.feeds'))}</th></tr></thead>\n<tbody>\n` +
+    t(lang, 'crossings').map((c, i) => `<tr${i === 0 ? ' class="hq"' : ''}><td>${i + 1}</td><td><a href="${pagePath(lang, crossingPage(i))}">${esc(c.name)}</a></td><td>${esc(c.serves)}</td><td>${esc(c.feeds)}</td></tr>`).join('\n') +
+    '\n</tbody></table></div>',
+  related: (lang, _, ctx) => `<section class="related" id="related">\n<h2>${esc(t(lang, 'rel.title'))}</h2>\n<ul>\n` +
+    RELATED[ctx.pg.template].map(page).map(p => `<li><a href="${pagePath(lang, p)}"><small>${esc(t(lang, `${p.seo}.eye`))}</small><strong>${esc(t(lang, `${p.seo}.h1`))}</strong></a></li>`).join('\n') + '\n</ul>\n</section>',
   crossingFacts: (lang, _, ctx) => '<dl class="facts">' + [
     ['iran.iq', ctx.data.iqFull], ['iran.ir', ctx.data.irFull], ['xing.serves', ctx.data.serves],
     ['xing.feeds', ctx.data.feeds], ['xing.service', t(lang, 'xing.serviceText')],
@@ -279,8 +301,9 @@ function jsonLd(lang, pg, lastmod) {
     webpage.about = [{ '@id': placeId }, { '@id': orgId }];
   }
   if (pg.id === 'hub') {
-    webpage.mainEntity = { '@type': 'ItemList', itemListElement: t(lang, 'crossings').map((c, i) => ({
-      '@type': 'ListItem', position: i + 1, name: c.name, url: pageUrl(lang, crossingPage(i)) })) };
+    webpage.mentions = { '@id': `${url}#crossings` };
+    graph.push({ '@type': 'ItemList', '@id': `${url}#crossings`, name: t(lang, 'hub.h1'), itemListElement: t(lang, 'crossings').map((c, i) => ({
+      '@type': 'ListItem', position: i + 1, name: c.name, url: pageUrl(lang, crossingPage(i)) })) });
   }
   if (pg.id === 'glossary') {
     const setId = `${url}#terms`;
@@ -301,7 +324,6 @@ function head(lang, pg, lastmod) {
   const seo = pageSeo(lang, pg);
   const title = esc(seo.title);
   const desc = esc(seo.desc);
-  const font = `https://fonts.googleapis.com/css2?family=${L.font}&display=swap`;
   const out = [
     '<meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
@@ -314,11 +336,9 @@ function head(lang, pg, lastmod) {
     `<meta name="facebook-domain-verification" content="${SITE.fbVerification}">`,
     '<meta name="geo.region" content="IQ-WA">',
     '<meta name="geo.placename" content="Badra, Wasit, Iraq">',
-    '<link rel="preconnect" href="https://fonts.googleapis.com">',
-    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
-    `<link rel="preload" href="${font}" as="style" onload="this.onload=null;this.rel='stylesheet'">`,
-    `<noscript><link href="${font}" rel="stylesheet"></noscript>`,
-    ...(pg.id === 'home' ? ['<link rel="preload" href="/images/hero-1.webp" as="image" type="image/webp" fetchpriority="high">'] : []),
+    ...L.fonts.map(f => `<link rel="preload" href="/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`),
+    // On phones the photo is below the first screen, so it must not compete with the text.
+    ...(pg.id === 'home' ? ['<link rel="preload" href="/images/hero-1.webp" as="image" type="image/webp" media="(min-width: 1025px)" fetchpriority="high">'] : []),
     `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230A2342'/><path d='M4 14L16 4l12 10v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V14z' stroke='%23C9A84C' stroke-width='2' stroke-linejoin='round' fill='none'/><circle cx='16' cy='20' r='4' stroke='%23C9A84C' stroke-width='1.6' fill='none'/></svg>">`,
     '<link rel="apple-touch-icon" href="/images/icon-192.png">',
     '<link rel="manifest" href="/manifest.json">',
@@ -384,7 +404,7 @@ for (const pg of PAGES) {
         `<span>${esc(t(lang, 'visits.total'))} <b dir="ltr" data-n="total"></b> <small>${esc(t(lang, 'visits.note'))}</small></span>` +
         `<span>${esc(t(lang, 'visits.month'))} <b dir="ltr" data-n="month"></b></span>` +
         `<span>${esc(t(lang, 'visits.today'))} <b dir="ltr" data-n="today"></b></span></p>` : '',
-      lastmod: LM, lastmodLabel: LML, langSwitch: langSwitch(lang, pg), crumbs: crumbsHtml(lang, pg), css: CSS, js: JS,
+      lastmod: LM, lastmodLabel: LML, langSwitch: langSwitch(lang, pg), crumbs: crumbsHtml(lang, pg), css: `${fontFaces(lang)}\n${CSS}`, js: JS,
     };
     vars.content = render(TEMPLATES[pg.template], lang, vars, ctx);
     vars.head = head(lang, pg, LM);
@@ -551,6 +571,7 @@ function llmsFullTxt() {
       '',
       md(d['hub.lead']),
       '',
+      ...qa(d['hub.faq']),
       ...d.crossings.flatMap((c, i) => [
         `### ${c.h1} (${pageUrl(l, crossingPage(i))})`,
         '',

@@ -30,11 +30,11 @@
 </div>
 <div class="hero-art">
 <div class="hero-slideshow" id="heroSlideshow" aria-label="Hero slideshow">
-<img class="slide active" src="/images/hero-1.webp" width="1024" height="645" alt="{{cap.1}}" data-caption="{{cap.1}}" fetchpriority="high">
+<img class="slide active" src="/images/hero-1.webp" width="1024" height="645" alt="{{cap.1}}" data-caption="{{cap.1}}">
 <img class="slide" src="/images/hero-2.webp" width="640" height="370" alt="{{cap.2}}" data-caption="{{cap.2}}" loading="lazy" decoding="async">
 <img class="slide" src="/images/hero-3.webp" width="1400" height="1018" alt="{{cap.3}}" data-caption="{{cap.3}}" loading="lazy" decoding="async">
 <div class="caption" id="heroCaption"><span class="ic"></span><span>{{cap.1}}</span></div>
-<div class="dots" id="heroDots" role="tablist" aria-label="Slideshow controls">
+<div class="dots" id="heroDots" role="group" aria-label="Slideshow controls">
 <button class="active" data-idx="0" aria-label="Slide 1"></button>
 <button data-idx="1" aria-label="Slide 2"></button>
 <button data-idx="2" aria-label="Slide 3"></button>
@@ -127,9 +127,9 @@
 </div>
 <div class="case-meta">
 <div><div class="k">{{case.goods}}</div><div class="v">{{case.g1}}</div></div>
-<div><div class="k">{{case.weight}}</div><div class="v" dir="ltr" style="font-family:'Inter','Cairo',sans-serif">4,000 <span>{{case.tons}}</span></div></div>
+<div><div class="k">{{case.weight}}</div><div class="v" dir="ltr" style="font-family:'Inter',var(--font)">4,000 <span>{{case.tons}}</span></div></div>
 <div><div class="k">{{case.type}}</div><div class="v">{{case.import}}</div></div>
-<div><div class="k">{{case.time}}</div><div class="v"><span dir="ltr" style="font-family:'Inter','Cairo',sans-serif">1–2</span> <span>{{case.days}}</span></div></div>
+<div><div class="k">{{case.time}}</div><div class="v"><span dir="ltr" style="font-family:'Inter',var(--font)">1–2</span> <span>{{case.days}}</span></div></div>
 </div>
 <div class="case-docs">
 <div class="k">{{case.docs}}</div>
@@ -167,9 +167,9 @@
 </div>
 <div class="case-meta">
 <div><div class="k">{{case.goods}}</div><div class="v">{{case.g2}}</div></div>
-<div><div class="k">{{case.weight}}</div><div class="v" dir="ltr" style="font-family:'Inter','Cairo',sans-serif">5,000 <span>{{case.tons}}</span></div></div>
+<div><div class="k">{{case.weight}}</div><div class="v" dir="ltr" style="font-family:'Inter',var(--font)">5,000 <span>{{case.tons}}</span></div></div>
 <div><div class="k">{{case.type}}</div><div class="v">{{case.import}}</div></div>
-<div><div class="k">{{case.time}}</div><div class="v"><span dir="ltr" style="font-family:'Inter','Cairo',sans-serif">1–2</span> <span>{{case.days}}</span></div></div>
+<div><div class="k">{{case.time}}</div><div class="v"><span dir="ltr" style="font-family:'Inter',var(--font)">1–2</span> <span>{{case.days}}</span></div></div>
 </div>
 <div class="case-docs">
 <div class="k">{{case.docs}}</div>
@@ -207,9 +207,9 @@
 </div>
 <div class="case-meta">
 <div><div class="k">{{case.goods}}</div><div class="v">{{case.g3}}</div></div>
-<div><div class="k">{{case.weight}}</div><div class="v" dir="ltr" style="font-family:'Inter','Cairo',sans-serif">6,000 <span>{{case.tons}}</span></div></div>
+<div><div class="k">{{case.weight}}</div><div class="v" dir="ltr" style="font-family:'Inter',var(--font)">6,000 <span>{{case.tons}}</span></div></div>
 <div><div class="k">{{case.type}}</div><div class="v">{{case.import}}</div></div>
-<div><div class="k">{{case.time}}</div><div class="v"><span dir="ltr" style="font-family:'Inter','Cairo',sans-serif">1–2</span> <span>{{case.days}}</span></div></div>
+<div><div class="k">{{case.time}}</div><div class="v"><span dir="ltr" style="font-family:'Inter',var(--font)">1–2</span> <span>{{case.days}}</span></div></div>
 </div>
 <div class="case-docs">
 <div class="k">{{case.docs}}</div>
@@ -293,21 +293,21 @@
 <form class="contact-card" id="contactForm" onsubmit="return handleContactForm(event);">
 <div class="form-row">
 <div class="field">
-<label>{{form.name}}</label>
+<label for="cfName">{{form.name}}</label>
 <input type="text" id="cfName" required>
 </div>
 <div class="field">
-<label>{{form.phone}}</label>
+<label for="cfPhone">{{form.phone}}</label>
 <input type="tel" id="cfPhone" dir="ltr" placeholder="+964 ..." pattern="^\+?[0-9\s\-()]{7,20}$" required>
 </div>
 </div>
 <div class="form-row">
 <div class="field">
-<label>{{form.email}}</label>
+<label for="cfEmail">{{form.email}}</label>
 <input type="email" id="cfEmail" dir="ltr" required>
 </div>
 <div class="field">
-<label>{{form.service}}</label>
+<label for="cfService">{{form.service}}</label>
 <select id="cfService">
 <option>{{form.opt1}}</option>
 <option>{{form.opt2}}</option>
@@ -317,7 +317,7 @@
 </div>
 </div>
 <div class="field" style="margin-bottom: 14px;">
-<label>{{form.msg}}</label>
+<label for="cfMsg">{{form.msg}}</label>
 <textarea id="cfMsg" placeholder="{{form.msgPh}}"></textarea>
 </div>
 <div class="form-actions">

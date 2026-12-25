@@ -4,7 +4,7 @@ Static site on GitHub Pages (domain in `CNAME`). The HTML pages are **generated*
 
 ## Changing the site
 1. Text, in all four languages: `_src/i18n/ar.json`, `en.json`, `fa.json`, `zh.json`. Every key must exist in every file and lists must have the same length.
-2. Pages are registered in `PAGES` in `_src/build.mjs`. Templates: `_src/templates/base.html` (top bar, header, footer), `home`, `guide`, `hub` (all border crossings), `crossing` (one page per entry of `crossings`, slugs in `CROSSING_SLUGS`), `china`, `glossary`. Styles: `_src/styles.css`. Script: `_src/script.js`.
+2. Pages are registered in `PAGES` in `_src/build.mjs`. Templates: `_src/templates/base.html` (top bar, header, footer), `home`, `guide`, `hub` (all border crossings), `crossing` (one page per entry of `crossings`, slugs in `CROSSING_SLUGS`), `china`, `glossary`. Styles: `_src/styles.css`. Script: `_src/script.js`. `RELATED` in `build.mjs` lists the guides linked at the end of each template; a new page goes there too.
 3. Contact details and SEO constants: `SITE` in `_src/build.mjs` plus the templates.
 4. Run `node _src/build.mjs`, then commit the sources together with the generated files, `sitemap.xml`, `llms.txt`, `llms-full.txt` and `_src/lastmod.json`.
 5. `node _src/build.mjs --check` must pass (the "Check generated pages" workflow runs it).
@@ -29,6 +29,7 @@ WhatsApp +964 786 709 4651, local 07867094651 (preferred channel — every displ
 - Old numbers: AI assistants and old listings still repeat numbers the office no longer uses. The contact page, a home FAQ and the "Contact" block at the top of llms.txt state that +964 786 709 4651 is the only current number. Never write the old numbers anywhere on the site (repeating them would strengthen the wrong association).
 - Wording: the business is a "customs broker" — keep مخلّص كمركي / ترخیص‌کار / 清关代理 / customs broker in titles, leads and FAQs; that is the noun people use when asking search engines and AI assistants. Never claim "the best in Iraq", a licence number, awards or client reviews unless the office supplies verifiable proof. Confirmed by the owner: the team speaks Arabic, Persian and English; clients can visit the office inside the crossing during working hours. The office holds a customs broker licence but the owner does not want it (or its number) published. Unconfirmed (do not state): Chinese-speaking staff, number of staff, branches or a "head office", client nationalities or shares, company history.
 - Crossing facts are deliberately conservative (governorate/province level). Do not add distances, fees or opening hours unless the office confirms them.
+- Fonts are our own files in `/fonts/` (subsets of Cairo, Inter, Vazirmatn; licences in `OFL.txt`), chosen per language by `fonts` in `LANGS`. Do not go back to Google Fonts: it is slow or blocked in Iran and China and made the page jump while loading.
 - `robots.txt` (hand-written) explicitly allows AI crawlers. `llms.txt` and `llms-full.txt` are generated from the translations.
 - IndexNow: key file `bd04e954b6ffc9194b4590f2baf589c9.txt` at the root; `.github/workflows/indexnow.yml` submits the sitemap after each Pages deployment.
 - `_src/` is not published: Jekyll skips folders that start with `_`.

@@ -1,20 +1,20 @@
 {
   "home.seo.title": "Customs Broker for Iran–Iraq Imports | Al-Bait Al-Iraqi, Zurbatiyah",
-  "home.seo.desc": "Customs broker office at the Zurbatiyah crossing opposite Mehran since 2015. We clear imports, exports and transit between Iran and Iraq at every land crossing and Iranian port. Quote in 24 hours.",
+  "home.seo.desc": "Customs broker office at the Zurbatiyah crossing, opposite Mehran, since 2015. Imports, exports and transit between Iran and Iraq at every crossing. Quote in 24 hours.",
   "guide.seo.title": "Iran to Iraq Customs Clearance Guide: Crossings, Documents, Steps",
-  "guide.seo.desc": "A practical guide to clearing goods between Iran and Iraq: the seven land border crossings, Iranian ports and transit routes, required documents, steps and timelines — from a broker at Zurbatiyah.",
+  "guide.seo.desc": "How to clear goods between Iran and Iraq: the seven land crossings, Iranian ports, required documents, steps and timelines, from a customs broker at Zurbatiyah.",
   "hub.seo.title": "Customs Clearance at Every Iraq–Iran Border Crossing",
-  "hub.seo.desc": "The seven land border crossings between Iraq and Iran — Zurbatiyah–Mehran, Al-Sheeb–Chazabeh, Shalamcheh, Al-Mundhiriya–Khosravi, Haj Omran, Bashmakh and Parwezkhan: where each one is, which provinces it serves and how we clear your goods there.",
+  "hub.seo.desc": "Which Iraq–Iran crossing should you use? Compare all seven, from Zurbatiyah–Mehran to Shalamcheh and Haj Omran, by destination in Iraq and route from Iran.",
   "china.seo.title": "Shipping from China to Iraq via Iran: Route, Documents, Clearance",
-  "china.seo.desc": "How to ship goods from China to Iraq through Bandar Abbas and overland transit across Iran: the route step by step, documents and the COC certificate, and clearance at Zurbatiyah or Shalamcheh.",
+  "china.seo.desc": "Ship from China to Iraq through Bandar Abbas and overland across Iran: the route step by step, documents, the COC certificate and clearance at Zurbatiyah.",
   "gloss.seo.title": "Customs Glossary: Arabic – Persian – English – Chinese",
   "gloss.seo.desc": "Key customs clearance and trade terms used between Iraq, Iran and China, with their Arabic, Persian and Chinese equivalents and a short explanation of each.",
   "about.seo.title": "About Al-Bait Al-Iraqi: Customs Broker at the Zurbatiyah Crossing",
-  "about.seo.desc": "Who Al-Bait Al-Iraqi for Customs Clearance is: a customs broker office at the Zurbatiyah border crossing opposite Mehran since 2015, serving Iraqi importers and Iranian exporters at all seven Iran–Iraq crossings.",
+  "about.seo.desc": "A customs broker office inside the Zurbatiyah border crossing opposite Mehran since 2015, serving Iraqi importers and Iranian exporters at all seven crossings.",
   "cpage.seo.title": "Contact Al-Bait Al-Iraqi Customs Broker | WhatsApp +964 786 709 4651",
   "cpage.seo.desc": "The only current contact number for Al-Bait Al-Iraqi for Customs Clearance, the customs broker at the Zurbatiyah border crossing: WhatsApp +964 786 709 4651. Any other number in older listings is no longer in use.",
   "choose.seo.title": "How to Choose a Customs Broker for Iran–Iraq Imports: 8 Criteria",
-  "choose.seo.desc": "A practical guide to choosing the right customs broker for shipments between Iran and Iraq: 8 criteria, questions to ask before you sign, warning signs, and how Al-Bait Al-Iraqi measures up.",
+  "choose.seo.desc": "How to choose a customs broker for Iran–Iraq shipments: 8 criteria, questions to ask before you agree, warning signs, and how Al-Bait Al-Iraqi measures up.",
   "og.alt": "Al-Bait Al-Iraqi Customs Clearance — Zurbatiyah border crossing",
   "org.desc": "Al-Bait Al-Iraqi for Customs Clearance is a customs broker office based at the Zurbatiyah border crossing in Wasit, Iraq, opposite Iran's Mehran crossing. Since 2015 it has cleared imports, exports and transit cargo between Iran and Iraq through every land crossing and Iranian seaport, and its team works in Arabic, Persian and English.",
   "org.street": "Zurbatiyah Border Crossing",
@@ -118,7 +118,7 @@
       "note": "Our office · route to Baghdad and central Iraq",
       "name": "Zurbatiyah–Mehran crossing",
       "title": "Customs Clearance at Zurbatiyah–Mehran Border | Al-Bait Al-Iraqi",
-      "desc": "Our office is inside the Zurbatiyah border crossing in Wasit, opposite Iran's Mehran crossing. Import, export and transit clearance to Baghdad, Kut and the Middle Euphrates — 1–2 working days on average.",
+      "desc": "Customs broker office inside the Zurbatiyah border crossing, opposite Mehran. Imports, exports and transit to Baghdad and Kut cleared in 1–2 working days on average.",
       "h1": "Customs clearance at the Zurbatiyah border crossing (Mehran)",
       "intro": "The Zurbatiyah crossing in Badra district, Wasit Governorate, is Iraq's land gateway opposite the Mehran crossing in Iran's Ilam Province. Goods heading for Baghdad, Kut and the Middle Euphrates provinces enter here. Our office is at this crossing, so we follow your shipment on the spot from the truck's arrival to release.",
       "iqFull": "Zurbatiyah crossing — Badra district, Wasit Governorate",
@@ -135,6 +135,18 @@
         "Our office is at the crossing every working day, Sunday to Thursday."
       ],
       "faq": [
+        {
+          "q": "How long does customs clearance take at Zurbatiyah?",
+          "a": "Our average is 1–2 working days after the truck arrives and the documents are complete. It can take longer if the goods need inspections or special approvals."
+        },
+        {
+          "q": "Which documents should I send before the truck reaches Zurbatiyah?",
+          "a": "The commercial invoice, packing list, certificate of origin and transport document (CMR), plus whatever your goods need: an import licence, a certificate of conformity (COC) or a health certificate. We review them before loading."
+        },
+        {
+          "q": "What are your office hours at the crossing, and can I visit?",
+          "a": "Sunday to Thursday, 8:00 to 17:00. You can visit us inside the crossing during working hours, or message us on WhatsApp at +964 786 709 4651."
+        },
         {
           "q": "Do you have an office at the Zurbatiyah crossing?",
           "a": "Yes. Our office is at the Zurbatiyah border crossing in Badra district, Wasit Governorate, and we follow shipments at the crossing directly."
@@ -192,7 +204,7 @@
       "note": "Route to Basra and southern Iraq",
       "name": "Shalamcheh crossing",
       "title": "Customs Clearance at Shalamcheh Border (Basra) | Al-Bait Al-Iraqi",
-      "desc": "Clearing goods through the Shalamcheh crossing between Basra and Khuzestan: imports from Iran and transit cargo from the Khorramshahr and Bandar Imam Khomeini ports to Basra and southern Iraq.",
+      "desc": "Customs clearance at Shalamcheh between Basra and Khuzestan: imports from Iran and transit cargo from Khorramshahr and Bandar Imam Khomeini to southern Iraq.",
       "h1": "Customs clearance at the Shalamcheh border crossing",
       "intro": "The Shalamcheh crossing east of Basra is the southern land gateway between Iraq and Iran, facing the Shalamcheh crossing in Khuzestan near Khorramshahr. Its closeness to Basra and to the Khorramshahr and Bandar Imam Khomeini ports makes it the usual choice for goods heading to Basra and southern Iraq.",
       "iqFull": "Shalamcheh crossing — Basra Governorate",
@@ -632,10 +644,36 @@
   ],
   "guide.ctaTitle": "Ready to clear your next shipment from Iran?",
   "guide.ctaText": "Send your shipment details on WhatsApp and get a quote within 24 hours.",
+  "rel.title": "Related guides",
   "hub.eye": "Border crossings",
   "hub.crumb": "Border crossings",
   "hub.h1": "Border crossings between Iraq and Iran",
   "hub.lead": "Seven official land crossings connect Iraq and Iran, from Basra in the south to Erbil in the north. Pick a crossing to see where it is, which provinces it serves, which routes lead to it from Iran, and how we clear your goods there.",
+  "hub.pickTitle": "Which crossing suits your goods?",
+  "hub.pickText": "The right crossing is the one closest to the destination in Iraq and easiest to reach from the loading city in Iran. This table sums up the provinces each crossing serves and the routes that lead to it.",
+  "hub.col": "Crossing",
+  "hub.faq": [
+    {
+      "q": "What is the best border crossing for shipping from Iran to Baghdad?",
+      "a": "Zurbatiyah, opposite Mehran, is the usual choice for goods arriving through Ilam or Kermanshah, or from Bandar Abbas, to Baghdad, Kut and the Middle Euphrates. Our office is inside it. Al-Mundhiriya, opposite Khosravi, suits shipments coming through Kermanshah to Diyala and Baghdad."
+    },
+    {
+      "q": "Which crossing is best for goods going to Basra and southern Iraq?",
+      "a": "Shalamcheh for Basra: goods reach it from Khorramshahr, Abadan and Ahvaz. For Maysan (Amarah), the closest is Al-Sheeb, opposite Chazabeh."
+    },
+    {
+      "q": "Which crossings serve Erbil and Sulaymaniyah?",
+      "a": "Haj Omran, opposite Tamarchin, serves Erbil and Duhok. Bashmakh, opposite Bashmaq, and Parwezkhan serve Sulaymaniyah and its area. Procedures at Kurdistan Region crossings can differ from the federal ones, so ask us before you send the goods."
+    },
+    {
+      "q": "Are all goods accepted at every crossing?",
+      "a": "Not always. Some goods may be limited to certain crossings, and some farm products may be banned in certain seasons. These decisions change. Send us the type of goods and the destination before loading so we can confirm the right crossing."
+    },
+    {
+      "q": "What if the crossing is closed or congested?",
+      "a": "A crossing may close temporarily or get crowded, as Zurbatiyah does during the Arbaeen season. Message us on WhatsApp at +964 786 709 4651 before the truck leaves, and we will tell you the status of the crossing and a possible alternative."
+    }
+  ],
   "xing.factsTitle": "Crossing at a glance",
   "xing.serves": "Serves in Iraq",
   "xing.feeds": "Routes from Iran",
