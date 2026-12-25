@@ -1310,7 +1310,7 @@
   "tar.eye": "Duties and ASYCUDA",
   "tar.crumb": "Customs tariff",
   "tar.h1": "Iraq's customs tariff: a flat 5% since 1 December 2026",
-  "tar.summary": "Since 1 December 2026 Iraq has applied a flat 5% customs duty on most imported goods, including goods from Iran, under Cabinet Decision No. 677 of 2026. Raw materials for local industry, some poultry and livestock and certain medicines are excepted, and duties that protect local products still apply to some goods. Since 15 November 2026 the certificate of origin and commercial invoice must also be certified electronically through the Ur platform before a customs declaration is accepted.",
+  "tar.summary": "Since 1 December 2026 Iraq has applied a flat 5% customs duty on most imported goods, including goods from Iran, under Cabinet Decision No. 677 of 2026. Raw materials for local industry, some poultry and livestock and certain medicines are excepted, and duties that protect local products still apply to some goods. Since 15 November 2026 the certificate of origin and commercial invoice have also had to be certified electronically through the Ur platform before a customs declaration is accepted.",
   "tar.calcTitle": "How is the duty calculated?",
   "tar.calcText": "The rate applies to the customs value of the goods, usually the invoice price plus freight and insurance up to the Iraqi border. Customs can reassess the value if it finds that the invoice does not reflect the real price.",
   "tar.calc": [
@@ -1339,7 +1339,7 @@
     "Live cattle, calves and sheep.",
     "Imported medicines covered by Cabinet Decision No. 605 of 2026."
   ],
-  "tar.exNote": "The exceptions linked to Decision 605 were announced as running until 31 December 2026; other reports say 31 January 2027. Check their status with us before shipping.",
+  "tar.exNote": "The exceptions for poultry, livestock and medicines, linked to Decision 605 of 2026, were announced as running until 31 December 2026; other reports say 31 January 2027. An exception from the 5% rate does not necessarily mean duty-free, so check the status and rate of your goods with us before shipping.",
   "tar.moreTitle": "When do you pay more than 5%?",
   "tar.moreText": "The customs authority has confirmed that decisions made under the Iraqi Products Protection Law (No. 11 of 2010) remain in force. Goods they cover can carry an extra duty on top of the tariff, and importers have reported that higher duties are still collected on fruit and vegetables. Ask about your goods before loading.",
   "tar.changesTitle": "What changed in 2026?",
@@ -1350,7 +1350,7 @@
     },
     {
       "name": "7 October 2026",
-      "text": "The Ministry of Finance stops collecting duties in advance of bank transfers (Decision 413), and an official rate of 1,500 dinars to the dollar is adopted (Decision 544)."
+      "text": "The Ministry of Finance stops applying Decision 413, which had required duties to be collected before bank transfers, and an official exchange rate of 1,500 dinars to the dollar is adopted (Decision 544)."
     },
     {
       "name": "15 November 2026",
@@ -1358,7 +1358,7 @@
     },
     {
       "name": "1 December 2026",
-      "text": "The flat 5% tariff starts, and all higher rates are lowered to it (Decision 677)."
+      "text": "The flat 5% tariff starts, and higher tariff rates are lowered to it, apart from the exceptions and protection duties described above (Decision 677)."
     }
   ],
   "tar.stepsTitle": "How to prepare a shipment from Iran",
@@ -1368,7 +1368,7 @@
       "text": "The HS code decides whether the goods pay 5%, fall under an exception or carry a protection duty, and whether they need an import licence or a certificate of conformity (COC)."
     },
     {
-      "name": "Certify the certificate of origin and invoice",
+      "name": "Have the certificate of origin and invoice certified",
       "text": "Both must be certified electronically through Ur so that customs can call them up in ASYCUDA. The description, quantity and value must match on every document."
     },
     {
@@ -1381,7 +1381,7 @@
     },
     {
       "name": "Inspection, payment and release",
-      "text": "Once the goods match the declaration, the duties are paid and the goods are released. Our average is 1–2 working days after the goods arrive and the documents are complete."
+      "text": "Once the goods have been checked against the declaration, the duties are paid and the goods are released. Our average is 1–2 working days after the goods arrive and the documents are complete."
     }
   ],
   "tar.faq": [
@@ -1391,10 +1391,10 @@
     },
     {
       "q": "Does the 5% rate apply to goods from Iran?",
-      "a": "Yes. It applies to imports in general, including goods arriving from Iran through Zurbatiyah, Shalamcheh and the other crossings. What matters is how the goods are classified and whether an exception or a protection duty covers them."
+      "a": "Yes. It applies to imports in general, including goods arriving from Iran through Zurbatiyah, Shalamcheh and the other federal crossings. What matters is how the goods are classified and whether an exception or a protection duty covers them."
     },
     {
-      "q": "Does it apply to Iranian fruit and vegetables?",
+      "q": "Does the 5% rate apply to Iranian fruit and vegetables?",
       "a": "Not always. Decisions that protect local products remain in force, so a higher duty may be collected, and imports may be banned in certain seasons. Ask us about the product and the season before loading."
     },
     {
@@ -1403,7 +1403,7 @@
     },
     {
       "q": "What happens if the certificate of origin is not certified through Ur?",
-      "a": "The customs authority announced that since 15 November 2026 it accepts no declaration unless the certified certificate or invoice can be called up and verified inside ASYCUDA. We check this before the truck is loaded."
+      "a": "The customs authority announced that from 15 November 2026 it would accept no declaration unless the documents certified through Ur could be called up and verified in ASYCUDA. We check this before the truck is loaded."
     },
     {
       "q": "Is the same tariff applied at Kurdistan Region crossings?",
