@@ -14,6 +14,12 @@ Template syntax: `{{key}}` translated text, `{{.field}}` a field of the current 
 ## Testimonials
 `_src/testimonials.json` holds real client feedback only: the client's own words, with written permission to publish their name (`consent: true`, `source`, `date` are required; the build fails otherwise). Never write, "improve" or invent feedback. The `/testimonials/` page, the home-page section, the nav/footer links and the llms.txt quotes appear automatically once `items` is non-empty. New feedback is collected through the "share your experience" WhatsApp box on the About page.
 
+## Visitor counter
+`_src/visits.sql` (database: its own Supabase project, never the database of another app), `visits.js`, `visits.css`, the `visits` entry of `SITE` in `build.mjs` and `{{@visits}}` in the home template. Live since 25 December 2026 in the Supabase project `iqbait-visits`. `SITE.visits` is `{ url, key, showFrom }` (publishable key only); `null` removes the counter from every page. A change to `visits.sql` must also be applied to that project as a migration.
+- Real visits only: one per browser per day, from the day it was installed. Never add a starting number: the site was published in May 2026 without analytics, so no record of earlier visits exists. If the office supplies a record of a real figure, publish it as its own statement with its source, not inside the counter.
+- `showFrom: 1` shows the strip from the first visit (the owner's choice); a higher number hides it from visitors until that many real visits, while `https://iqbait.com/#visits` always shows it.
+- No personal data is stored: only counts per day, page, country and source.
+
 ## Business facts (keep identical everywhere)
 WhatsApp +964 786 709 4651, local 07867094651 (preferred channel — every displayed number, in either form, links to WhatsApp, not tel:) · support@iqbait.com · واسط / بدرة / منفذ زرباطية الحدودي (opposite Mehran, Iran) · since 2015, 11+ years, 3000+ shipments · Sun–Thu 8:00–17:00 · © 2015.
 
