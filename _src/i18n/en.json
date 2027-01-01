@@ -1066,8 +1066,8 @@
     "cta": "Are your shipment documents ready?"
   },
   "ch.permits": {
-    "title": "Iraq Import Licence, Restricted and Banned Goods (2026)",
-    "desc": "Which goods need an import licence in Iraq, who approves them and what it costs, which farm products are banned, and which vegetables are open in December 2026.",
+    "title": "Iraq Import Licence, Restricted and Banned Goods (2027)",
+    "desc": "Which goods need an import licence in Iraq, who approves them and what it costs, which farm products are banned, and which vegetables are open for import now.",
     "eye": "Licences and bans",
     "crumb": "Licences and bans",
     "h1": "Import licences, restricted goods and banned goods in Iraq",
@@ -1196,11 +1196,11 @@
         "docs": [
           {
             "name": "Open (announced 16 December 2026)",
-            "text": "Tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines."
+            "text": "Tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines. Imports were still open on 27 December. Tomatoes are free of all duties until mid-January 2027."
           },
           {
             "name": "Completely banned (announced 16 September 2026)",
-            "text": "33 items, including sheep, calves for breeding, all minced meat, carcass parts such as heads and limbs, processed fats, animal protein and horses. Live cattle, calves and sheep have special provisions in Decision 605 of 2026, so ask us about their current status."
+            "text": "33 items, including sheep, calves for breeding, all minced meat, carcass parts such as heads and limbs, processed fats, animal protein and horses. Live animals for meat had a duty exemption that ended on 31 December 2026, so ask us about their current status."
           },
           {
             "name": "Varies by season",
@@ -1214,6 +1214,7 @@
         "h": "What happens to goods that break the rules?",
         "p": "Banned goods declared under their true name are normally sent back, except “designated” banned goods, which are seized unless a permit is issued. Hiding goods or changing their description counts as smuggling. Goods that depend on a licence or certificate cannot be cleared before it is presented (Article 27 of the Customs Law), and they may be seized and referred to court. Cases announced in December 2026 include:",
         "list": [
+          "More than 26 tonnes of processed animal fat hidden behind plastic goods, seized on 31 December.",
           "A truck of used motorcycles, banned from import, seized on 3 December.",
           "A container of medical infant milk without a Ministry of Health licence, referred to court on 2 December.",
           "52 tonnes of chicken sent back on 15 December for not meeting Iraqi standards."
@@ -1227,7 +1228,7 @@
       },
       {
         "q": "Can tomatoes and potatoes be imported from Iran now?",
-        "a": "On 16 December 2026 the Ministry of Agriculture announced that imports of both are open, along with onions, courgettes, watermelon, melon, cucumbers and aubergines. The decision is seasonal and can change, so check before loading."
+        "a": "On 16 December 2026 the Ministry of Agriculture announced that imports of both are open, along with onions, courgettes, watermelon, melon, cucumbers and aubergines. Imported tomatoes are free of all duties until mid-January 2027. The decision is seasonal and can change, so check before loading."
       },
       {
         "q": "How much is an import licence?",
@@ -1282,6 +1283,14 @@
       {
         "name": "Customs Law No. 23 of 1984 with amendments (Arabic)",
         "url": "https://faolex.fao.org/docs/pdf/irq198713.pdf"
+      },
+      {
+        "name": "964: imported tomatoes exempted from all duties, 26 December 2026 (Arabic)",
+        "url": "https://964media.com/750439/"
+      },
+      {
+        "name": "964: 26 tonnes of animal fat seized, 31 December 2026 (Arabic)",
+        "url": "https://964media.com/751849/"
       }
     ],
     "cta": "Not sure whether your goods are allowed?"
@@ -1301,6 +1310,7 @@
         "list": [
           "A declaration is required even for duty-free goods (Article 54).",
           "The tariff in force on the day the declaration is registered applies (Article 14).",
+          "Customs also uses a prior declaration and matches it with the final declaration and the invoices, even for imports without a money transfer, according to its Director General on 27 December 2026.",
           "Several closed packages may not be declared as one package (Article 57).",
           "You may look at your goods and take a sample before submitting the declaration, with customs approval and supervision (Article 60)."
         ]
@@ -1454,6 +1464,10 @@
       {
         "name": "964: customs enforcement report to 10 December 2026 (Arabic)",
         "url": "https://964media.com/745578/"
+      },
+      {
+        "name": "964: the Director General of Customs on the crossings and the prior declaration, 27 December 2026 (Arabic)",
+        "url": "https://964media.com/750724/"
       }
     ],
     "cta": "Want the declaration right the first time?"
@@ -1493,6 +1507,11 @@
   "hub.newsNote": "The status of crossings changes quickly. Ask us before the truck leaves.",
   "hub.news": [
     {
+      "name": "27 December 2026: all crossings with Iran",
+      "text": "The Director General of Customs said all eight crossings with Iran are working: five federal ones and three in the Kurdistan Region. Al-Sheeb and Mandali resumed work after temporary stops, and inspection at these crossings is stricter.",
+      "url": "https://964media.com/750724/"
+    },
+    {
       "name": "21 December 2026: Zurbatiyah",
       "text": "The head of the Border Ports Authority visited Zurbatiyah and ordered closer control of customs procedures. The meeting at the crossing discussed unifying procedures and completing transactions faster.",
       "url": "https://964media.com/748924/"
@@ -1501,11 +1520,6 @@
       "name": "9 December 2026: Mandali",
       "text": "The Mandali crossing in Diyala, opposite Sumar in Iran, reopened after being closed for about a month. It is close to Baghdad. It is not one of the seven crossings above, so ask us about it if your destination is Diyala.",
       "url": "https://964media.com/744862/"
-    },
-    {
-      "name": "10 November 2026: Al-Sheeb",
-      "text": "The Al-Sheeb crossing in Maysan, opposite Chazabeh, reopened to travellers and goods after a temporary closure. Check its status before the truck leaves.",
-      "url": "https://964media.com/734801/"
     },
     {
       "name": "24 September 2026: Mehran and Zurbatiyah",
@@ -2144,7 +2158,7 @@
     }
   ],
   "imp.seasonalTitle": "Seasonal restrictions on fresh agricultural products",
-  "imp.seasonalText": "On 16 December 2026 Iraq's Ministry of Agriculture announced that imports are open for tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines. This can change with the season. To protect local farmers, Iraq's agriculture authorities may restrict or temporarily ban imports of some fresh fruit and vegetables in certain seasons, usually while local produce is on the market, and lift the restriction later. The products affected and the periods can change from year to year, and decisions in the Kurdistan Region can differ from those in federal Iraq. A truck of perishables that reaches the border after a restriction takes effect may be held or turned back. Check the current decision before you buy or load. Send us the product, the entry crossing and the planned shipping date, and we will check the current decision for that product and crossing, and check again close to the shipping date.",
+  "imp.seasonalText": "On 16 December 2026 Iraq's Ministry of Agriculture announced that imports are open for tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines. Imported tomatoes are free of all duties until mid-January 2027. This can change with the season. To protect local farmers, Iraq's agriculture authorities may restrict or temporarily ban imports of some fresh fruit and vegetables in certain seasons, usually while local produce is on the market, and lift the restriction later. The products affected and the periods can change from year to year, and decisions in the Kurdistan Region can differ from those in federal Iraq. A truck of perishables that reaches the border after a restriction takes effect may be held or turned back. Check the current decision before you buy or load. Send us the product, the entry crossing and the planned shipping date, and we will check the current decision for that product and crossing, and check again close to the shipping date.",
   "imp.tipsTitle": "Practical tips before you load",
   "imp.tips": [
     "Send us an exact description of the goods before you confirm the order with your supplier, so we can check which certificates and approvals apply.",
@@ -2182,7 +2196,7 @@
   "tar.eye": "Duties and ASYCUDA",
   "tar.crumb": "Customs tariff",
   "tar.h1": "Iraq's customs tariff: a flat 5% since 1 December 2026",
-  "tar.summary": "Since 1 December 2026 Iraq has applied a flat 5% customs duty on most imported goods, including goods from Iran, under Cabinet Decision No. 677 of 2026. Raw materials for local industry, some poultry and livestock and certain medicines are excepted, and duties that protect local products still apply to some goods. Since 15 November 2026 the certificate of origin and commercial invoice have also had to be certified electronically through the Ur platform before a customs declaration is accepted.",
+  "tar.summary": "Since 1 December 2026 Iraq has applied a flat 5% customs duty on most imported goods, including goods from Iran, under Cabinet Decision No. 677 of 2026. Raw materials for local industry are excepted, and a duty that protects local products may be added on some goods. The exemption for eggs, chicken, live animals and medicines ended on 31 December 2026, and as of 1 January 2027 we found no published decision on their new duties. The certificate of origin and commercial invoice must be certified electronically through the Ur platform before a customs declaration is accepted.",
   "tar.calcTitle": "How is the duty calculated?",
   "tar.calcText": "The rate applies to the customs value of the goods: their cost plus freight and insurance to the Iraqi crossing. Foreign currency is converted at the Central Bank rate. Customs may raise the declared value if it is below the real one.",
   "tar.calc": [
@@ -2207,10 +2221,11 @@
   "tar.exTitle": "What is excepted from the 5% rate?",
   "tar.ex": [
     "Raw materials, production lines and production inputs for local industry, covered by Cabinet Decision No. 433 of 2026. The duty on raw materials is 1% and did not change.",
-    "Table eggs and chicken: duty-free until 31 December 2026. The Director General of Customs also named meat, so ask us before importing red meat.",
-    "Live cattle, calves and sheep, and imported medicines covered by Decision No. 605 of 2026: their special provisions apply until 31 December 2026."
+    "Used machinery and production lines for industrial projects: on 20 December 2026 the Industrial Coordination Council approved importing them free of duties and taxes, provided they are refurbished with a certificate and no more than eight years old.",
+    "Imported tomatoes: free of all duties until mid-January 2027, with the Prime Minister’s approval announced on 26 December 2026.",
+    "Eggs, chicken, live animals for meat and medicines: they were exempt from customs duties under Cabinet Decision No. 576 of 2026, and the exemption ended on 31 December 2026."
   ],
-  "tar.exNote": "The Director General of Customs said a new decision will be issued after 31 December 2026 to adjust the duties on eggs, poultry and meat. Ask us about the latest decision before shipping.",
+  "tar.exNote": "As of 1 January 2027 we found no published decision that extends this exemption or sets new duties. The Director General of Customs had said a decision would follow once it ended. Ask us which duty the crossing applies before you ship these goods.",
   "tar.moreTitle": "When do you pay more than 5%?",
   "tar.moreText": "The General Authority of Customs confirmed that decisions issued under the Iraqi Products Protection Law No. 11 of 2010 remain in force. Goods they cover may carry an additional duty on top of the tariff to protect local products. Ask about your goods before loading.",
   "tar.changesTitle": "What changed in 2026?",
@@ -2224,12 +2239,24 @@
       "text": "The Ministry of Finance suspended Decision 413, which required duties to be collected before the money transfer, and the dollar rate was changed to 1,500 dinars (Decision 544). The official Central Bank rate became 1,510 dinars for banks and 1,520 for the public."
     },
     {
+      "name": "20 October 2026",
+      "text": "Zero duty begins on eggs, chicken, live animals and medicines, until 31 December 2026 (Decision 576)."
+    },
+    {
       "name": "15 November 2026",
       "text": "Electronic certification of the certificate of origin and commercial invoice through the Ur platform becomes mandatory and is checked inside ASYCUDA."
     },
     {
       "name": "1 December 2026",
       "text": "The flat 5% tariff starts, and higher tariff rates are lowered to it, apart from the exceptions and protection duties described above (Decision 677)."
+    },
+    {
+      "name": "26 December 2026",
+      "text": "Imported tomatoes are exempted from all duties until mid-January 2027."
+    },
+    {
+      "name": "31 December 2026",
+      "text": "The duty exemption for eggs, chicken, live animals and medicines ends."
     }
   ],
   "tar.stepsTitle": "How to prepare a shipment from Iran",
@@ -2258,7 +2285,7 @@
   "tar.faq": [
     {
       "q": "What is the customs duty rate in Iraq now?",
-      "a": "A flat 5% on most imported goods since 1 December 2026, under Cabinet Decision No. 677 of 2026. Raw materials for local industry, some poultry and livestock and certain medicines are excepted, and protection duties still apply to some goods."
+      "a": "A flat 5% on most imported goods since 1 December 2026, under Cabinet Decision No. 677 of 2026. Raw materials for local industry pay 1%, and a duty that protects local products may be added on some goods. The exemption for eggs, chicken, live animals and medicines ended on 31 December 2026."
     },
     {
       "q": "Does the 5% rate apply to goods from Iran?",
@@ -2266,7 +2293,11 @@
     },
     {
       "q": "Does the 5% rate apply to Iranian fruit and vegetables?",
-      "a": "Not always. An additional protection duty may apply, and imports may be banned during the local production season. On 16 December 2026 the Ministry of Agriculture announced that imports of eight vegetable crops are open, including tomatoes, potatoes, onions and cucumbers. Ask us about the product before loading."
+      "a": "Not always. An additional protection duty may apply, and imports may be banned during the local production season. Imported tomatoes are free of all duties until mid-January 2027. On 16 December 2026 the Ministry of Agriculture announced that imports of eight vegetable crops are open, including tomatoes, potatoes, onions and cucumbers. Ask us about the product before loading."
+    },
+    {
+      "q": "Are eggs and chicken still exempt from customs duty?",
+      "a": "The exemption for eggs, chicken, live animals and medicines ended on 31 December 2026. As of 1 January 2027 we found no published decision that extends it or sets new duties. Ask us which duty the crossing applies before shipping."
     },
     {
       "q": "Does the 5% rate cover cars and phones?",
@@ -2274,7 +2305,7 @@
     },
     {
       "q": "Do I still have to pay duties before transferring the money to the supplier?",
-      "a": "No. On 7 October 2026 the Ministry of Finance announced that Decision No. 413 of 2026, which required duties to be collected in advance, was suspended. However, a prior customs declaration was still required for bank transfers in late November, according to an economist quoted by 964. Ask your bank what it needs before the transfer."
+      "a": "No. On 7 October 2026 the Ministry of Finance announced that Decision No. 413 of 2026, which required duties to be collected in advance, was suspended. However, customs still uses a prior declaration and matches it with the final declaration and the invoices, even for imports without a money transfer, according to its Director General on 27 December 2026. Ask us what your shipment needs before you transfer the money."
     },
     {
       "q": "What happens if the certificate of origin is not certified through Ur?",
@@ -2282,7 +2313,7 @@
     },
     {
       "q": "Does the same tariff apply at the Kurdistan Region crossings?",
-      "a": "The Federal Supreme Court ruled on 25 November 2026 that the federal authorities may set one tariff for the whole country, including the Region. Application may still differ between crossings, so ask us before shipping through Haj Omran, Bashmakh or Parwezkhan."
+      "a": "The Federal Supreme Court ruled on 25 November 2026 that the federal authorities may set one tariff for the whole country, including the Region. On 27 December the Director General of Customs said the Region’s cabinet had decided to unify the tariff in line with the federal government. Application may still differ between crossings, so ask us before shipping through Haj Omran, Bashmakh or Parwezkhan."
     },
     {
       "q": "Is 5% everything I will pay?",
@@ -2328,12 +2359,24 @@
       "url": "https://www.bayancenter.org/2026/02/15230/"
     },
     {
-      "name": "964: the new tariff and the prior declaration, 28 November 2026 (Arabic)",
-      "url": "https://964media.com/741118/"
-    },
-    {
       "name": "964: Central Bank rates of 1,510 and 1,520 dinars (Arabic)",
       "url": "https://964media.com/735108/"
+    },
+    {
+      "name": "964: zero duty on eggs, chicken and medicines until 31 December 2026, Decision 576 (Arabic)",
+      "url": "https://964media.com/727497/"
+    },
+    {
+      "name": "964: imported tomatoes exempted from all duties, 26 December 2026 (Arabic)",
+      "url": "https://964media.com/750439/"
+    },
+    {
+      "name": "964: the Director General of Customs on the crossings and the prior declaration, 27 December 2026 (Arabic)",
+      "url": "https://964media.com/750724/"
+    },
+    {
+      "name": "Iraq Business News: machinery import reforms, December 2026",
+      "url": "https://www.iraq-businessnews.com/2026/12/23/iraq-approves-machinery-import-reforms-cuts-electricity-tariffs/"
     }
   ],
   "tar.srcNote": "General information based on what had been announced by the update date shown above. Customs decisions change, so confirm the status of your goods with us before shipping.",
