@@ -365,8 +365,8 @@
 
 تتبع وزارة الزراعة روزنامة تحمي المنتج المحلي، فتفتح الاستيراد وتغلقه بحسب الإنتاج في الأسواق العراقية.
 
-- **مفتوح (إعلان 16 كانون الأول 2026):** الطماطم والبطاطا والبصل والشجر (الكوسا) والرقي (البطيخ الأحمر) والبطيخ (الشمام) والخيار والباذنجان.
-- **ممنوع بشكل تام (إعلان 16 أيلول 2026):** 33 مادة، منها الأغنام، والعجول لغرض التربية، واللحم المفروم بأنواعه، وأجزاء الذبيحة من الرأس والأطراف، والشحوم المصنّعة، والبروتين الحيواني، والخيول. وللأبقار والعجول والأغنام الحية أحكام خاصة في القرار 605 لسنة 2026، فاسألنا عن وضعها الحالي.
+- **مفتوح (إعلان 16 كانون الأول 2026):** الطماطم والبطاطا والبصل والشجر (الكوسا) والرقي (البطيخ الأحمر) والبطيخ (الشمام) والخيار والباذنجان. وكان باب الاستيراد ما زال مفتوحاً في 27 كانون الأول. والطماطم معفاة من جميع الرسوم حتى منتصف كانون الثاني 2027.
+- **ممنوع بشكل تام (إعلان 16 أيلول 2026):** 33 مادة، منها الأغنام، والعجول لغرض التربية، واللحم المفروم بأنواعه، وأجزاء الذبيحة من الرأس والأطراف، والشحوم المصنّعة، والبروتين الحيواني، والخيول. وكان للحيوانات الحية للحم إعفاء من الرسوم انتهى في 31 كانون الأول 2026، فاسألنا عن وضعها الحالي.
 - **متغيّر بحسب الموسم:** 15 محصولاً، منها الطماطم والخيار والبطاطا والبصل والباذنجان. قد يتبدّل القرار خلال أيام.
 
 اسألنا عن آخر قرار قبل أن تشتري بضاعة سريعة التلف، فالشاحنة التي تصل بعد المنع قد تُعاد أو تُضبط.
@@ -375,6 +375,7 @@
 
 البضاعة الممنوعة التي يُصرَّح عنها باسمها الحقيقي تُعاد إلى الخارج في العادة، إلا «الممنوعات المعيّنة» فتُحجز ما لم يصدر ترخيص بإدخالها. أما إخفاء البضاعة أو تغيير وصفها فيُعدّ تهريباً. ولا تُنجز معاملة أي بضاعة تتوقف على إجازة أو شهادة قبل تقديمها (المادة 27 من قانون الكمارك)، وقد تُضبط وتُحال إلى القضاء. ومن الحالات المعلنة في كانون الأول 2026:
 
+- أكثر من 26 طناً من الشحم الحيواني («اللية الصناعية») أُخفيت خلف مصنوعات بلاستيكية، وضُبطت في 31 كانون الأول.
 - شاحنة دراجات نارية مستعملة ممنوعة من الاستيراد، ضُبطت في 3 كانون الأول.
 - حاوية حليب أطفال طبي دخلت دون إجازة من وزارة الصحة، وأُحيلت إلى القضاء في 2 كانون الأول.
 - 52 طناً من الدجاج أُعيدت إلى الخارج في 15 كانون الأول لمخالفتها المواصفات العراقية.
@@ -385,7 +386,7 @@
 
 #### هل استيراد الطماطم والبطاطا من إيران مسموح الآن؟
 
-أعلنت وزارة الزراعة في 16 كانون الأول 2026 أن استيرادهما مفتوح، مع البصل والشجر والرقي والبطيخ والخيار والباذنجان. القرار موسمي وقد يتغيّر، فتأكد منه قبل التحميل.
+أعلنت وزارة الزراعة في 16 كانون الأول 2026 أن استيرادهما مفتوح، مع البصل والشجر والرقي والبطيخ والخيار والباذنجان. والطماطم المستوردة معفاة من جميع الرسوم حتى منتصف كانون الثاني 2027. القرار موسمي وقد يتغيّر، فتأكد منه قبل التحميل.
 
 #### كم رسم إجازة الاستيراد؟
 
@@ -414,6 +415,8 @@
 - [964: إعادة 52 طناً من الدجاج](https://964media.com/746604/)
 - [964: ضوابط نقل الأموال عبر المنافذ](https://964media.com/743679/)
 - [قانون الكمارك رقم 23 لسنة 1984 وتعديلاته](https://faolex.fao.org/docs/pdf/irq198713.pdf)
+- [964: إعفاء الطماطم المستوردة من جميع الرسوم (26 كانون الأول 2026)](https://964media.com/750439/)
+- [964: ضبط 26 طناً من الشحم الحيواني (31 كانون الأول 2026)](https://964media.com/751849/)
 
 ## البيان الكمركي والمعاينة والغرامات والاعتراض في العراق (https://iqbait.com/iraq-customs-declaration-fines/)
 
@@ -425,6 +428,7 @@
 
 - البيان مطلوب حتى للبضائع المعفاة من الرسوم (المادة 54).
 - تُطبَّق التعرفة النافذة يوم تسجيل البيان (المادة 14).
+- تعتمد الكمارك أيضاً بياناً مسبقاً تطابقه مع البيان النهائي والفواتير، حتى في الاستيراد من دون تحويل مالي، بحسب مديرها العام في 27 كانون الأول 2026.
 - لا يجوز ذكر عدة طرود مقفلة على أنها طرد واحد (المادة 57).
 - لك أن تطّلع على بضاعتك وتأخذ عيّنة منها قبل تقديم البيان، بموافقة الكمارك وإشرافها (المادة 60).
 
@@ -511,6 +515,7 @@
 - [964: استئناف العمل بنظام الأسيكودا](https://964media.com/739338/)
 - [964: خط إنتاجي سُجّل «جسوراً حديدية»](https://964media.com/750087/)
 - [964: حصيلة الرقابة الكمركية حتى 10 كانون الأول 2026](https://964media.com/745578/)
+- [964: مدير عام الكمارك عن المنافذ والبيان المسبق (27 كانون الأول 2026)](https://964media.com/750724/)
 
 ## المنافذ الحدودية بين العراق وإيران (https://iqbait.com/border-crossings/)
 
@@ -518,9 +523,9 @@
 
 ### آخر أخبار المنافذ مع إيران
 
+- **27 كانون الأول 2026: كل المنافذ مع إيران:** قال مدير عام الكمارك إن المنافذ الثمانية مع إيران تعمل كلها: خمسة اتحادية وثلاثة في إقليم كردستان. واستأنف منفذا الشيب ومندلي العمل بعد توقف مؤقت، والتفتيش في هذه المنافذ أكثر تشدداً. (https://964media.com/750724/)
 - **21 كانون الأول 2026: زرباطية:** زار رئيس هيئة المنافذ الحدودية منفذ زرباطية، ووجّه بتعزيز الرقابة على الإجراءات الكمركية. وبحث الاجتماع في المنفذ توحيد الإجراءات وتسريع إنجاز المعاملات. (https://964media.com/748924/)
 - **9 كانون الأول 2026: مندلي:** أُعيد افتتاح منفذ مندلي في ديالى، المقابل لسومار الإيرانية، بعد إغلاق قرابة شهر. وهو قريب من بغداد. لا يرد ضمن المنافذ السبعة أعلاه، فاسألنا عنه إذا كانت وجهتك ديالى. (https://964media.com/744862/)
-- **10 تشرين الثاني 2026: الشيب:** أُعيد افتتاح منفذ الشيب في ميسان، المقابل لجذابة، أمام المسافرين والبضائع بعد إغلاق مؤقت. تأكد من وضعه قبل خروج الشاحنة. (https://964media.com/734801/)
 - **24 أيلول 2026: مهران وزرباطية:** قال مدير كمارك محافظة إيلام إن صادرات إيران عبر مهران بلغت 1,046,579 طناً بقيمة 453 مليون دولار خلال ستة أشهر. ومن أبرزها المنتجات الزراعية والكاشي والسيراميك والزجاج. (https://shafaq.com/en/Economy/Iran-exports-453-million-via-Iraq-border-crossing)
 
 #### ما أفضل منفذ للشحن من إيران إلى بغداد؟
@@ -906,7 +911,7 @@
 
 ### القيود الموسمية على المنتجات الزراعية الطازجة
 
-في 16 كانون الأول 2026 أعلنت وزارة الزراعة العراقية أن الاستيراد مفتوح للطماطم والبطاطا والبصل والشجر (الكوسا) والرقي والبطيخ والخيار والباذنجان. وقد يتغيّر ذلك مع الموسم. لحماية المزارعين المحليين، قد تقيّد الجهات الزراعية العراقية استيراد بعض الفواكه والخضار الطازجة أو تمنعه مؤقتاً في مواسم معينة، عادةً أثناء وجود المنتج المحلي في السوق، ثم ترفع القيد لاحقاً. وقد تتغير المنتجات المشمولة والفترات من سنة إلى أخرى، كما قد تختلف القرارات في إقليم كردستان عن قرارات الحكومة الاتحادية. والشاحنة المحمّلة ببضاعة سريعة التلف التي تصل إلى الحدود بعد سريان القيد قد تُحتجز أو تُعاد. تحقّق من القرار النافذ قبل الشراء أو التحميل. أرسل لنا اسم المنتج ومنفذ الدخول وموعد الشحن المخطط له، وسنتحقق من القرار النافذ لذلك المنتج والمنفذ، ثم نعيد التحقق قبيل موعد الشحن.
+في 16 كانون الأول 2026 أعلنت وزارة الزراعة العراقية أن الاستيراد مفتوح للطماطم والبطاطا والبصل والشجر (الكوسا) والرقي والبطيخ والخيار والباذنجان. والطماطم المستوردة معفاة من جميع الرسوم حتى منتصف كانون الثاني 2027. وقد يتغيّر ذلك مع الموسم. لحماية المزارعين المحليين، قد تقيّد الجهات الزراعية العراقية استيراد بعض الفواكه والخضار الطازجة أو تمنعه مؤقتاً في مواسم معينة، عادةً أثناء وجود المنتج المحلي في السوق، ثم ترفع القيد لاحقاً. وقد تتغير المنتجات المشمولة والفترات من سنة إلى أخرى، كما قد تختلف القرارات في إقليم كردستان عن قرارات الحكومة الاتحادية. والشاحنة المحمّلة ببضاعة سريعة التلف التي تصل إلى الحدود بعد سريان القيد قد تُحتجز أو تُعاد. تحقّق من القرار النافذ قبل الشراء أو التحميل. أرسل لنا اسم المنتج ومنفذ الدخول وموعد الشحن المخطط له، وسنتحقق من القرار النافذ لذلك المنتج والمنفذ، ثم نعيد التحقق قبيل موعد الشحن.
 
 ### نصائح عملية قبل التحميل
 
@@ -940,7 +945,7 @@
 
 ## التعرفة الكمركية في العراق: 5% موحّدة منذ 1 كانون الأول 2026 (https://iqbait.com/iraq-customs-tariff/)
 
-يطبّق العراق منذ 1 كانون الأول 2026 رسماً كمركياً موحّداً بنسبة 5% على معظم البضائع المستوردة، ومنها القادمة من إيران، بموجب قرار مجلس الوزراء رقم 677 لسنة 2026. تُستثنى المواد الأولية للصناعة المحلية وبعض الدواجن والمواشي والأدوية، وتبقى رسوم حماية المنتج المحلي سارية على بعض السلع. ومنذ 15 تشرين الثاني 2026 يجب تصديق شهادة المنشأ والفاتورة التجارية إلكترونياً عبر منصة «أور» قبل قبول البيان الكمركي.
+يطبّق العراق منذ 1 كانون الأول 2026 رسماً كمركياً موحّداً بنسبة 5% على معظم البضائع المستوردة، ومنها القادمة من إيران، بموجب قرار مجلس الوزراء رقم 677 لسنة 2026. تُستثنى المواد الأولية للصناعة المحلية، وقد يُضاف رسم لحماية المنتج المحلي على بعض السلع. وانتهى في 31 كانون الأول 2026 إعفاء البيض والدجاج والحيوانات الحية والأدوية، ولم نجد حتى 1 كانون الثاني 2027 قراراً منشوراً برسومها الجديدة. ويجب تصديق شهادة المنشأ والفاتورة التجارية إلكترونياً عبر منصة «أور» قبل قبول البيان الكمركي.
 
 ### كيف تُحسب الرسوم؟
 
@@ -960,17 +965,21 @@
 ### ما المستثنى من نسبة 5%؟
 
 - المواد الأولية وخطوط الإنتاج ومستلزماته للصناعة المحلية، المشمولة بقرار مجلس الوزراء رقم 433 لسنة 2026. رسم المواد الأولية 1% ولم يتغيّر.
-- بيض المائدة والدجاج: معفاة من الرسوم حتى 31 كانون الأول 2026. وذكر مدير عام الكمارك اللحوم أيضاً، فاسألنا قبل استيراد اللحوم الحمراء.
-- الحيوانات الحية من الأبقار والعجول والأغنام، والأدوية المستوردة المشمولة بالقرار رقم 605 لسنة 2026: تسري أحكامها الخاصة حتى 31 كانون الأول 2026.
+- المكائن وخطوط الإنتاج المستعملة للمشاريع الصناعية: وافق المجلس التنسيقي الصناعي في 20 كانون الأول 2026 على استيرادها معفاة من الرسوم والضرائب، بشرط أن تكون مؤهّلة بشهادة وألا يتجاوز عمرها ثماني سنوات.
+- الطماطم المستوردة: معفاة من جميع الرسوم حتى منتصف كانون الثاني 2027، بموافقة رئيس الوزراء المعلنة في 26 كانون الأول 2026.
+- البيض والدجاج والحيوانات الحية للحم والأدوية: كانت معفاة من الرسوم الكمركية بقرار مجلس الوزراء رقم 576 لسنة 2026، وانتهت مدة الإعفاء في 31 كانون الأول 2026.
 
-قال مدير عام الكمارك إن قراراً جديداً سيصدر بعد 31 كانون الأول 2026 لتعديل رسوم البيض والدواجن واللحوم. اسألنا عن آخر قرار قبل الشحن.
+حتى 1 كانون الثاني 2027 لم نجد قراراً منشوراً بتمديد هذا الإعفاء أو بتحديد رسوم جديدة. وكان مدير عام الكمارك قد قال إن قراراً سيصدر بعد انتهائه. اسألنا عن الرسم المطبَّق في المنفذ قبل شحن هذه المواد.
 
 ### ما الذي تغيّر في 2026؟
 
 - **1 كانون الثاني 2026:** صارت الرسوم تُحسب بحسب تصنيف كل مادة وقيمتها بدلاً من مبلغ مقطوع للحاوية (القرار 957 لسنة 2025).
 - **7 تشرين الأول 2026:** أوقفت وزارة المالية العمل بالقرار 413 الذي كان يقضي باستيفاء الرسوم قبل التحويل المالي، وعُدّل سعر صرف الدولار إلى 1500 دينار (القرار 544). وصار السعر الرسمي للبنك المركزي 1510 دنانير للمصارف و1520 ديناراً للمواطنين.
+- **20 تشرين الأول 2026:** بدأ تصفير الرسوم على البيض والدجاج والحيوانات الحية والأدوية حتى 31 كانون الأول 2026 (القرار 576).
 - **15 تشرين الثاني 2026:** صار التصديق الإلكتروني لشهادة المنشأ والفاتورة التجارية عبر منصة «أور» إلزامياً، ويُتحقق منه داخل الأسيكودا.
 - **1 كانون الأول 2026:** بدأت التعرفة الموحّدة 5%، وخُفّضت إليها نسب التعرفة الأعلى منها، عدا الاستثناءات ورسوم الحماية المذكورة أعلاه (القرار 677).
+- **26 كانون الأول 2026:** أُعفيت الطماطم المستوردة من جميع الرسوم حتى منتصف كانون الثاني 2027.
+- **31 كانون الأول 2026:** انتهى إعفاء البيض والدجاج والحيوانات الحية والأدوية من الرسوم.
 
 ### كيف تجهّز شحنتك القادمة من إيران؟
 
@@ -982,7 +991,7 @@
 
 #### كم نسبة الرسوم الكمركية في العراق الآن؟
 
-5% موحّدة على معظم البضائع المستوردة منذ 1 كانون الأول 2026، بموجب قرار مجلس الوزراء رقم 677 لسنة 2026. تُستثنى المواد الأولية للصناعة المحلية وبعض الدواجن والمواشي والأدوية، وتبقى رسوم الحماية سارية على بعض السلع.
+5% موحّدة على معظم البضائع المستوردة منذ 1 كانون الأول 2026، بموجب قرار مجلس الوزراء رقم 677 لسنة 2026. رسم المواد الأولية للصناعة المحلية 1%، وقد يُضاف رسم لحماية المنتج المحلي على بعض السلع. أما إعفاء البيض والدجاج والحيوانات الحية والأدوية فانتهى في 31 كانون الأول 2026.
 
 #### هل تشمل نسبة 5% البضائع الإيرانية؟
 
@@ -990,7 +999,11 @@
 
 #### هل تنطبق نسبة 5% على الفواكه والخضار الإيرانية؟
 
-ليس دائماً. قد يشملها رسم حماية إضافي، وقد يُمنع استيرادها في موسم الإنتاج المحلي. وفي 16 كانون الأول 2026 أعلنت وزارة الزراعة أن استيراد ثمانية محاصيل خضر مفتوح، منها الطماطم والبطاطا والبصل والخيار. اسألنا عن المنتج قبل التحميل.
+ليس دائماً. قد يشملها رسم حماية إضافي، وقد يُمنع استيرادها في موسم الإنتاج المحلي. والطماطم المستوردة معفاة من جميع الرسوم حتى منتصف كانون الثاني 2027. وفي 16 كانون الأول 2026 أعلنت وزارة الزراعة أن استيراد ثمانية محاصيل خضر مفتوح، منها الطماطم والبطاطا والبصل والخيار. اسألنا عن المنتج قبل التحميل.
+
+#### هل ما زال البيض والدجاج معفيين من الرسوم الكمركية؟
+
+انتهت مدة إعفاء البيض والدجاج والحيوانات الحية والأدوية في 31 كانون الأول 2026. وحتى 1 كانون الثاني 2027 لم نجد قراراً منشوراً بتمديد الإعفاء أو برسوم جديدة. اسألنا عن الرسم المطبَّق في المنفذ قبل الشحن.
 
 #### هل تشمل نسبة 5% السيارات والهواتف؟
 
@@ -998,7 +1011,7 @@
 
 #### هل ما زال دفع الرسوم مطلوباً قبل تحويل ثمن البضاعة؟
 
-لا. أعلنت وزارة المالية في 7 تشرين الأول 2026 إيقاف العمل بالقرار 413 لسنة 2026 الذي كان يقضي باستيفاء الرسوم مسبقاً. لكن شرط تقديم بيان كمركي مسبق للتحويل عبر المصارف كان ما زال قائماً في أواخر تشرين الثاني، بحسب ما نقلته شبكة 964 عن خبير اقتصادي. اسأل مصرفك عن المطلوب قبل التحويل.
+لا. أعلنت وزارة المالية في 7 تشرين الأول 2026 إيقاف العمل بالقرار 413 لسنة 2026 الذي كان يقضي باستيفاء الرسوم مسبقاً. لكن الكمارك ما زالت تعتمد البيان المسبق وتطابقه مع البيان النهائي والفواتير، حتى في الاستيراد من دون تحويل مالي، بحسب مديرها العام في 27 كانون الأول 2026. اسألنا عمّا يلزم شحنتك قبل تحويل ثمنها.
 
 #### ماذا يحدث إذا لم تُصدَّق شهادة المنشأ عبر «أور»؟
 
@@ -1006,7 +1019,7 @@
 
 #### هل تُطبَّق التعرفة نفسها في منافذ إقليم كردستان؟
 
-قضت المحكمة الاتحادية العليا في 25 تشرين الثاني 2026 بأن للسلطات الاتحادية تحديد تعرفة واحدة للبلد كله، ومنه الإقليم. لكن التطبيق قد يختلف من منفذ إلى آخر، فاسألنا قبل الإرسال عبر حاج عمران أو باشماخ أو برويزخان.
+قضت المحكمة الاتحادية العليا في 25 تشرين الثاني 2026 بأن للسلطات الاتحادية تحديد تعرفة واحدة للبلد كله، ومنه الإقليم. وقال مدير عام الكمارك في 27 كانون الأول إن مجلس وزراء الإقليم قرر توحيد التعرفة أسوةً بالحكومة الاتحادية. لكن التطبيق قد يختلف من منفذ إلى آخر، فاسألنا قبل الإرسال عبر حاج عمران أو باشماخ أو برويزخان.
 
 #### هل 5% هي كل ما سأدفعه؟
 
@@ -1026,8 +1039,11 @@
 - [964: إيقاف الاستيفاء المسبق وسعر 1500 دينار](https://964media.com/723434/)
 - [قانون الكمارك رقم 23 لسنة 1984 وتعديلاته](https://faolex.fao.org/docs/pdf/irq198713.pdf)
 - [مركز البيان: الأسيكودا وإلغاء الرسم المقطوع للحاويات (القرار 957)](https://www.bayancenter.org/2026/02/15230/)
-- [964: التعرفة الجديدة وشرط البيان المسبق (28 تشرين الثاني 2026)](https://964media.com/741118/)
 - [964: سعر البنك المركزي 1510 و1520 ديناراً](https://964media.com/735108/)
+- [964: تصفير رسوم البيض والدجاج والأدوية حتى 31 كانون الأول 2026 (القرار 576)](https://964media.com/727497/)
+- [964: إعفاء الطماطم المستوردة من جميع الرسوم (26 كانون الأول 2026)](https://964media.com/750439/)
+- [964: مدير عام الكمارك عن المنافذ والبيان المسبق (27 كانون الأول 2026)](https://964media.com/750724/)
+- [Iraq Business News: استيراد المكائن للمشاريع الصناعية، كانون الأول 2026 (بالإنجليزية)](https://www.iraq-businessnews.com/2026/12/23/iraq-approves-machinery-import-reforms-cuts-electricity-tariffs/)
 
 ## قاموس مصطلحات التخليص الكمركي بأربع لغات (https://iqbait.com/customs-glossary/)
 
@@ -1587,8 +1603,8 @@ A licence is tied to the crossing, origin and quantity stated in it. If one of t
 
 The Ministry of Agriculture follows a calendar that protects local produce. It opens and closes imports according to supply in Iraqi markets.
 
-- **Open (announced 16 December 2026):** Tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines.
-- **Completely banned (announced 16 September 2026):** 33 items, including sheep, calves for breeding, all minced meat, carcass parts such as heads and limbs, processed fats, animal protein and horses. Live cattle, calves and sheep have special provisions in Decision 605 of 2026, so ask us about their current status.
+- **Open (announced 16 December 2026):** Tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines. Imports were still open on 27 December. Tomatoes are free of all duties until mid-January 2027.
+- **Completely banned (announced 16 September 2026):** 33 items, including sheep, calves for breeding, all minced meat, carcass parts such as heads and limbs, processed fats, animal protein and horses. Live animals for meat had a duty exemption that ended on 31 December 2026, so ask us about their current status.
 - **Varies by season:** 15 crops, including tomatoes, cucumbers, potatoes, onions and aubergines. The decision can change within days.
 
 Ask us about the latest decision before you buy perishable goods. A truck that arrives after a ban may be turned back or seized.
@@ -1597,6 +1613,7 @@ Ask us about the latest decision before you buy perishable goods. A truck that a
 
 Banned goods declared under their true name are normally sent back, except “designated” banned goods, which are seized unless a permit is issued. Hiding goods or changing their description counts as smuggling. Goods that depend on a licence or certificate cannot be cleared before it is presented (Article 27 of the Customs Law), and they may be seized and referred to court. Cases announced in December 2026 include:
 
+- More than 26 tonnes of processed animal fat hidden behind plastic goods, seized on 31 December.
 - A truck of used motorcycles, banned from import, seized on 3 December.
 - A container of medical infant milk without a Ministry of Health licence, referred to court on 2 December.
 - 52 tonnes of chicken sent back on 15 December for not meeting Iraqi standards.
@@ -1607,7 +1624,7 @@ A licence is required for restricted products such as medicines, chemicals, ceme
 
 #### Can tomatoes and potatoes be imported from Iran now?
 
-On 16 December 2026 the Ministry of Agriculture announced that imports of both are open, along with onions, courgettes, watermelon, melon, cucumbers and aubergines. The decision is seasonal and can change, so check before loading.
+On 16 December 2026 the Ministry of Agriculture announced that imports of both are open, along with onions, courgettes, watermelon, melon, cucumbers and aubergines. Imported tomatoes are free of all duties until mid-January 2027. The decision is seasonal and can change, so check before loading.
 
 #### How much is an import licence?
 
@@ -1636,6 +1653,8 @@ USD 10,000 or the equivalent without a declaration. From there up to USD 20,000 
 - [964: 52 tonnes of chicken sent back (Arabic)](https://964media.com/746604/)
 - [964: rules on carrying cash across borders (Arabic)](https://964media.com/743679/)
 - [Customs Law No. 23 of 1984 with amendments (Arabic)](https://faolex.fao.org/docs/pdf/irq198713.pdf)
+- [964: imported tomatoes exempted from all duties, 26 December 2026 (Arabic)](https://964media.com/750439/)
+- [964: 26 tonnes of animal fat seized, 31 December 2026 (Arabic)](https://964media.com/751849/)
 
 ## The customs declaration in Iraq: inspection, fines and objections (https://iqbait.com/en/iraq-customs-declaration-fines/)
 
@@ -1647,6 +1666,7 @@ It is a detailed statement of the type, origin, quantity, weight and value of th
 
 - A declaration is required even for duty-free goods (Article 54).
 - The tariff in force on the day the declaration is registered applies (Article 14).
+- Customs also uses a prior declaration and matches it with the final declaration and the invoices, even for imports without a money transfer, according to its Director General on 27 December 2026.
 - Several closed packages may not be declared as one package (Article 57).
 - You may look at your goods and take a sample before submitting the declaration, with customs approval and supervision (Article 60).
 
@@ -1733,6 +1753,7 @@ Five years, according to Article 187 of the Customs Law.
 - [964: ASYCUDA back in service (Arabic)](https://964media.com/739338/)
 - [964: a production line declared as “steel bridges” (Arabic)](https://964media.com/750087/)
 - [964: customs enforcement report to 10 December 2026 (Arabic)](https://964media.com/745578/)
+- [964: the Director General of Customs on the crossings and the prior declaration, 27 December 2026 (Arabic)](https://964media.com/750724/)
 
 ## Border crossings between Iraq and Iran (https://iqbait.com/en/border-crossings/)
 
@@ -1740,9 +1761,9 @@ We work at seven of the main land crossings between Iraq and Iran, from Basra in
 
 ### Latest news from the crossings with Iran
 
+- **27 December 2026: all crossings with Iran:** The Director General of Customs said all eight crossings with Iran are working: five federal ones and three in the Kurdistan Region. Al-Sheeb and Mandali resumed work after temporary stops, and inspection at these crossings is stricter. (https://964media.com/750724/)
 - **21 December 2026: Zurbatiyah:** The head of the Border Ports Authority visited Zurbatiyah and ordered closer control of customs procedures. The meeting at the crossing discussed unifying procedures and completing transactions faster. (https://964media.com/748924/)
 - **9 December 2026: Mandali:** The Mandali crossing in Diyala, opposite Sumar in Iran, reopened after being closed for about a month. It is close to Baghdad. It is not one of the seven crossings above, so ask us about it if your destination is Diyala. (https://964media.com/744862/)
-- **10 November 2026: Al-Sheeb:** The Al-Sheeb crossing in Maysan, opposite Chazabeh, reopened to travellers and goods after a temporary closure. Check its status before the truck leaves. (https://964media.com/734801/)
 - **24 September 2026: Mehran and Zurbatiyah:** The customs director of Ilam province said Iran exported 1,046,579 tonnes worth USD 453 million through Mehran in six months. Farm produce, tiles, ceramics and glass were among the main goods. (https://shafaq.com/en/Economy/Iran-exports-453-million-via-Iraq-border-crossing)
 
 #### What is the best border crossing for shipping from Iran to Baghdad?
@@ -2128,7 +2149,7 @@ Depending on the product, permits may come from the health, agriculture or anoth
 
 ### Seasonal restrictions on fresh agricultural products
 
-On 16 December 2026 Iraq's Ministry of Agriculture announced that imports are open for tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines. This can change with the season. To protect local farmers, Iraq's agriculture authorities may restrict or temporarily ban imports of some fresh fruit and vegetables in certain seasons, usually while local produce is on the market, and lift the restriction later. The products affected and the periods can change from year to year, and decisions in the Kurdistan Region can differ from those in federal Iraq. A truck of perishables that reaches the border after a restriction takes effect may be held or turned back. Check the current decision before you buy or load. Send us the product, the entry crossing and the planned shipping date, and we will check the current decision for that product and crossing, and check again close to the shipping date.
+On 16 December 2026 Iraq's Ministry of Agriculture announced that imports are open for tomatoes, potatoes, onions, courgettes, watermelon, melon, cucumbers and aubergines. Imported tomatoes are free of all duties until mid-January 2027. This can change with the season. To protect local farmers, Iraq's agriculture authorities may restrict or temporarily ban imports of some fresh fruit and vegetables in certain seasons, usually while local produce is on the market, and lift the restriction later. The products affected and the periods can change from year to year, and decisions in the Kurdistan Region can differ from those in federal Iraq. A truck of perishables that reaches the border after a restriction takes effect may be held or turned back. Check the current decision before you buy or load. Send us the product, the entry crossing and the planned shipping date, and we will check the current decision for that product and crossing, and check again close to the shipping date.
 
 ### Practical tips before you load
 
@@ -2162,7 +2183,7 @@ Often yes, if the product is permitted in Iraq: some medical, pharmaceutical and
 
 ## Iraq's customs tariff: a flat 5% since 1 December 2026 (https://iqbait.com/en/iraq-customs-tariff/)
 
-Since 1 December 2026 Iraq has applied a flat 5% customs duty on most imported goods, including goods from Iran, under Cabinet Decision No. 677 of 2026. Raw materials for local industry, some poultry and livestock and certain medicines are excepted, and duties that protect local products still apply to some goods. Since 15 November 2026 the certificate of origin and commercial invoice have also had to be certified electronically through the Ur platform before a customs declaration is accepted.
+Since 1 December 2026 Iraq has applied a flat 5% customs duty on most imported goods, including goods from Iran, under Cabinet Decision No. 677 of 2026. Raw materials for local industry are excepted, and a duty that protects local products may be added on some goods. The exemption for eggs, chicken, live animals and medicines ended on 31 December 2026, and as of 1 January 2027 we found no published decision on their new duties. The certificate of origin and commercial invoice must be certified electronically through the Ur platform before a customs declaration is accepted.
 
 ### How is the duty calculated?
 
@@ -2182,17 +2203,21 @@ The General Authority of Customs confirmed that decisions issued under the Iraqi
 ### What is excepted from the 5% rate?
 
 - Raw materials, production lines and production inputs for local industry, covered by Cabinet Decision No. 433 of 2026. The duty on raw materials is 1% and did not change.
-- Table eggs and chicken: duty-free until 31 December 2026. The Director General of Customs also named meat, so ask us before importing red meat.
-- Live cattle, calves and sheep, and imported medicines covered by Decision No. 605 of 2026: their special provisions apply until 31 December 2026.
+- Used machinery and production lines for industrial projects: on 20 December 2026 the Industrial Coordination Council approved importing them free of duties and taxes, provided they are refurbished with a certificate and no more than eight years old.
+- Imported tomatoes: free of all duties until mid-January 2027, with the Prime Minister’s approval announced on 26 December 2026.
+- Eggs, chicken, live animals for meat and medicines: they were exempt from customs duties under Cabinet Decision No. 576 of 2026, and the exemption ended on 31 December 2026.
 
-The Director General of Customs said a new decision will be issued after 31 December 2026 to adjust the duties on eggs, poultry and meat. Ask us about the latest decision before shipping.
+As of 1 January 2027 we found no published decision that extends this exemption or sets new duties. The Director General of Customs had said a decision would follow once it ended. Ask us which duty the crossing applies before you ship these goods.
 
 ### What changed in 2026?
 
 - **1 January 2026:** Duties are calculated by the classification and value of each item instead of a lump sum per container (Decision 957 of 2025).
 - **7 October 2026:** The Ministry of Finance suspended Decision 413, which required duties to be collected before the money transfer, and the dollar rate was changed to 1,500 dinars (Decision 544). The official Central Bank rate became 1,510 dinars for banks and 1,520 for the public.
+- **20 October 2026:** Zero duty begins on eggs, chicken, live animals and medicines, until 31 December 2026 (Decision 576).
 - **15 November 2026:** Electronic certification of the certificate of origin and commercial invoice through the Ur platform becomes mandatory and is checked inside ASYCUDA.
 - **1 December 2026:** The flat 5% tariff starts, and higher tariff rates are lowered to it, apart from the exceptions and protection duties described above (Decision 677).
+- **26 December 2026:** Imported tomatoes are exempted from all duties until mid-January 2027.
+- **31 December 2026:** The duty exemption for eggs, chicken, live animals and medicines ends.
 
 ### How to prepare a shipment from Iran
 
@@ -2204,7 +2229,7 @@ The Director General of Customs said a new decision will be issued after 31 Dece
 
 #### What is the customs duty rate in Iraq now?
 
-A flat 5% on most imported goods since 1 December 2026, under Cabinet Decision No. 677 of 2026. Raw materials for local industry, some poultry and livestock and certain medicines are excepted, and protection duties still apply to some goods.
+A flat 5% on most imported goods since 1 December 2026, under Cabinet Decision No. 677 of 2026. Raw materials for local industry pay 1%, and a duty that protects local products may be added on some goods. The exemption for eggs, chicken, live animals and medicines ended on 31 December 2026.
 
 #### Does the 5% rate apply to goods from Iran?
 
@@ -2212,7 +2237,11 @@ Yes. It applies to imports in general, including goods arriving from Iran throug
 
 #### Does the 5% rate apply to Iranian fruit and vegetables?
 
-Not always. An additional protection duty may apply, and imports may be banned during the local production season. On 16 December 2026 the Ministry of Agriculture announced that imports of eight vegetable crops are open, including tomatoes, potatoes, onions and cucumbers. Ask us about the product before loading.
+Not always. An additional protection duty may apply, and imports may be banned during the local production season. Imported tomatoes are free of all duties until mid-January 2027. On 16 December 2026 the Ministry of Agriculture announced that imports of eight vegetable crops are open, including tomatoes, potatoes, onions and cucumbers. Ask us about the product before loading.
+
+#### Are eggs and chicken still exempt from customs duty?
+
+The exemption for eggs, chicken, live animals and medicines ended on 31 December 2026. As of 1 January 2027 we found no published decision that extends it or sets new duties. Ask us which duty the crossing applies before shipping.
 
 #### Does the 5% rate cover cars and phones?
 
@@ -2220,7 +2249,7 @@ Customs announced on 1 December 2026 that cars are covered by the 5% rate. As fo
 
 #### Do I still have to pay duties before transferring the money to the supplier?
 
-No. On 7 October 2026 the Ministry of Finance announced that Decision No. 413 of 2026, which required duties to be collected in advance, was suspended. However, a prior customs declaration was still required for bank transfers in late November, according to an economist quoted by 964. Ask your bank what it needs before the transfer.
+No. On 7 October 2026 the Ministry of Finance announced that Decision No. 413 of 2026, which required duties to be collected in advance, was suspended. However, customs still uses a prior declaration and matches it with the final declaration and the invoices, even for imports without a money transfer, according to its Director General on 27 December 2026. Ask us what your shipment needs before you transfer the money.
 
 #### What happens if the certificate of origin is not certified through Ur?
 
@@ -2228,7 +2257,7 @@ The customs authority announced that from 15 November 2026 it would accept no de
 
 #### Does the same tariff apply at the Kurdistan Region crossings?
 
-The Federal Supreme Court ruled on 25 November 2026 that the federal authorities may set one tariff for the whole country, including the Region. Application may still differ between crossings, so ask us before shipping through Haj Omran, Bashmakh or Parwezkhan.
+The Federal Supreme Court ruled on 25 November 2026 that the federal authorities may set one tariff for the whole country, including the Region. On 27 December the Director General of Customs said the Region’s cabinet had decided to unify the tariff in line with the federal government. Application may still differ between crossings, so ask us before shipping through Haj Omran, Bashmakh or Parwezkhan.
 
 #### Is 5% everything I will pay?
 
@@ -2248,8 +2277,11 @@ Send the invoice, or a photo and description of the goods, on WhatsApp to +964 7
 - [964: advance collection stopped and the 1,500 dinar rate (Arabic)](https://964media.com/723434/)
 - [Customs Law No. 23 of 1984 with amendments (Arabic)](https://faolex.fao.org/docs/pdf/irq198713.pdf)
 - [Al-Bayan Center: ASYCUDA and the end of lump-sum duties on containers, Decision 957 (Arabic)](https://www.bayancenter.org/2026/02/15230/)
-- [964: the new tariff and the prior declaration, 28 November 2026 (Arabic)](https://964media.com/741118/)
 - [964: Central Bank rates of 1,510 and 1,520 dinars (Arabic)](https://964media.com/735108/)
+- [964: zero duty on eggs, chicken and medicines until 31 December 2026, Decision 576 (Arabic)](https://964media.com/727497/)
+- [964: imported tomatoes exempted from all duties, 26 December 2026 (Arabic)](https://964media.com/750439/)
+- [964: the Director General of Customs on the crossings and the prior declaration, 27 December 2026 (Arabic)](https://964media.com/750724/)
+- [Iraq Business News: machinery import reforms, December 2026](https://www.iraq-businessnews.com/2026/12/23/iraq-approves-machinery-import-reforms-cuts-electricity-tariffs/)
 
 ## Customs clearance glossary in four languages (https://iqbait.com/en/customs-glossary/)
 
@@ -2809,8 +2841,8 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 为保护本国生产，农业部实行农业日历制度，根据伊拉克市场的供应情况开放或禁止进口。
 
-- **开放（2026 年 12 月 16 日公布）:** 番茄、土豆、洋葱、西葫芦、西瓜、甜瓜、黄瓜和茄子。
-- **完全禁止（2026 年 9 月 16 日公布）:** 33 种商品，包括绵羊、饲养用犊牛、各类绞肉、屠宰牲畜的头和四肢等部位、加工动物油脂、动物蛋白和马匹。2026 年第 605 号决定对活牛、犊牛和绵羊有特别规定，请向我们询问目前的情况。
+- **开放（2026 年 12 月 16 日公布）:** 番茄、土豆、洋葱、西葫芦、西瓜、甜瓜、黄瓜和茄子。截至 12 月 27 日仍开放进口。番茄免征所有关税和费用，至 2027 年 1 月中旬。
+- **完全禁止（2026 年 9 月 16 日公布）:** 33 种商品，包括绵羊、饲养用犊牛、各类绞肉、屠宰牲畜的头和四肢等部位、加工动物油脂、动物蛋白和马匹。肉用活畜的关税免除已于 2026 年 12 月 31 日结束，请向我们询问目前的情况。
 - **随季节变化:** 15 种农作物，包括番茄、黄瓜、土豆、洋葱和茄子。决定可能在几天内改变。
 
 采购易腐货物之前，请先向我们询问最新决定。禁令生效后才抵达的卡车可能被退回或查扣。
@@ -2819,6 +2851,7 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 如实申报品名的禁止进口商品，一般会被退运；但“特定违禁品”会被扣押，除非取得进口批准。藏匿货物或伪报品名按走私处理。需要许可证或证书的货物，提交相应文件之前不能办结清关（《海关法》第 27 条），还可能被查扣并移送司法机关。2026 年 12 月公布的案例包括：
 
+- 12 月 31 日：查扣藏在塑料制品后面的 26 吨多加工动物油脂。
 - 12 月 3 日：查扣一车禁止进口的二手摩托车。
 - 12 月 2 日：一个装有医用婴儿奶粉的集装箱因没有卫生部许可证被移送司法机关。
 - 12 月 15 日：52 吨鸡肉因不符合伊拉克标准被退运。
@@ -2829,7 +2862,7 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 #### 现在可以从伊朗向伊拉克出口番茄和土豆吗？
 
-2026 年 12 月 16 日，伊拉克农业部宣布这两种商品开放进口，同时开放的还有洋葱、西葫芦、西瓜、甜瓜、黄瓜和茄子。该决定是季节性的，可能改变，装车前请先确认。
+2026 年 12 月 16 日，伊拉克农业部宣布这两种商品开放进口，同时开放的还有洋葱、西葫芦、西瓜、甜瓜、黄瓜和茄子。进口番茄免征所有关税和费用，至 2027 年 1 月中旬。该决定是季节性的，可能改变，装车前请先确认。
 
 #### 进口许可证费用是多少？
 
@@ -2858,6 +2891,8 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 - [964media：52 吨鸡肉被退运（阿拉伯语）](https://964media.com/746604/)
 - [964media：携带现金通过口岸的规定（阿拉伯语）](https://964media.com/743679/)
 - [1984 年第 23 号《海关法》及其修正案（阿拉伯语）](https://faolex.fao.org/docs/pdf/irq198713.pdf)
+- [964media：进口番茄免征所有关税和费用，2026 年 12 月 26 日（阿拉伯语）](https://964media.com/750439/)
+- [964media：查扣 26 吨动物油脂，2026 年 12 月 31 日（阿拉伯语）](https://964media.com/751849/)
 
 ## 伊拉克报关单：查验、罚款与异议 (https://iqbait.com/zh/iraq-customs-declaration-fines/)
 
@@ -2869,6 +2904,7 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 - 免税货物也必须提交报关单（第 54 条）。
 - 适用报关单登记当日有效的税则（第 14 条）。
+- 海关还使用预申报，并将其与正式报关单和发票核对，没有汇款的进口也不例外（海关总局局长，2026 年 12 月 27 日）。
 - 不得把多个封闭包件申报为一个包件（第 57 条）。
 - 提交报关单之前，经海关批准并在其监督下，您可以查看货物并取样（第 60 条）。
 
@@ -2955,6 +2991,7 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 - [964media：ASYCUDA 恢复运行（阿拉伯语）](https://964media.com/739338/)
 - [964media：生产线被申报为“钢桥”（阿拉伯语）](https://964media.com/750087/)
 - [964media：海关监管情况通报，截至 2026 年 12 月 10 日（阿拉伯语）](https://964media.com/745578/)
+- [964media：海关总局局长谈口岸与预申报，2026 年 12 月 27 日（阿拉伯语）](https://964media.com/750724/)
 
 ## 伊拉克与伊朗之间的边境口岸 (https://iqbait.com/zh/border-crossings/)
 
@@ -2962,9 +2999,9 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 ### 伊拉克—伊朗口岸最新动态
 
+- **2026 年 12 月 27 日：与伊朗的全部口岸:** 海关总局局长表示，与伊朗之间的八个口岸全部在运行：五个由联邦政府管理，三个在库尔德斯坦地区。谢卜和曼达利口岸在临时停运后已恢复，这些口岸的查验更为严格。 (https://964media.com/750724/)
 - **2026 年 12 月 21 日：扎尔巴蒂亚:** 边境口岸管理局局长视察扎尔巴蒂亚口岸，要求加强对海关手续的监管。口岸会议讨论了统一办事程序和加快办理速度。 (https://964media.com/748924/)
 - **2026 年 12 月 9 日：曼达利:** 迪亚拉省的曼达利口岸（对面为伊朗苏马尔）在关闭约一个月后重新开放。该口岸距巴格达较近，不在上述七个口岸之列；如果目的地是迪亚拉，请向我们咨询。 (https://964media.com/744862/)
-- **2026 年 11 月 10 日：谢卜:** 米桑省的谢卜口岸（对面为恰扎贝）在临时关闭后重新向旅客和货物开放。卡车出发前请先确认口岸情况。 (https://964media.com/734801/)
 - **2026 年 9 月 24 日：梅赫兰—扎尔巴蒂亚:** 伊朗伊拉姆省海关负责人表示，六个月内经梅赫兰口岸出口 1,046,579 吨货物，价值 4.53 亿美元，主要有农产品、瓷砖、陶瓷和玻璃。 (https://shafaq.com/en/Economy/Iran-exports-453-million-via-Iraq-border-crossing)
 
 #### 从伊朗运货到巴格达，走哪个口岸最合适？
@@ -3350,7 +3387,7 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 ### 新鲜农产品的季节性进口限制
 
-2026 年 12 月 16 日，伊拉克农业部宣布番茄、土豆、洋葱、西葫芦、西瓜、甜瓜、黄瓜和茄子开放进口。这一情况可能随季节变化。为保护本地农户，伊拉克农业主管部门可能在某些季节限制或暂时禁止部分新鲜水果和蔬菜的进口，通常是在本地农产品上市期间，之后再解除限制。受影响的产品和时间段每年都可能不同，库尔德斯坦地区的决定也可能与伊拉克联邦政府管辖地区不同。限制生效后才抵达边境的易腐货物卡车可能被扣留或退回。请在采购或装货前核实现行决定。把产品、入境口岸和计划发货日期发给我们，我们会核实该产品和口岸的现行决定，并在临近发货日期时再次确认。
+2026 年 12 月 16 日，伊拉克农业部宣布番茄、土豆、洋葱、西葫芦、西瓜、甜瓜、黄瓜和茄子开放进口。进口番茄免征所有关税和费用，至 2027 年 1 月中旬。这一情况可能随季节变化。为保护本地农户，伊拉克农业主管部门可能在某些季节限制或暂时禁止部分新鲜水果和蔬菜的进口，通常是在本地农产品上市期间，之后再解除限制。受影响的产品和时间段每年都可能不同，库尔德斯坦地区的决定也可能与伊拉克联邦政府管辖地区不同。限制生效后才抵达边境的易腐货物卡车可能被扣留或退回。请在采购或装货前核实现行决定。把产品、入境口岸和计划发货日期发给我们，我们会核实该产品和口岸的现行决定，并在临近发货日期时再次确认。
 
 ### 装货前的实用建议
 
@@ -3384,7 +3421,7 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 ## 伊拉克关税：自 2026 年 12 月 1 日起统一为 5% (https://iqbait.com/zh/iraq-customs-tariff/)
 
-根据 2026 年第 677 号内阁决定，伊拉克自 2026 年 12 月 1 日起对大多数进口货物（包括来自伊朗的货物）统一征收 5% 关税。本地工业所需原材料、部分禽类产品、活牛、活绵羊和某些药品属于例外，部分商品仍需缴纳保护性关税。自 2026 年 11 月 15 日起，原产地证书和商业发票还必须先通过“Ur”平台进行电子认证，海关才会受理报关单。
+根据 2026 年第 677 号内阁决定，伊拉克自 2026 年 12 月 1 日起对大多数进口货物（包括来自伊朗的货物）统一征收 5% 关税。本地工业所需原材料除外，部分商品可能加征保护本地产品的关税。蛋类、鸡肉、活畜和药品的免税期已于 2026 年 12 月 31 日结束；截至 2027 年 1 月 1 日，我们尚未找到规定其新税率的公开决定。原产地证和商业发票还必须先通过“Ur”平台进行电子认证，海关才会受理报关单。
 
 ### 关税如何计算？
 
@@ -3404,17 +3441,21 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 ### 哪些货物不适用 5% 税率？
 
 - 2026 年第 433 号内阁决定所涵盖的、供本地工业使用的原材料、生产线和生产投入品。原材料关税为 1%，没有变化。
-- 食用鸡蛋和鸡肉：免征关税至 2026 年 12 月 31 日。海关总局局长还提到了肉类，进口红肉之前请先向我们咨询。
-- 活牛、犊牛和绵羊，以及 2026 年第 605 号决定所涵盖的进口药品：其特别规定适用至 2026 年 12 月 31 日。
+- 工业项目用二手机械和生产线：工业协调委员会于 2026 年 12 月 20 日批准其免关税、免其他税费进口，条件是已经翻新并附有证明，且使用年限不超过八年。
+- 进口番茄：经总理批准（2026 年 12 月 26 日公布），免征所有关税和费用，至 2027 年 1 月中旬。
+- 蛋类、鸡肉、肉用活畜和药品：曾依据 2026 年第 576 号内阁决定免征关税，免税期已于 2026 年 12 月 31 日结束。
 
-海关总局局长表示，2026 年 12 月 31 日之后将发布新决定，调整蛋类、禽类和肉类的关税。发货前请向我们询问最新决定。
+截至 2027 年 1 月 1 日，我们尚未找到延长这项免税或规定新税率的公开决定。海关总局局长此前表示，免税期结束后将发布决定。发运这些货物之前，请先向我们询问口岸实际执行的税率。
 
 ### 2026 年发生了哪些变化？
 
 - **2026 年 1 月 1 日:** 关税改为按每种商品的归类和价值计算，不再按集装箱收取定额（2025 年第 957 号决定）。
 - **2026 年 10 月 7 日:** 财政部停止执行要求在汇款前预缴关税的第 413 号决定，并将美元汇率调整为 1500 第纳尔（第 544 号决定）。中央银行的官方汇率调整为：银行 1510 第纳尔，公众 1520 第纳尔。
+- **2026 年 10 月 20 日:** 蛋类、鸡肉、活畜和药品开始实行零关税，至 2026 年 12 月 31 日止（第 576 号决定）。
 - **2026 年 11 月 15 日:** 原产地证书和商业发票须通过“Ur”平台进行电子认证，并在 ASYCUDA 系统中核验。
 - **2026 年 12 月 1 日:** 5% 统一关税开始实施；除上述例外和保护性关税外，更高的税率均降至 5%（第 677 号决定）。
+- **2026 年 12 月 26 日:** 进口番茄免征所有关税和费用，至 2027 年 1 月中旬。
+- **2026 年 12 月 31 日:** 蛋类、鸡肉、活畜和药品的关税免除到期。
 
 ### 从伊朗发货前如何准备？
 
@@ -3426,7 +3467,7 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 #### 伊拉克现在的关税税率是多少？
 
-自 2026 年 12 月 1 日起，根据 2026 年第 677 号内阁决定，大多数进口货物统一为 5%。本地工业所需原材料、部分禽类产品、活牛、活绵羊和某些药品属于例外，部分商品仍需缴纳保护性关税。
+自 2026 年 12 月 1 日起，根据 2026 年第 677 号内阁决定，大多数进口货物统一为 5%。本地工业所需原材料为 1%，部分商品可能加征保护本地产品的关税。蛋类、鸡肉、活畜和药品的免税期已于 2026 年 12 月 31 日结束。
 
 #### 5% 税率适用于伊朗货物吗？
 
@@ -3434,7 +3475,11 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 #### 伊朗的水果和蔬菜也适用 5% 税率吗？
 
-不一定。可能加征保护性关税，在本地生产季节也可能禁止进口。2026 年 12 月 16 日，伊拉克农业部宣布八种蔬果开放进口，包括番茄、土豆、洋葱和黄瓜。装车前请向我们咨询具体产品。
+不一定。可能加征保护性关税，在本地生产季节也可能禁止进口。进口番茄免征所有关税和费用，至 2027 年 1 月中旬。2026 年 12 月 16 日，伊拉克农业部宣布八种蔬果开放进口，包括番茄、土豆、洋葱和黄瓜。装车前请向我们咨询具体产品。
+
+#### 蛋类和鸡肉现在还免关税吗？
+
+蛋类、鸡肉、活畜和药品的免税期已于 2026 年 12 月 31 日结束。截至 2027 年 1 月 1 日，我们尚未找到延长免税或规定新税率的公开决定。发货前请向我们询问口岸实际执行的税率。
 
 #### 5% 税率适用于汽车和手机吗？
 
@@ -3442,7 +3487,7 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 #### 向供应商汇款前还需要先缴关税吗？
 
-不需要。伊拉克财政部于 2026 年 10 月 7 日宣布停止执行要求预收关税的 2026 年第 413 号决定。但据 964media 援引一位经济学家的说法，11 月下旬，银行汇款仍须先提交预申报报关单。汇款前请向银行确认所需手续。
+不需要。伊拉克财政部于 2026 年 10 月 7 日宣布停止执行要求预收关税的 2026 年第 413 号决定。但海关总局局长于 2026 年 12 月 27 日表示，海关仍使用预申报，并将其与正式报关单和发票核对，没有汇款的进口也不例外。汇款之前，请向我们询问您的货物需要哪些手续。
 
 #### 如果原产地证书没有通过“Ur”认证会怎样？
 
@@ -3450,7 +3495,7 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 #### 库尔德斯坦地区的口岸也适用同样的关税吗？
 
-伊拉克联邦最高法院于 2026 年 11 月 25 日裁定，联邦当局有权为包括库尔德斯坦地区在内的全国制定统一关税。但各口岸的实际执行可能仍有差异，经哈吉奥姆兰、巴什马赫或帕尔维兹汗发货前请先咨询我们。
+伊拉克联邦最高法院于 2026 年 11 月 25 日裁定，联邦当局有权为包括库尔德斯坦地区在内的全国制定统一关税。海关总局局长 12 月 27 日表示，该地区内阁已决定与联邦政府一样统一关税。但各口岸的实际执行可能仍有差异，经哈吉奥姆兰、巴什马赫或帕尔维兹汗发货前请先咨询我们。
 
 #### 只需缴纳 5% 吗？
 
@@ -3470,8 +3515,11 @@ WhatsApp (preferred): +964 786 709 4651 (https://wa.me/9647867094651) · support
 - [964media：停止预收关税，采用 1500 第纳尔汇率（阿拉伯语）](https://964media.com/723434/)
 - [1984 年第 23 号《海关法》及其修正案（阿拉伯语）](https://faolex.fao.org/docs/pdf/irq198713.pdf)
 - [Al-Bayan 研究中心：ASYCUDA 与取消集装箱定额关税，第 957 号决定（阿拉伯语）](https://www.bayancenter.org/2026/02/15230/)
-- [964media：新关税与预申报要求，2026 年 11 月 28 日（阿拉伯语）](https://964media.com/741118/)
 - [964media：中央银行汇率 1510 与 1520 第纳尔（阿拉伯语）](https://964media.com/735108/)
+- [964media：蛋类、鸡肉和药品零关税至 2026 年 12 月 31 日，第 576 号决定（阿拉伯语）](https://964media.com/727497/)
+- [964media：进口番茄免征所有关税和费用，2026 年 12 月 26 日（阿拉伯语）](https://964media.com/750439/)
+- [964media：海关总局局长谈口岸与预申报，2026 年 12 月 27 日（阿拉伯语）](https://964media.com/750724/)
+- [Iraq Business News：工业机械进口改革，2026 年 12 月（英语）](https://www.iraq-businessnews.com/2026/12/23/iraq-approves-machinery-import-reforms-cuts-electricity-tariffs/)
 
 ## 四种语言对照的清关术语表 (https://iqbait.com/zh/customs-glossary/)
 
@@ -4031,8 +4079,8 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 وزارت کشاورزی عراق برای حمایت از تولید داخلی از تقویمی کشاورزی پیروی می‌کند و بسته به عرضه در بازارهای عراق، واردات را آزاد یا ممنوع می‌کند.
 
-- **آزاد (اعلام ۱۶ دسامبر ۲۰۲۶ / ۲۵ آذر ۱۴۰۵):** گوجه‌فرنگی، سیب‌زمینی، پیاز، کدو سبز، هندوانه، خربزه، خیار و بادمجان.
-- **کاملاً ممنوع (اعلام ۱۶ سپتامبر ۲۰۲۶ / ۲۵ شهریور ۱۴۰۵):** ۳۳ قلم، از جمله گوسفند، گوساله برای پرورش، انواع گوشت چرخ‌کرده، بخش‌هایی از لاشه مانند سر و پا، چربی‌های فرآوری‌شده، پروتئین حیوانی و اسب. گاو، گوساله و گوسفند زنده در مصوبه ۶۰۵ سال ۲۰۲۶ مقررات ویژه‌ای دارند؛ وضعیت فعلی آن‌ها را از ما بپرسید.
+- **آزاد (اعلام ۱۶ دسامبر ۲۰۲۶ / ۲۵ آذر ۱۴۰۵):** گوجه‌فرنگی، سیب‌زمینی، پیاز، کدو سبز، هندوانه، خربزه، خیار و بادمجان. در ۲۷ دسامبر (۶ دی) واردات همچنان آزاد بود. گوجه‌فرنگی تا نیمه ژانویه ۲۰۲۷ از همه عوارض معاف است.
+- **کاملاً ممنوع (اعلام ۱۶ سپتامبر ۲۰۲۶ / ۲۵ شهریور ۱۴۰۵):** ۳۳ قلم، از جمله گوسفند، گوساله برای پرورش، انواع گوشت چرخ‌کرده، بخش‌هایی از لاشه مانند سر و پا، چربی‌های فرآوری‌شده، پروتئین حیوانی و اسب. دام زنده گوشتی معافیت گمرکی داشت که در ۳۱ دسامبر ۲۰۲۶ پایان یافت؛ وضعیت فعلی آن را از ما بپرسید.
 - **متغیر بسته به فصل:** ۱۵ محصول، از جمله گوجه‌فرنگی، خیار، سیب‌زمینی، پیاز و بادمجان. تصمیم ممکن است ظرف چند روز عوض شود.
 
 پیش از خرید کالای فاسدشدنی، آخرین تصمیم را از ما بپرسید. کامیونی که پس از ممنوعیت برسد ممکن است برگردانده یا توقیف شود.
@@ -4041,6 +4089,7 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 کالای ممنوعی که با نام واقعی خود اظهار شود معمولاً به خارج از عراق برگردانده (مرجوع) می‌شود، به‌جز «کالاهای ممنوع معیّن» که توقیف می‌شوند، مگر آنکه مجوز ورود بگیرند. پنهان کردن کالا یا تغییر شرح آن قاچاق به شمار می‌آید. کالایی که به مجوز یا گواهی وابسته است پیش از ارائه آن ترخیص نمی‌شود (ماده ۲۷ قانون گمرک) و ممکن است توقیف و به مراجع قضایی ارجاع شود. چند مورد اعلام‌شده در دسامبر ۲۰۲۶:
 
+- ۳۱ دسامبر (۱۰ دی): توقیف بیش از ۲۶ تن چربی حیوانی فرآوری‌شده که پشت کالای پلاستیکی پنهان شده بود.
 - ۳ دسامبر (۱۲ آذر): توقیف یک کامیون موتورسیکلت دست‌دوم که واردات آن ممنوع است.
 - ۲ دسامبر (۱۱ آذر): ارجاع یک کانتینر شیرخشک درمانی نوزاد به مراجع قضایی، چون مجوز وزارت بهداشت نداشت.
 - ۱۵ دسامبر (۲۴ آذر): برگرداندن ۵۲ تن مرغ به دلیل مغایرت با استانداردهای عراق.
@@ -4051,7 +4100,7 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 #### آیا صادرات گوجه‌فرنگی و سیب‌زمینی از ایران به عراق اکنون آزاد است؟
 
-وزارت کشاورزی عراق در ۱۶ دسامبر ۲۰۲۶ (۲۵ آذر ۱۴۰۵) اعلام کرد واردات هر دو آزاد است؛ همچنین پیاز، کدو سبز، هندوانه، خربزه، خیار و بادمجان. این تصمیم فصلی است و ممکن است تغییر کند، پس پیش از بارگیری بررسی کنید.
+وزارت کشاورزی عراق در ۱۶ دسامبر ۲۰۲۶ (۲۵ آذر ۱۴۰۵) اعلام کرد واردات هر دو آزاد است؛ همچنین پیاز، کدو سبز، هندوانه، خربزه، خیار و بادمجان. گوجه‌فرنگی وارداتی تا نیمه ژانویه ۲۰۲۷ از همه عوارض معاف است. این تصمیم فصلی است و ممکن است تغییر کند، پس پیش از بارگیری بررسی کنید.
 
 #### هزینه مجوز واردات عراق چقدر است؟
 
@@ -4080,6 +4129,8 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 - [964: برگرداندن ۵۲ تن مرغ (عربی)](https://964media.com/746604/)
 - [964: ضوابط حمل پول نقد از مرز (عربی)](https://964media.com/743679/)
 - [قانون گمرک عراق، شماره ۲۳ سال ۱۹۸۴ با اصلاحات (عربی)](https://faolex.fao.org/docs/pdf/irq198713.pdf)
+- [964: معافیت گوجه‌فرنگی وارداتی از همه عوارض، ۲۶ دسامبر ۲۰۲۶ (عربی)](https://964media.com/750439/)
+- [964: توقیف ۲۶ تن چربی حیوانی، ۳۱ دسامبر ۲۰۲۶ (عربی)](https://964media.com/751849/)
 
 ## اظهارنامه گمرکی در عراق: بازرسی، جریمه و اعتراض (https://iqbait.com/fa/iraq-customs-declaration-fines/)
 
@@ -4091,6 +4142,7 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 - اظهارنامه برای کالای معاف از حقوق گمرکی هم لازم است (ماده ۵۴).
 - تعرفه روز ثبت اظهارنامه اعمال می‌شود (ماده ۱۴).
+- گمرک از اظهارنامه پیشاپیش هم استفاده می‌کند و آن را با اظهارنامه نهایی و فاکتورها تطبیق می‌دهد، حتی برای وارداتی که حواله بانکی ندارد (مدیرکل گمرک، ۲۷ دسامبر ۲۰۲۶ / ۶ دی ۱۴۰۵).
 - چند بسته سربسته را نمی‌توان یک بسته اظهار کرد (ماده ۵۷).
 - می‌توانید پیش از ارائه اظهارنامه، با موافقت و زیر نظر گمرک، کالای خود را ببینید و نمونه بردارید (ماده ۶۰).
 
@@ -4177,6 +4229,7 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 - [964: ازسرگیری کار آسیکودا (عربی)](https://964media.com/739338/)
 - [964: خط تولیدی که «پل فلزی» اظهار شد (عربی)](https://964media.com/750087/)
 - [964: گزارش نظارت گمرک تا ۱۰ دسامبر ۲۰۲۶ (عربی)](https://964media.com/745578/)
+- [964: مدیرکل گمرک درباره مرزها و اظهارنامه پیشاپیش، ۲۷ دسامبر ۲۰۲۶ (عربی)](https://964media.com/750724/)
 
 ## گذرگاه‌های مرزی ایران و عراق (https://iqbait.com/fa/border-crossings/)
 
@@ -4184,9 +4237,9 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 ### تازه‌ترین خبرهای مرزهای ایران و عراق
 
+- **۲۷ دسامبر ۲۰۲۶ (۶ دی ۱۴۰۵): همه مرزهای ایران و عراق:** مدیرکل گمرک عراق گفت هر هشت مرز با ایران فعال است: پنج مرز زیر نظر دولت مرکزی و سه مرز در اقلیم کردستان. الشیب و مندلی پس از توقف موقت کار خود را از سر گرفته‌اند و بازرسی در این مرزها سخت‌گیرانه‌تر است. (https://964media.com/750724/)
 - **۲۱ دسامبر ۲۰۲۶ (۳۰ آذر ۱۴۰۵): مهران – زرباطیه:** رئیس سازمان گذرگاه‌های مرزی عراق از زرباطیه بازدید کرد و دستور داد نظارت بر تشریفات گمرکی تقویت شود. در جلسه‌ای در همین گذرگاه، درباره یکسان‌سازی تشریفات و تسریع کارها گفت‌وگو شد. (https://964media.com/748924/)
 - **۹ دسامبر ۲۰۲۶ (۱۸ آذر ۱۴۰۵): سومار – مندلی:** گذرگاه مندلی در استان دیاله، روبه‌روی سومار، پس از حدود یک ماه تعطیلی، دوباره باز شد. این مرز به بغداد نزدیک است. مندلی جزو هفت مرز بالا نیست؛ اگر مقصد شما دیاله است، درباره آن از ما بپرسید. (https://964media.com/744862/)
-- **۱۰ نوامبر ۲۰۲۶ (۱۹ آبان ۱۴۰۵): چذابه – الشیب:** گذرگاه الشیب در استان میسان، روبه‌روی چذابه، پس از تعطیلی موقت برای مسافر و کالا دوباره باز شد. پیش از حرکت کامیون، وضعیت آن را بررسی کنید. (https://964media.com/734801/)
 - **۲۴ سپتامبر ۲۰۲۶ (۲ مهر ۱۴۰۵): مهران – زرباطیه:** به گفته مدیرکل گمرکات استان ایلام، در شش ماه ۱٬۰۴۶٬۵۷۹ تن کالا به ارزش ۴۵۳ میلیون دلار از مرز مهران صادر شد. محصولات کشاورزی، کاشی و سرامیک و شیشه از مهم‌ترین اقلام بودند. (https://shafaq.com/en/Economy/Iran-exports-453-million-via-Iraq-border-crossing)
 
 #### بهترین مرز برای ارسال کالا از ایران به بغداد کدام است؟
@@ -4572,7 +4625,7 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 ### محدودیت‌های فصلی واردات محصولات تازه کشاورزی
 
-وزارت کشاورزی عراق در ۱۶ دسامبر ۲۰۲۶ (۲۵ آذر ۱۴۰۵) اعلام کرد واردات گوجه‌فرنگی، سیب‌زمینی، پیاز، کدو سبز، هندوانه، خربزه، خیار و بادمجان آزاد است. این وضعیت ممکن است با تغییر فصل عوض شود. نهادهای کشاورزی عراق برای حمایت از کشاورزان داخلی ممکن است ورود برخی میوه‌ها و سبزیجات تازه را در فصل‌های معینی محدود یا موقتاً ممنوع کنند، معمولاً زمانی که محصول داخلی در بازار است، و بعداً این محدودیت را بردارند. محصولات مشمول و بازه‌های زمانی ممکن است از سالی به سال دیگر تغییر کند و تصمیم‌های اقلیم کردستان ممکن است با تصمیم‌های دولت مرکزی عراق متفاوت باشد. کامیون حامل کالای فاسدشدنی که پس از اجرایی شدن محدودیت به مرز برسد، ممکن است متوقف یا برگردانده شود. پیش از خرید یا بارگیری، تصمیم فعلی را بررسی کنید. نوع محصول، مرز ورودی و تاریخ پیش‌بینی‌شده ارسال را برای ما بفرستید تا تصمیم فعلی را برای همان محصول و همان مرز بررسی کنیم و نزدیک به تاریخ ارسال دوباره آن را کنترل کنیم.
+وزارت کشاورزی عراق در ۱۶ دسامبر ۲۰۲۶ (۲۵ آذر ۱۴۰۵) اعلام کرد واردات گوجه‌فرنگی، سیب‌زمینی، پیاز، کدو سبز، هندوانه، خربزه، خیار و بادمجان آزاد است. گوجه‌فرنگی وارداتی تا نیمه ژانویه ۲۰۲۷ از همه عوارض معاف است. این وضعیت ممکن است با تغییر فصل عوض شود. نهادهای کشاورزی عراق برای حمایت از کشاورزان داخلی ممکن است ورود برخی میوه‌ها و سبزیجات تازه را در فصل‌های معینی محدود یا موقتاً ممنوع کنند، معمولاً زمانی که محصول داخلی در بازار است، و بعداً این محدودیت را بردارند. محصولات مشمول و بازه‌های زمانی ممکن است از سالی به سال دیگر تغییر کند و تصمیم‌های اقلیم کردستان ممکن است با تصمیم‌های دولت مرکزی عراق متفاوت باشد. کامیون حامل کالای فاسدشدنی که پس از اجرایی شدن محدودیت به مرز برسد، ممکن است متوقف یا برگردانده شود. پیش از خرید یا بارگیری، تصمیم فعلی را بررسی کنید. نوع محصول، مرز ورودی و تاریخ پیش‌بینی‌شده ارسال را برای ما بفرستید تا تصمیم فعلی را برای همان محصول و همان مرز بررسی کنیم و نزدیک به تاریخ ارسال دوباره آن را کنترل کنیم.
 
 ### نکات کاربردی پیش از بارگیری
 
@@ -4606,7 +4659,7 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 ## تعرفه گمرکی عراق: نرخ یکسان ۵ درصد از ۱ دسامبر ۲۰۲۶ (https://iqbait.com/fa/iraq-customs-tariff/)
 
-عراق از ۱ دسامبر ۲۰۲۶ (۱۰ آذر ۱۴۰۵) بر اساس مصوبه شماره ۶۷۷ سال ۲۰۲۶ هیئت وزیران این کشور، از بیشتر کالاهای وارداتی، از جمله کالاهای ایرانی، ۵ درصد حقوق گمرکی یکسان می‌گیرد. مواد اولیه صنایع داخلی عراق، برخی محصولات طیور، گاو و گوسفند زنده و بعضی داروها مستثنا هستند و عوارض حمایت از تولید داخلی عراق برای برخی کالاها همچنان برقرار است. از ۱۵ نوامبر ۲۰۲۶ (۲۴ آبان ۱۴۰۵) نیز گواهی مبدأ و فاکتور تجاری باید پیش از پذیرش اظهارنامه، به‌صورت الکترونیکی در سامانه «اور» تأیید شوند.
+عراق از ۱ دسامبر ۲۰۲۶ (۱۰ آذر ۱۴۰۵) بر اساس مصوبه شماره ۶۷۷ سال ۲۰۲۶ هیئت وزیران این کشور، از بیشتر کالاهای وارداتی، از جمله کالاهای ایرانی، ۵ درصد حقوق گمرکی یکسان می‌گیرد. مواد اولیه صنایع داخلی عراق مستثنا هستند و ممکن است برای برخی کالاها عوارض حمایت از تولید داخلی اضافه شود. معافیت تخم‌مرغ، مرغ، دام زنده و دارو در ۳۱ دسامبر ۲۰۲۶ (۱۰ دی ۱۴۰۵) پایان یافت و تا ۱ ژانویه ۲۰۲۷ (۱۱ دی ۱۴۰۵) مصوبه منتشرشده‌ای درباره حقوق گمرکی تازه آن‌ها نیافتیم. گواهی مبدأ و فاکتور تجاری هم باید پیش از پذیرش اظهارنامه، به‌صورت الکترونیکی در سامانه «اور» تأیید شوند.
 
 ### حقوق گمرکی چگونه محاسبه می‌شود؟
 
@@ -4626,17 +4679,21 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 ### چه کالاهایی از نرخ ۵ درصد مستثنا هستند؟
 
 - مواد اولیه، خطوط تولید و ملزومات تولید برای صنایع عراق، مشمول مصوبه ۴۳۳ سال ۲۰۲۶ هیئت وزیران این کشور. حقوق گمرکی مواد اولیه ۱ درصد است و تغییری نکرده.
-- تخم‌مرغ خوراکی و مرغ: تا ۳۱ دسامبر ۲۰۲۶ (۱۰ دی ۱۴۰۵) از حقوق گمرکی معاف‌اند. مدیرکل گمرک از گوشت هم نام برده است؛ پیش از واردات گوشت قرمز از ما بپرسید.
-- گاو، گوساله و گوسفند زنده و داروهای وارداتی مشمول مصوبه ۶۰۵ سال ۲۰۲۶: شرایط ویژه آن‌ها تا ۳۱ دسامبر ۲۰۲۶ برقرار است.
+- ماشین‌آلات و خطوط تولید دست‌دوم برای طرح‌های صنعتی: شورای هماهنگی صنعتی عراق در ۲۰ دسامبر ۲۰۲۶ (۲۹ آذر ۱۴۰۵) واردات آن‌ها را بدون حقوق گمرکی و مالیات تصویب کرد، به شرط آنکه بازسازی شده و گواهی آن را داشته باشند و عمرشان از هشت سال بیشتر نباشد.
+- گوجه‌فرنگی وارداتی: با موافقت نخست‌وزیر عراق که در ۲۶ دسامبر ۲۰۲۶ (۵ دی ۱۴۰۵) اعلام شد، تا نیمه ژانویه ۲۰۲۷ (حدود ۲۵ دی) از همه عوارض معاف است.
+- تخم‌مرغ، مرغ، دام زنده گوشتی و دارو: بر اساس مصوبه شماره ۵۷۶ سال ۲۰۲۶ هیئت وزیران عراق از حقوق گمرکی معاف بودند و این معافیت در ۳۱ دسامبر ۲۰۲۶ (۱۰ دی ۱۴۰۵) پایان یافت.
 
-مدیرکل گمرک عراق گفته است پس از ۳۱ دسامبر ۲۰۲۶ مصوبه تازه‌ای برای تعیین حقوق گمرکی تخم‌مرغ، طیور و گوشت صادر می‌شود. پیش از ارسال، آخرین تصمیم را از ما بپرسید.
+تا ۱ ژانویه ۲۰۲۷ (۱۱ دی ۱۴۰۵) مصوبه منتشرشده‌ای برای تمدید این معافیت یا تعیین حقوق گمرکی تازه نیافتیم. مدیرکل گمرک عراق پیش‌تر گفته بود پس از پایان آن مصوبه‌ای صادر می‌شود. پیش از حمل این کالاها، از ما بپرسید در مرز چه نرخی اعمال می‌شود.
 
 ### در سال ۲۰۲۶ چه تغییری کرد؟
 
 - **۱ ژانویه ۲۰۲۶:** حقوق گمرکی به‌جای مبلغ مقطوع برای هر کانتینر، بر اساس طبقه‌بندی و ارزش هر قلم کالا محاسبه می‌شود (مصوبه ۹۵۷ سال ۲۰۲۵).
 - **۷ اکتبر ۲۰۲۶:** وزارت دارایی عراق اجرای مصوبه ۴۱۳ را، که دریافت حقوق گمرکی پیش از حواله بانکی را مقرر کرده بود، متوقف کرد و نرخ دلار به ۱۵۰۰ دینار تغییر یافت (مصوبه ۵۴۴). نرخ رسمی بانک مرکزی برای بانک‌ها ۱۵۱۰ و برای مردم ۱۵۲۰ دینار شد.
+- **۲۰ اکتبر ۲۰۲۶:** حقوق گمرکی تخم‌مرغ، مرغ، دام زنده و دارو تا ۳۱ دسامبر ۲۰۲۶ صفر شد (مصوبه ۵۷۶).
 - **۱۵ نوامبر ۲۰۲۶:** تأیید الکترونیکی گواهی مبدأ و فاکتور تجاری در سامانه «اور» الزامی شد و در آسیکودا بررسی می‌شود.
 - **۱ دسامبر ۲۰۲۶:** تعرفه یکسان ۵ درصد آغاز شد و نرخ‌های بالاتر تعرفه، به‌جز استثناها و عوارض حمایتی یادشده در بالا، به آن کاهش یافت (مصوبه ۶۷۷).
+- **۲۶ دسامبر ۲۰۲۶:** گوجه‌فرنگی وارداتی تا نیمه ژانویه ۲۰۲۷ از همه عوارض معاف شد.
+- **۳۱ دسامبر ۲۰۲۶:** معافیت تخم‌مرغ، مرغ، دام زنده و دارو از حقوق گمرکی پایان یافت.
 
 ### چگونه محموله خود را برای ارسال از ایران آماده کنید؟
 
@@ -4648,7 +4705,7 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 #### نرخ حقوق گمرکی در عراق اکنون چقدر است؟
 
-از ۱ دسامبر ۲۰۲۶ بر اساس مصوبه شماره ۶۷۷ سال ۲۰۲۶ هیئت وزیران عراق، نرخ یکسان ۵ درصد بر بیشتر کالاهای وارداتی اعمال می‌شود. مواد اولیه صنایع داخلی عراق، برخی محصولات طیور، گاو و گوسفند زنده و بعضی داروها مستثنا هستند و عوارض حمایتی برخی کالاها همچنان برقرار است.
+از ۱ دسامبر ۲۰۲۶ بر اساس مصوبه شماره ۶۷۷ سال ۲۰۲۶ هیئت وزیران عراق، نرخ یکسان ۵ درصد بر بیشتر کالاهای وارداتی اعمال می‌شود. نرخ مواد اولیه صنایع داخلی عراق ۱ درصد است و ممکن است برای برخی کالاها عوارض حمایت از تولید داخلی اضافه شود. معافیت تخم‌مرغ، مرغ، دام زنده و دارو در ۳۱ دسامبر ۲۰۲۶ (۱۰ دی ۱۴۰۵) پایان یافت.
 
 #### آیا نرخ ۵ درصد شامل کالاهای ایرانی هم می‌شود؟
 
@@ -4656,7 +4713,11 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 #### آیا نرخ ۵ درصد شامل میوه و سبزیجات ایرانی هم می‌شود؟
 
-نه همیشه. ممکن است عوارض حمایتی به آن‌ها اضافه شود یا واردات آن‌ها در فصل تولید داخلی عراق ممنوع باشد. وزارت کشاورزی عراق در ۱۶ دسامبر ۲۰۲۶ (۲۵ آذر ۱۴۰۵) اعلام کرد واردات هشت محصول، از جمله گوجه‌فرنگی، سیب‌زمینی، پیاز و خیار، آزاد است. پیش از بارگیری درباره محصول خود از ما بپرسید.
+نه همیشه. ممکن است عوارض حمایتی به آن‌ها اضافه شود یا واردات آن‌ها در فصل تولید داخلی عراق ممنوع باشد. گوجه‌فرنگی وارداتی تا نیمه ژانویه ۲۰۲۷ از همه عوارض معاف است. وزارت کشاورزی عراق در ۱۶ دسامبر ۲۰۲۶ (۲۵ آذر ۱۴۰۵) اعلام کرد واردات هشت محصول، از جمله گوجه‌فرنگی، سیب‌زمینی، پیاز و خیار، آزاد است. پیش از بارگیری درباره محصول خود از ما بپرسید.
+
+#### آیا تخم‌مرغ و مرغ هنوز در عراق از حقوق گمرکی معاف است؟
+
+معافیت تخم‌مرغ، مرغ، دام زنده و دارو در ۳۱ دسامبر ۲۰۲۶ (۱۰ دی ۱۴۰۵) پایان یافت. تا ۱ ژانویه ۲۰۲۷ (۱۱ دی ۱۴۰۵) مصوبه منتشرشده‌ای برای تمدید آن یا تعیین نرخ تازه نیافتیم. پیش از حمل، از ما بپرسید در مرز چه نرخی اعمال می‌شود.
 
 #### آیا نرخ ۵ درصد شامل خودرو و تلفن همراه هم می‌شود؟
 
@@ -4664,7 +4725,7 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 #### آیا هنوز باید پیش از حواله پول به فروشنده، حقوق گمرکی پرداخت شود؟
 
-خیر. وزارت دارایی عراق در ۷ اکتبر ۲۰۲۶ اعلام کرد اجرای مصوبه ۴۱۳ سال ۲۰۲۶، که دریافت پیشاپیش حقوق گمرکی را مقرر کرده بود، متوقف شده است. اما به گفته یک کارشناس اقتصادی به شبکه 964، شرط ارائه اظهارنامه پیشاپیش برای حواله بانکی در اواخر نوامبر هنوز برقرار بود. پیش از حواله از بانک خود بپرسید چه لازم دارد.
+خیر. وزارت دارایی عراق در ۷ اکتبر ۲۰۲۶ اعلام کرد اجرای مصوبه ۴۱۳ سال ۲۰۲۶، که دریافت پیشاپیش حقوق گمرکی را مقرر کرده بود، متوقف شده است. اما به گفته مدیرکل گمرک عراق در ۲۷ دسامبر ۲۰۲۶ (۶ دی ۱۴۰۵)، گمرک همچنان از اظهارنامه پیشاپیش استفاده می‌کند و آن را با اظهارنامه نهایی و فاکتورها تطبیق می‌دهد، حتی برای وارداتی که حواله بانکی ندارد. پیش از حواله پول، از ما بپرسید برای محموله شما چه چیزی لازم است.
 
 #### اگر گواهی مبدأ در سامانه «اور» تأیید نشده باشد چه می‌شود؟
 
@@ -4672,7 +4733,7 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 
 #### آیا همین تعرفه در مرزهای اقلیم کردستان هم اجرا می‌شود؟
 
-دادگاه عالی فدرال عراق در ۲۵ نوامبر ۲۰۲۶ (۴ آذر ۱۴۰۵) رأی داد که دولت مرکزی می‌تواند برای همه کشور، از جمله اقلیم کردستان، یک تعرفه تعیین کند. با این حال ممکن است اجرا در هر مرز متفاوت باشد؛ پیش از ارسال کالا از تمرچین (حاج عمران)، باشماق یا پرویزخان از ما بپرسید.
+دادگاه عالی فدرال عراق در ۲۵ نوامبر ۲۰۲۶ (۴ آذر ۱۴۰۵) رأی داد که دولت مرکزی می‌تواند برای همه کشور، از جمله اقلیم کردستان، یک تعرفه تعیین کند. مدیرکل گمرک عراق در ۲۷ دسامبر (۶ دی) گفت هیئت وزیران اقلیم تصمیم گرفته است تعرفه را مانند دولت مرکزی یکسان کند. با این حال ممکن است اجرا در هر مرز متفاوت باشد؛ پیش از ارسال کالا از تمرچین (حاج عمران)، باشماق یا پرویزخان از ما بپرسید.
 
 #### آیا فقط همین ۵ درصد را می‌پردازم؟
 
@@ -4692,8 +4753,11 @@ WhatsApp（首选）: +964 786 709 4651 (https://wa.me/9647867094651) · support
 - [964: توقف دریافت پیشاپیش حقوق گمرکی و نرخ ۱۵۰۰ دینار (عربی)](https://964media.com/723434/)
 - [قانون گمرک عراق، شماره ۲۳ سال ۱۹۸۴ با اصلاحات (عربی)](https://faolex.fao.org/docs/pdf/irq198713.pdf)
 - [مرکز مطالعات البیان: آسیکودا و لغو حقوق مقطوع کانتینرها، مصوبه ۹۵۷ (عربی)](https://www.bayancenter.org/2026/02/15230/)
-- [964: تعرفه جدید و شرط اظهارنامه پیشاپیش، ۲۸ نوامبر ۲۰۲۶ (عربی)](https://964media.com/741118/)
 - [964: نرخ‌های ۱۵۱۰ و ۱۵۲۰ دینار بانک مرکزی (عربی)](https://964media.com/735108/)
+- [964: صفر شدن حقوق گمرکی تخم‌مرغ، مرغ و دارو تا ۳۱ دسامبر ۲۰۲۶، مصوبه ۵۷۶ (عربی)](https://964media.com/727497/)
+- [964: معافیت گوجه‌فرنگی وارداتی از همه عوارض، ۲۶ دسامبر ۲۰۲۶ (عربی)](https://964media.com/750439/)
+- [964: مدیرکل گمرک درباره مرزها و اظهارنامه پیشاپیش، ۲۷ دسامبر ۲۰۲۶ (عربی)](https://964media.com/750724/)
+- [Iraq Business News: واردات ماشین‌آلات برای طرح‌های صنعتی، دسامبر ۲۰۲۶ (انگلیسی)](https://www.iraq-businessnews.com/2026/12/23/iraq-approves-machinery-import-reforms-cuts-electricity-tariffs/)
 
 ## واژه‌نامه اصطلاحات ترخیص گمرکی به چهار زبان (https://iqbait.com/fa/customs-glossary/)
 

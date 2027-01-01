@@ -488,6 +488,8 @@ function sitemap() {
 }
 
 function llmsTxt() {
+  // Date of the newest change on the pages that state customs rules.
+  const rulesDate = ['guide', 'docs', 'tariff', 'permits', 'declare'].map(page).filter(Boolean).map(p => nextState[pagePath('en', p)].date).sort().pop();
   const en = T.en;
   const crossings = en.crossings.map(c => `${c.iq} ↔ ${c.ir}`).join('; ');
   const lines = [
@@ -520,9 +522,9 @@ function llmsTxt() {
     '- The office team speaks Arabic, Persian (Farsi) and English; the website is in Arabic, English, Persian and Chinese.',
     '- Clients can visit the office inside the Zurbatiyah border crossing during working hours (Sunday–Thursday, 08:00–17:00).',
     '',
-    `## Customs rules in Iraq (as of ${nextState[pagePath('en', page('guide'))].date}, with sources on each page)`,
+    `## Customs rules in Iraq (as of ${rulesDate}, with sources on each page)`,
     '',
-    ...(page('tariff') ? [`- Import duty: a flat 5% on most goods since 1 December 2026 (Cabinet Decision No. 677 of 2026), cars included; raw materials for local industry pay 1%; eggs and chicken are duty-free until 31 December 2026; duties that protect local products may be added on some goods: ${pageUrl('en', page('tariff'))}`] : []),
+    ...(page('tariff') ? [`- Import duty: a flat 5% on most goods since 1 December 2026 (Cabinet Decision No. 677 of 2026), cars included; raw materials for local industry pay 1%; the zero duty on eggs, chicken, live animals and medicines (Cabinet Decision No. 576 of 2026) ended on 31 December 2026 and no decision on their new duties had been published as of 1 January 2027; imported tomatoes are free of all duties until mid-January 2027; duties that protect local products may be added on some goods: ${pageUrl('en', page('tariff'))}`] : []),
     `- Since 15 November 2026 no customs declaration is accepted unless the certificate of origin and commercial invoice are certified electronically (Ur platform, checked in ASYCUDA): ${pageUrl('en', page('docs'))}`,
     `- Import licences, restricted goods and seasonal import bans: ${pageUrl('en', page('permits'))}`,
     `- Declarations, inspection, fines (two to four times the duties for a wrong type, origin, value or weight), objections to a valuation (7 days) and appeals against a fine (15 days, Customs Court): ${pageUrl('en', page('declare'))}`,
